@@ -65,3 +65,7 @@ Read [the held-out experiment](held-out-evaluation.md) for the freeze procedure 
 ## Local generation selection and contracts
 
 Read [the hardware-based selection](local-generation-plan.md) and [answer contract](answer-contract.md). Notice the separation between model output, reference validation, application-owned citations, and future HTTP handling.
+
+## Local service implementation
+
+Read [the generation-service walkthrough](local-generation-service.md) for bounded raw prompts, whole-passage selection, source mapping, operational failures, runtime setup, and the difference between unit tests and live acceptance.

@@ -1,5 +1,7 @@
 # Answer contract v1
 
+The contract was defined in Step 2. A generation client/service now implements its use; see [Step 3](local-generation-service.md). Live inference acceptance is still pending memory readiness.
+
 ## Two boundaries
 
 The generation client returns final-answer JSON as text. A provider-independent parser checks it. The application service then resolves request-local evidence IDs into the source metadata it already owns. Flask will serialize the resulting application response; it will not interpret free-form model text to invent citations.
@@ -36,7 +38,7 @@ If there is no usable evidence, the service should return insufficient evidence 
 
 For insufficient evidence, return `answer: null`, `citations: []`, and the evidence considered (possibly empty). The UI supplies a standard explanation. The model never authors URLs or passage IDs: the server resolves its labels to original metadata. Only passages actually supplied to the model can be cited, even when retrieval returned additional candidates. Evidence and URLs are displayed as text/escaped links in the future UI.
 
-Provider unavailability, timeouts, and invalid model output must return `status: error` through a separate operational error path; they are not claims about the documentation. Proposed HTTP mapping: invalid request 400, unavailable runtime/model 503, generation timeout 504, invalid upstream output 502. Successful answers and honest insufficient-evidence decisions use 200. These endpoints are not implemented yet.
+Provider unavailability, timeouts, and invalid model output must return `status: error` through a separate operational error path; they are not claims about the documentation. Proposed HTTP mapping: invalid request 400, unavailable runtime/model 503, generation timeout 504, invalid upstream output 502, and an exhausted context budget 413. Successful answers and honest insufficient-evidence decisions use 200. These endpoints are not implemented yet.
 
 ## Input and generation budget
 

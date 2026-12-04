@@ -1,11 +1,11 @@
 {
-  "status": "selected_not_installed_or_benchmarked",
+  "status": "installed_live_validation_pending",
   "runtime": "ollama",
   "base_url": "http://127.0.0.1:11434",
   "model": "qwen3:1.7b",
   "observed_registry_short_digest": "8f68893c685c",
-  "installed_model_digest": null,
-  "installed_runtime_version": null,
+  "installed_model_digest": "8f68893c685c3ddff2aa3fffce2aa60a30bb2da65ca488b61fff134a4d1730e7",
+  "installed_runtime_version": "0.40.21",
   "model_source": "https://ollama.com/library/qwen3:1.7b",
   "stream": false,
   "think": false,
@@ -27,5 +27,13 @@
   },
   "memory_readiness_target_available_gib": 4,
   "memory_target_note": "Conservative project readiness target, not a vendor guarantee. Recheck before loading and measure actual use.",
-  "artifact_policy": "Store model weights under ignored .models/ollama; record full installed digest/version before quality evaluation."
+  "artifact_policy": "Store model weights under ignored .models/ollama; record full installed digest/version before quality evaluation.",
+  "installed_quantization": "Q4_K_M",
+  "runtime_capabilities": [
+    "completion",
+    "tools",
+    "thinking"
+  ],
+  "api_endpoint": "/api/generate",
+  "prompt_adapter": "qwen3-chatml-nonthinking-raw-v1"
 }

@@ -1,12 +1,12 @@
 # DocLens
 
-**Current stage:** an evaluated CLI retrieval prototype. Generated answers and a Flask question interface are not implemented yet. Read [implementation status](docs/implementation-status.md) for the complete plan and [held-out results](docs/held-out-evaluation.md) for the frozen experiment.
+**Current stage:** verified CLI retrieval plus an implemented local-generation service. The runtime/model are installed; live answers remain unverified because available RAM is below the readiness target. A Flask question interface is not implemented yet. Read [implementation status](docs/implementation-status.md) for the complete plan and [held-out results](docs/held-out-evaluation.md) for the frozen experiment.
 
 A Python and Flask documentation assistant that will answer questions using retrieved source passages and verifiable citations.
 
 ## Current status
 
-The starter environment and a pinned five-document Flask source collection are in place. The Flask starter exposes a health endpoint. Source-preserving passage extraction and 30 evidence questions with separate tuning and held-out splits are implemented. An in-memory keyword retriever and seed retrieval evaluation are implemented. Local semantic retrieval is also implemented; answer generation is not implemented yet.
+The starter environment and a pinned five-document Flask source collection are in place. The Flask starter exposes a health endpoint. Source-preserving passage extraction and 30 evidence questions with separate tuning and held-out splits are implemented. An in-memory keyword retriever and seed retrieval evaluation are implemented. Local semantic retrieval is also implemented; local-generation service code is implemented, with live inference validation pending.
 
 ## Local setup (PowerShell)
 
@@ -90,8 +90,21 @@ See [the hybrid walkthrough](docs/hybrid-retrieval.md). The three-way comparison
 
 ## Version control and next direction
 
-The local Git baseline is tagged `retrieval-v1-baseline`. See [checkpoint details](docs/version-control.md) for tracked files, ignored assets, and restoration context. Answer generation will be local initially; Ollama/qwen3:1.7b is selected as the initial candidate; installation and live validation are pending.
+The local Git baseline is tagged `retrieval-v1-baseline`. See [checkpoint details](docs/version-control.md) for tracked files, ignored assets, and restoration context. Answer generation will be local initially; Ollama/qwen3:1.7b is selected as the initial candidate; installation is complete and live validation is pending memory readiness.
 
 ## Local answer contract
 
 Step 2 defined a tested model-output schema and parser without changing the frozen retrieval baseline. See [local generation plan](docs/local-generation-plan.md) for hardware observations and model/runtime settings, and [answer contract](docs/answer-contract.md) for reference validation and planned API behavior. Runtime installation and live generation are the next phase.
+
+## Local generation service: setup ready, live validation pending
+
+Ollama 0.40.21 and qwen3:1.7b are installed locally inside the project. See [the service walkthrough](docs/local-generation-service.md) and [setup observation](evaluation/reports/local-generation-setup.json). The actual memory guard rejected inference while only about 1 GiB was available; the target is 4 GiB.
+
+```powershell
+.\.venv\Scripts\python.exe scripts/local_runtime.py check
+# After the readiness check succeeds:
+.\.venv\Scripts\python.exe scripts/local_runtime.py smoke
+.\.venv\Scripts\python.exe scripts/local_runtime.py ask "How do application factories help testing?"
+```
+
+These managed commands start and stop their own local-only runtime session. No model or runtime binary is tracked by Git.

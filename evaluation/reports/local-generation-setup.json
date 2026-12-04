@@ -1,0 +1,19 @@
+{
+  "available_ram_gib": 0.97,
+  "target_available_gib": 4,
+  "memory_ready": false,
+  "identity_ready": true,
+  "runtime_version": "0.40.21",
+  "model": "qwen3:1.7b",
+  "model_digest": "8f68893c685c3ddff2aa3fffce2aa60a30bb2da65ca488b61fff134a4d1730e7",
+  "quantization": "Q4_K_M",
+  "loaded_models": 0,
+  "ready_for_live_checks": false,
+  "inference_requested": false,
+  "live_generation_verified": false,
+  "inspection_date": "2026-12-04",
+  "verification_scope": "Runtime/model identity, memory readiness, zero loaded models, and actual CLI memory guard only; not live generation quality",
+  "memory_guard_rejected_actual_cli_request": true,
+  "no_inference_route_observed_in_owned_server_log": true,
+  "unit_tests_passed": 88
+}

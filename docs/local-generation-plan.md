@@ -1,5 +1,7 @@
 # Step 2: local generation selection and answer contract
 
+Historical selection notes. Installation and service implementation have progressed in [Step 3](local-generation-service.md); live model validation remains pending memory readiness.
+
 ## Hardware evidence
 
 Inspection on 4 December 2026 found an 11th-generation Intel Core i7-1165G7, eight logical CPUs, 15.65 GiB physical RAM, about 2.26 GiB available RAM, and about 68.79 GiB free disk. The display registry reports Intel Iris Xe plus a virtual display adapter. Dedicated GPU memory was not confirmed. CIM was unavailable; CPU and display names were read from registry and memory from the Windows memory API. See `hardware-profile.json` for observations and limitations.

@@ -1,0 +1,169 @@
+{
+  "release": "v0.40.21",
+  "source_url": "https://github.com/ollama/ollama/releases/download/v0.40.21/ollama-windows-amd64.zip",
+  "archive_sha256": "fa72024c5efea1161a595d09838e045f2a100feb8ab0c01f4d5b3c9d92c64130",
+  "installation": ".models/runtime/ollama/v0.40.21",
+  "scope": "CPU runtime; optional GPU library subtrees excluded",
+  "files": [
+    {
+      "path": "lib/ollama/CPP_HTTPLIB_LICENSE",
+      "sha256": "bb546eae5924d8ee842e0e567e6d533c5824bdebccf605f99a5b3429034e6697",
+      "bytes": 1097
+    },
+    {
+      "path": "lib/ollama/ggml-base.dll",
+      "sha256": "7b064d4d8087ef5eab592aacef38c1deaecb4c26102a5c491fd2d81b01253092",
+      "bytes": 861064
+    },
+    {
+      "path": "lib/ollama/ggml-cpu-alderlake.dll",
+      "sha256": "b2fdb966466fe082bff41f38fd015b3535347eeb0bec4d8da7d045c81fde20ba",
+      "bytes": 1823624
+    },
+    {
+      "path": "lib/ollama/ggml-cpu-cannonlake.dll",
+      "sha256": "99f87381c7b22c47cbadcb8fd12c94e86162fdade7d1e95ac9ea048e10f8d1e2",
+      "bytes": 2140552
+    },
+    {
+      "path": "lib/ollama/ggml-cpu-cascadelake.dll",
+      "sha256": "eface81c13058941c7863c50cd1b9f076be160419fd65b1cfb45507ef2a0490d",
+      "bytes": 2111368
+    },
+    {
+      "path": "lib/ollama/ggml-cpu-cooperlake.dll",
+      "sha256": "5a299465231d386cfa58ddbf18622dd4e396cafc2cac1525ea132d4859a1c4ab",
+      "bytes": 2109320
+    },
+    {
+      "path": "lib/ollama/ggml-cpu-haswell.dll",
+      "sha256": "0d23f2c27c4ed4da3c6c3ffb4e2814821b20ef335761267d3d91680f6504d4f6",
+      "bytes": 1831816
+    },
+    {
+      "path": "lib/ollama/ggml-cpu-icelake.dll",
+      "sha256": "b164317e87a9c15b1635fabbf7a16d475cab3aa61593e4cd52fb3a68c0fedd16",
+      "bytes": 2118536
+    },
+    {
+      "path": "lib/ollama/ggml-cpu-ivybridge.dll",
+      "sha256": "917f29f9050d4c8730116f4039b50a0ae524159284f9ac3e61eccfcd8ecf0da0",
+      "bytes": 1711496
+    },
+    {
+      "path": "lib/ollama/ggml-cpu-piledriver.dll",
+      "sha256": "042decf0e29fdfc6ef3d769385e421dd3170c36718dc29051aefae0fb0f9b773",
+      "bytes": 1716104
+    },
+    {
+      "path": "lib/ollama/ggml-cpu-sandybridge.dll",
+      "sha256": "76d657a9e178eb5ff5871ace9018788fdd3706599c59f40a8395f7416b0d8888",
+      "bytes": 1698184
+    },
+    {
+      "path": "lib/ollama/ggml-cpu-sapphirerapids.dll",
+      "sha256": "35aec361c4cfdb91c978679ca03fb8f604ce9a2d98c2d5ab79660d63ccca70df",
+      "bytes": 2410888
+    },
+    {
+      "path": "lib/ollama/ggml-cpu-skylakex.dll",
+      "sha256": "1ca4d95572fe4eb2e53622a87bd72fb6db3bf47b1124d631e29b1639a9914701",
+      "bytes": 2133896
+    },
+    {
+      "path": "lib/ollama/ggml-cpu-sse42.dll",
+      "sha256": "f0c3612b4f99976b79c7e1a1c8177dcbd94df992e5aaea2c64bcff8dc76d46b9",
+      "bytes": 1321352
+    },
+    {
+      "path": "lib/ollama/ggml-cpu-x64.dll",
+      "sha256": "f6fa7c1f840f45950c85f65fdc4d3754c1adf27af92a53367f1e8a2d2f8169b1",
+      "bytes": 1307016
+    },
+    {
+      "path": "lib/ollama/ggml-cpu-zen4.dll",
+      "sha256": "e1cd4b793d6ecac1ec540ace512f679e553cd9f6fba9ecfd2e860ea0fedef131",
+      "bytes": 2116488
+    },
+    {
+      "path": "lib/ollama/ggml.dll",
+      "sha256": "4afb1ef764df8019db94b67b426e39e33d11b39ae40d345e84719c5d7e9d9e1f",
+      "bytes": 49032
+    },
+    {
+      "path": "lib/ollama/GO_LICENSE",
+      "sha256": "4285a95875d7a3ae3790910d59ee88f82339d0ba37b1cbadde4124113bd04308",
+      "bytes": 182211
+    },
+    {
+      "path": "lib/ollama/libc++.dll",
+      "sha256": "09b8b240c1243d2409be1290515cd917206c85204cfe284ec162d9e4bb8f6fec",
+      "bytes": 1767816
+    },
+    {
+      "path": "lib/ollama/libllama-common.dll",
+      "sha256": "802d78dc01c56be5b7e7c90af68578d47d4417646a771142d771598c380d8e0f",
+      "bytes": 4786568
+    },
+    {
+      "path": "lib/ollama/libllama-quantize-impl.dll",
+      "sha256": "423bf39758fa96be443bb6782ef08e1b0be2aa70e1d0fbf5d97db84bae27646f",
+      "bytes": 103304
+    },
+    {
+      "path": "lib/ollama/libllama-server-impl.dll",
+      "sha256": "375d06e90be3d56bd509502fee808c5a37c2d63f605a228596d143391223b90a",
+      "bytes": 3364744
+    },
+    {
+      "path": "lib/ollama/libllama.dll",
+      "sha256": "37753f7f49aeb51a5fdb312975a9de2f168e00c960d3c49fdba18b56e9903213",
+      "bytes": 4626312
+    },
+    {
+      "path": "lib/ollama/libmtmd.dll",
+      "sha256": "3607741f6ca201529052ae8d0e449799077cf60603a2627dca10455dbaeb2a09",
+      "bytes": 2319752
+    },
+    {
+      "path": "lib/ollama/libomp.dll",
+      "sha256": "157673b18dc210eea93d7a23f17576f0cb8c89e8229d9f646d33c40e940d45ce",
+      "bytes": 965000
+    },
+    {
+      "path": "lib/ollama/libunwind.dll",
+      "sha256": "7c2a020100e2d5ea8c4683baa759c07ac9e2077af0316f9e8cd630a157a883e3",
+      "bytes": 107912
+    },
+    {
+      "path": "lib/ollama/libwinpthread-1.dll",
+      "sha256": "8fab554f54756d814cb7cceea7c5a69c58e31de305f568e948e76d662180bd36",
+      "bytes": 390024
+    },
+    {
+      "path": "lib/ollama/llama-quantize.exe",
+      "sha256": "59b5e54dbd37fb7476777b2301f8161d65c28953eb364de07b39bb49ca868394",
+      "bytes": 23944
+    },
+    {
+      "path": "lib/ollama/llama-server.exe",
+      "sha256": "3b4a96a42fcc48fa9f08bd3607660b509dc4b979ff5f644200a28289cdc7b385",
+      "bytes": 23944
+    },
+    {
+      "path": "lib/ollama/LLAMA_CPP_LICENSE",
+      "sha256": "bcd8ec749126d45cb06737d0690295d73df4b6e7e194205bcf91190368f27285",
+      "bytes": 1099
+    },
+    {
+      "path": "lib/ollama/LLAMA_CPP_VENDORS_LICENSE",
+      "sha256": "7547ae6372a35e7382898dd9f5519ebc16e93095f69c2466b5b74b617c33d4da",
+      "bytes": 7424
+    },
+    {
+      "path": "ollama.exe",
+      "sha256": "38f6f442525d79d538e2902a2c879de299ca055c7d586d59eb5f8c26473de73e",
+      "bytes": 42237320
+    }
+  ]
+}

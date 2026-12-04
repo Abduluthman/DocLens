@@ -9,3 +9,5 @@ Use numbered Markdown records for decisions that affect project structure, depen
 - [0003: Local answer generation](0003-local-answer-generation.md)
 
 - [0004: Local runtime and answer contract](0004-local-runtime-and-answer-contract.md)
+
+- [0005: Bounded local generation service](0005-bounded-local-generation-service.md)

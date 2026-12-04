@@ -30,7 +30,9 @@ Current status: retrieval prototype evaluated; generated answers, query UI, end-
 - [x] Implement a pinned local semantic retrieval baseline and compare it on tuning.
 - [x] Inspect hardware and select Ollama/qwen3:1.7b as the initial local generation candidate.
 - [x] Define and test the model-answer contract and generation client interface.
-- [ ] Install and validate the local runtime/model and record the exact installed versions.
+- [x] Install and identify the local runtime/model and record exact versions/digests.
+- [x] Implement bounded context, local transport, citation resolution, operational errors, and answer CLI.
+- [ ] Verify live local inference, grounded answers, and unsupported-question behavior after memory readiness.
 - [ ] Generate answers with passage-linked citations.
 - [ ] Implement insufficient-evidence behavior and inspect failure cases.
 - [ ] Add a simple question-and-answer interface with evidence display.

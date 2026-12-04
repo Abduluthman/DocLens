@@ -4,7 +4,7 @@ Status reviewed against source files, runtime Flask routes, test output, and ret
 
 ## Current position
 
-DocLens is a working command-line retrieval prototype with frozen retrieval experiments. It does not yet answer questions through a language model or provide a question-and-answer Flask interface. The original portfolio scope is unchanged.
+DocLens has verified command-line retrieval, frozen retrieval experiments, and an implemented local-generation service/CLI. Ollama and the model are installed, but live generation acceptance is pending memory readiness. A question-and-answer Flask interface is not implemented. The original portfolio scope is unchanged.
 
 | Original workstream | Verified implementation | Remaining work |
 | --- | --- | --- |
@@ -13,7 +13,7 @@ DocLens is a working command-line retrieval prototype with frozen retrieval expe
 | Ingestion | 55 source-linked passages, code preserved, repeatable extraction | General Sphinx parsing is not implemented; inspect source artifacts when expanding |
 | Retrieval | BM25, local MiniLM, equal-weight RRF, CLI search, 97 embedding windows, vector cache | BM25 remains provisional default; future changes need fresh independent evaluation |
 | Retrieval evaluation | 30 questions, 20/10 split, tuning reports, frozen held-out comparison, 35 tests | Independent human label review; larger and more complete relevance judgments |
-| Answer generation | Local Ollama/qwen3:1.7b candidate selected; answer schema, parser, and client Protocol tested | Install and validate runtime/model; evidence assembly, answer generation, reference mapping, failure handling |
+| Answer generation | Ollama 0.40.21/Qwen3 installed and identified; bounded evidence service, local client, citation mapping, CLI, and unit tests implemented | Obtain and review real local answers once memory is available; verify grounding and unsupported-question behavior |
 | Evidence sufficiency | Unsupported questions are labeled and inspected | Implement insufficient-evidence behavior; evaluate incorrect answers and false refusals |
 | Web application | Flask factory and GET /health; Flask also exposes its standard static route | POST query route, validation, service integration, templates, evidence display, user-facing errors |
 | End-to-end evaluation | Retrieval-level evidence only | Answer correctness, citation support, groundedness, abstention, latency, cost, and failure cases |
@@ -67,3 +67,7 @@ A local Git repository on `main` and the `retrieval-v1-baseline` checkpoint pres
 ## Step 2 completed
 
 See [local generation selection](local-generation-plan.md) and [answer contract](answer-contract.md). Hardware inspection and contract tests are complete; no runtime/model has been installed or live answer generated in this step.
+
+## Step 3 progress: live checks deferred
+
+See [local generation service](local-generation-service.md). Setup and service implementation are checkpointed; 88 tests pass. Actual runtime/model identity checks and memory-guard behavior were verified, but only about 1 GiB RAM was available. The owner chose to free memory later while setup continued. No live answer-quality claim is made.
