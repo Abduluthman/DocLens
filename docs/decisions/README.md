@@ -7,3 +7,5 @@ Use numbered Markdown records for decisions that affect project structure, depen
 - [0002: Local semantic retrieval](0002-local-semantic-retrieval.md)
 
 - [0003: Local answer generation](0003-local-answer-generation.md)
+
+- [0004: Local runtime and answer contract](0004-local-runtime-and-answer-contract.md)

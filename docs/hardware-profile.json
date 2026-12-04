@@ -1,0 +1,18 @@
+{
+  "inspection_date": "2026-12-04",
+  "platform": "Windows AMD64",
+  "cpu": "11th Gen Intel Core i7-1165G7 @ 2.80GHz",
+  "logical_cpus": 8,
+  "total_ram_gib": 15.65,
+  "available_ram_gib_at_inspection": 2.26,
+  "free_disk_gib_at_inspection": 68.79,
+  "display_adapters_reported": [
+    "Intel Iris Xe Graphics",
+    "IdeaDisplay(App)"
+  ],
+  "gpu_memory_confirmed": false,
+  "discovery_note": "RAM via GlobalMemoryStatusEx; CPU/display names via Windows registry. CIM unavailable; no nvidia-smi found. CPU baseline selected, without assuming dedicated GPU acceleration.",
+  "ollama_executable_found": false,
+  "ollama_service_responded": false,
+  "measurements_note": "Available memory and disk are time-varying observations, not reservations or model-fit guarantees."
+}

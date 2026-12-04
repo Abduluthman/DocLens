@@ -21,7 +21,7 @@ A runnable repository, setup instructions, architecture diagram, evaluation resu
 
 Selected: Python and Flask; five pinned Flask 3.1.2 documentation files; BM25 as the provisional default; pinned local all-MiniLM-L6-v2 and equal-weight RRF as comparison candidates; an in-memory keyword index and local NumPy embedding cache. No standalone vector database is required at the current corpus size.
 
-Generation will run locally initially, as selected by the project owner. Pending: the local generative model/runtime, answer contract and evidence-sufficiency behavior, UI details, and hosting. Independent human review of evaluation labels is pending. See [implementation status](implementation-status.md) for the verified scope.
+Generation will run locally initially, as selected by the project owner. Ollama and qwen3:1.7b are selected as the initial local generation candidate, with CPU resource settings and a tested answer contract. Pending: runtime/model installation and live validation, generation-service implementation and evidence-sufficiency behavior, UI details, and hosting. Independent human review of evaluation labels is pending. See [implementation status](implementation-status.md) for the verified scope.
 
 ## Scope boundaries for the first release
 

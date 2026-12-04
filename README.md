@@ -90,4 +90,8 @@ See [the hybrid walkthrough](docs/hybrid-retrieval.md). The three-way comparison
 
 ## Version control and next direction
 
-The local Git baseline is tagged `retrieval-v1-baseline`. See [checkpoint details](docs/version-control.md) for tracked files, ignored assets, and restoration context. Answer generation will be local initially; its model and runtime are not selected or installed yet.
+The local Git baseline is tagged `retrieval-v1-baseline`. See [checkpoint details](docs/version-control.md) for tracked files, ignored assets, and restoration context. Answer generation will be local initially; Ollama/qwen3:1.7b is selected as the initial candidate; installation and live validation are pending.
+
+## Local answer contract
+
+Step 2 defined a tested model-output schema and parser without changing the frozen retrieval baseline. See [local generation plan](docs/local-generation-plan.md) for hardware observations and model/runtime settings, and [answer contract](docs/answer-contract.md) for reference validation and planned API behavior. Runtime installation and live generation are the next phase.

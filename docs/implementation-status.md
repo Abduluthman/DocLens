@@ -13,7 +13,7 @@ DocLens is a working command-line retrieval prototype with frozen retrieval expe
 | Ingestion | 55 source-linked passages, code preserved, repeatable extraction | General Sphinx parsing is not implemented; inspect source artifacts when expanding |
 | Retrieval | BM25, local MiniLM, equal-weight RRF, CLI search, 97 embedding windows, vector cache | BM25 remains provisional default; future changes need fresh independent evaluation |
 | Retrieval evaluation | 30 questions, 20/10 split, tuning reports, frozen held-out comparison, 35 tests | Independent human label review; larger and more complete relevance judgments |
-| Answer generation | Generation package placeholder only | Choose provider/model, evidence assembly, answer generation, reference mapping, failure handling |
+| Answer generation | Local Ollama/qwen3:1.7b candidate selected; answer schema, parser, and client Protocol tested | Install and validate runtime/model; evidence assembly, answer generation, reference mapping, failure handling |
 | Evidence sufficiency | Unsupported questions are labeled and inspected | Implement insufficient-evidence behavior; evaluate incorrect answers and false refusals |
 | Web application | Flask factory and GET /health; Flask also exposes its standard static route | POST query route, validation, service integration, templates, evidence display, user-facing errors |
 | End-to-end evaluation | Retrieval-level evidence only | Answer correctness, citation support, groundedness, abstention, latency, cost, and failure cases |
@@ -62,4 +62,8 @@ Reranking remains optional and should be introduced only if evidence justifies i
 
 ## Baseline checkpoint
 
-A local Git repository on `main` and the `retrieval-v1-baseline` checkpoint preserve this implementation before generation work. See [version control](version-control.md). The project owner selected local answer generation; the generative model and runtime are still to be chosen.
+A local Git repository on `main` and the `retrieval-v1-baseline` checkpoint preserve this implementation before generation work. See [version control](version-control.md). The project owner selected local answer generation; Ollama/qwen3:1.7b is now the initial selected candidate, with installation and live validation pending.
+
+## Step 2 completed
+
+See [local generation selection](local-generation-plan.md) and [answer contract](answer-contract.md). Hardware inspection and contract tests are complete; no runtime/model has been installed or live answer generated in this step.

@@ -61,3 +61,7 @@ Continue with [reciprocal rank fusion](hybrid-retrieval.md) for rank-based combi
 ## Frozen evaluation and overall progress
 
 Read [the held-out experiment](held-out-evaluation.md) for the freeze procedure and its findings, then [implementation status](implementation-status.md) for the complete plan and remaining application work.
+
+## Local generation selection and contracts
+
+Read [the hardware-based selection](local-generation-plan.md) and [answer contract](answer-contract.md). Notice the separation between model output, reference validation, application-owned citations, and future HTTP handling.
