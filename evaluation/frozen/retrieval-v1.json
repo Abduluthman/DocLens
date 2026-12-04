@@ -1,0 +1,47 @@
+{
+  "id": "retrieval-v1",
+  "created_at_utc": "2026-12-04T05:53:15.365277+00:00",
+  "selection_before_evaluation": {
+    "retriever": "keyword",
+    "top_k": 5,
+    "reason": "BM25 had strongest selected-label tuning recall@5; semantic and equal-weight hybrid were retained as comparison candidates."
+  },
+  "cutoffs": [
+    1,
+    3,
+    5
+  ],
+  "primary_metric": "mean passage recall@5 on supported questions",
+  "label_review": "Agent source review completed; independent human review pending. Labels are not exhaustive.",
+  "policy": "Do not retune candidates on held-out results. New development driven by these results needs fresh independent evaluation data for a new final claim.",
+  "files": {
+    "data/processed/flask-passages.jsonl": "e72e93928e209821bdcedf0ea7e6aa6b9e6687b9d200e07ad9b4f8c5e2e05707",
+    "docs/corpus/flask.json": "fc76666fa64f44cbf877a178677c169537cea4b92f2d33add4d35871c7492175",
+    "docs/models/hybrid.json": "2e94a910e1f9d176a6311610fa29196e012df62c9caa8311074aa42e8a6bedbf",
+    "docs/models/minilm-files.json": "ac0aa2f77dad94280fcb146cb3ee4dea5ab0b60f75358783a09afdde36224444",
+    "docs/models/minilm.json": "9ad5cbc734afc207dae8ecca5953766569e27ea7e874e2a18faf66d28f88cd07",
+    "evaluation/datasets/held_out.jsonl": "213ac8137be919f51f16fc8f243c08d2631beaad0caa185d39bcf32939d7ed5f",
+    "evaluation/datasets/manifest.json": "04ffb179d07206ed88594eeee1b3281d4a8e489fda3044710d5be7accb977301",
+    "evaluation/datasets/tuning.jsonl": "cdbb89156fa997dca00e2f5806691bbab8e870d77dc64de42da7abd55a08e966",
+    "pyproject.toml": "dbc22a3b2fa52260f3e39e84c54f0304a78434a8bda4f19f6e90264665279434",
+    "requirements-semantic.txt": "2725a493c9a58d17a13915a903863a984c6c5f408d80c99b27c8ebd29ddd024a",
+    "scripts/compare_retrieval.py": "504ae425d29ab56b9c24ef1cea28b5af6b88727848a6d5c503e6817127ca4034",
+    "scripts/evaluate_held_out.py": "282c16128337acb856f8b74239b627b0d72d93c18ffc076495f054b191e49fe4",
+    "scripts/freeze_retrieval.py": "17e7fe377714f4139fcd66ab5501815902904e22783fa587c09f82be2a593097",
+    "src/doclens/rag/retrieval/__init__.py": "c821a9aab83316f5e4c3c1668fe931da5413266756a554ca3ba792841a428e72",
+    "src/doclens/rag/retrieval/dataset.py": "6bd8130c0fe4f5c2db52b12ba73157df2540d0d93db410f538aded347a320089",
+    "src/doclens/rag/retrieval/evaluation.py": "0cc077edb161f8c608580a71d694b8f5fb6c7965f4c0c0d118e495bbfd0b2f0c",
+    "src/doclens/rag/retrieval/freeze.py": "f5a3424630718ac63b4e4e8d957bd735f74c8447f5cda11ddf6cf590df369ecf",
+    "src/doclens/rag/retrieval/hybrid.py": "590085f188bfd1320c885bd93a240eb5e05da73f4f610a199c564023d623a4fe",
+    "src/doclens/rag/retrieval/keyword.py": "785839bfd68b0e575b37fb295793230f9ab5c051a07c2809198b833b2ef2c407",
+    "src/doclens/rag/retrieval/semantic.py": "8d8db4011a28f51ddbea8d72b1dd3e65a93de8a5c58cf39bc44da7a16507bca9"
+  },
+  "packages": {
+    "sentence-transformers": "5.7.0",
+    "transformers": "4.57.6",
+    "torch": "2.15.0+cpu",
+    "numpy": "2.5.5",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.18.1"
+  }
+}

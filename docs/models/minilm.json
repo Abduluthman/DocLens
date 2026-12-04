@@ -1,0 +1,17 @@
+{
+  "model_id": "sentence-transformers/all-MiniLM-L6-v2",
+  "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "device": "cpu",
+  "max_seq_length": 256,
+  "normalize_embeddings": true,
+  "dimensions": 384,
+  "license": "Apache-2.0",
+  "window_tokens": 220,
+  "window_overlap": 32,
+  "passage_score": "maximum window cosine similarity",
+  "input_fields": [
+    "headings",
+    "text"
+  ],
+  "torch_num_threads": 4
+}

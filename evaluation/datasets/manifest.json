@@ -1,0 +1,10 @@
+{
+  "version": "questions-v1",
+  "review_status": "Agent source review; independent human review pending",
+  "split_policy": "Existing seed questions stay in tuning. Held-out support passages do not overlap tuning labels. Same corpus, not document-held-out. No new held-out retrieval ranks examined at creation.",
+  "passages_sha256": "e72e93928e209821bdcedf0ea7e6aa6b9e6687b9d200e07ad9b4f8c5e2e05707",
+  "files": {
+    "tuning.jsonl": "cdbb89156fa997dca00e2f5806691bbab8e870d77dc64de42da7abd55a08e966",
+    "held_out.jsonl": "213ac8137be919f51f16fc8f243c08d2631beaad0caa185d39bcf32939d7ed5f"
+  }
+}

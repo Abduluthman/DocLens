@@ -1,0 +1,70 @@
+{
+  "name": "flask-starter",
+  "repository": "https://github.com/pallets/flask",
+  "release": "3.1.2",
+  "commit": "2c1b30d0503cfb064f1cb252e6614a06915a362a",
+  "downloaded_at_utc": "2026-12-03T05:39:57.742699+00:00",
+  "license": "BSD-3-Clause",
+  "files": [
+    {
+      "id": "docs/tutorial/layout.rst",
+      "filename": "docs__tutorial__layout.rst",
+      "download_url": "https://raw.githubusercontent.com/pallets/flask/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/tutorial/layout.rst",
+      "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/tutorial/layout.rst",
+      "reading_url": "https://flask.palletsprojects.com/en/3.1.x/tutorial/layout/",
+      "sha256": "6b1c0b4e5c08d296703c26dd642dbed4097e0745b44d6d175e2a5debd0eed3fd",
+      "bytes": 2942,
+      "kind": "documentation"
+    },
+    {
+      "id": "docs/patterns/appfactories.rst",
+      "filename": "docs__patterns__appfactories.rst",
+      "download_url": "https://raw.githubusercontent.com/pallets/flask/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/patterns/appfactories.rst",
+      "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/patterns/appfactories.rst",
+      "reading_url": "https://flask.palletsprojects.com/en/3.1.x/patterns/appfactories/",
+      "sha256": "af73c96a28f1343bafb20832691088ab5600b67e4af51d79a23dfaabddfa293a",
+      "bytes": 4098,
+      "kind": "documentation"
+    },
+    {
+      "id": "docs/blueprints.rst",
+      "filename": "docs__blueprints.rst",
+      "download_url": "https://raw.githubusercontent.com/pallets/flask/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/blueprints.rst",
+      "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/blueprints.rst",
+      "reading_url": "https://flask.palletsprojects.com/en/3.1.x/blueprints/",
+      "sha256": "0efbff2912d81e24df4e1d9400657a153cbbfe93c9d3035a6e51ae6ba2d34734",
+      "bytes": 12559,
+      "kind": "documentation"
+    },
+    {
+      "id": "docs/config.rst",
+      "filename": "docs__config.rst",
+      "download_url": "https://raw.githubusercontent.com/pallets/flask/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst",
+      "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst",
+      "reading_url": "https://flask.palletsprojects.com/en/3.1.x/config/",
+      "sha256": "096ba095a405c0cc9e6c65f2e0374812a42160703d43445d53879ee8411d02e6",
+      "bytes": 29011,
+      "kind": "documentation"
+    },
+    {
+      "id": "docs/testing.rst",
+      "filename": "docs__testing.rst",
+      "download_url": "https://raw.githubusercontent.com/pallets/flask/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/testing.rst",
+      "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/testing.rst",
+      "reading_url": "https://flask.palletsprojects.com/en/3.1.x/testing/",
+      "sha256": "b7b2c4780508802da18543ec8d1f9fe8a155d26144995ed38b13d39d568c0818",
+      "bytes": 10448,
+      "kind": "documentation"
+    },
+    {
+      "id": "LICENSE.txt",
+      "filename": "LICENSE.txt",
+      "download_url": "https://raw.githubusercontent.com/pallets/flask/2c1b30d0503cfb064f1cb252e6614a06915a362a/LICENSE.txt",
+      "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/LICENSE.txt",
+      "reading_url": null,
+      "sha256": "489a8e1108509ed98a37bb983e11e0f7e1d31f0bd8f99a79c8448e7ff37d07ea",
+      "bytes": 1475,
+      "kind": "license"
+    }
+  ]
+}

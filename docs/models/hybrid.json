@@ -1,0 +1,7 @@
+{
+  "version": "rrf-v1",
+  "rank_constant": 60,
+  "candidate_depth": 10,
+  "weights": "equal",
+  "selection": "Single initial configuration selected before measuring hybrid tuning results; no parameter sweep"
+}

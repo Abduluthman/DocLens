@@ -1,0 +1,9 @@
+# Architecture decisions
+
+Use numbered Markdown records for decisions that affect project structure, dependencies, or behavior. Include status, context, decision, tradeoffs, and links to evidence. Proposed choices are not accepted choices.
+
+- [0001: Python and Flask](0001-python-and-flask.md)
+
+- [0002: Local semantic retrieval](0002-local-semantic-retrieval.md)
+
+- [0003: Local answer generation](0003-local-answer-generation.md)

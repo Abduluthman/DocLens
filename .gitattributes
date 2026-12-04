@@ -1,0 +1,3 @@
+# Preserve exact bytes: the retrieval-v1 experiment records file SHA-256 hashes.
+# Leave line endings unchanged even when a global core.autocrlf setting is enabled.
+* -text whitespace=cr-at-eol
