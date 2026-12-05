@@ -69,3 +69,7 @@ Read [the hardware-based selection](local-generation-plan.md) and [answer contra
 ## Local service implementation
 
 Read [the generation-service walkthrough](local-generation-service.md) for bounded raw prompts, whole-passage selection, source mapping, operational failures, runtime setup, and the difference between unit tests and live acceptance.
+
+## Flask boundary and dependency injection
+
+Read [the API walkthrough](flask-api.md) to understand lazy service construction, injected tests, input limits, process-local concurrency control, and business outcomes versus operational errors.

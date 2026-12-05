@@ -4,7 +4,7 @@ Status reviewed against source files, runtime Flask routes, test output, and ret
 
 ## Current position
 
-DocLens has verified command-line retrieval, frozen retrieval experiments, and an implemented local-generation service/CLI. Ollama and the model are installed, but live generation acceptance is pending memory readiness. A question-and-answer Flask interface is not implemented. The original portfolio scope is unchanged.
+DocLens has verified command-line retrieval, frozen retrieval experiments, and an implemented local-generation service/CLI. Ollama and the model are installed, but live generation acceptance is pending memory readiness. The Flask question API is implemented and tested with controlled services; a browser interface and live HTTP-to-model acceptance remain pending. The original portfolio scope is unchanged.
 
 | Original workstream | Verified implementation | Remaining work |
 | --- | --- | --- |
@@ -15,7 +15,7 @@ DocLens has verified command-line retrieval, frozen retrieval experiments, and a
 | Retrieval evaluation | 30 questions, 20/10 split, tuning reports, frozen held-out comparison, 35 tests | Independent human label review; larger and more complete relevance judgments |
 | Answer generation | Ollama 0.40.21/Qwen3 installed and identified; bounded evidence service, local client, citation mapping, CLI, and unit tests implemented | Obtain and review real local answers once memory is available; verify grounding and unsupported-question behavior |
 | Evidence sufficiency | Unsupported questions are labeled and inspected | Implement insufficient-evidence behavior; evaluate incorrect answers and false refusals |
-| Web application | Flask factory and GET /health; Flask also exposes its standard static route | POST query route, validation, service integration, templates, evidence display, user-facing errors |
+| Web application | Flask factory, GET /health, POST /api/ask, lazy service reuse, request validation, and structured error mapping | Browser form, evidence display, and live HTTP-to-model verification |
 | End-to-end evaluation | Retrieval-level evidence only | Answer correctness, citation support, groundedness, abstention, latency, cost, and failure cases |
 | Portfolio release | Scope, decisions, architecture and measured retrieval reports | Clean-install verification, demo recording, portfolio description, hosting and deployment; a local Git baseline is now established |
 
@@ -71,3 +71,7 @@ See [local generation selection](local-generation-plan.md) and [answer contract]
 ## Step 3 progress: live checks deferred
 
 See [local generation service](local-generation-service.md). Setup and service implementation are checkpointed; 88 tests pass. Actual runtime/model identity checks and memory-guard behavior were verified, but only about 1 GiB RAM was available. The owner chose to free memory later while setup continued. No live answer-quality claim is made.
+
+## Memory-independent API integration
+
+The HTTP boundary is now implemented while model loading remains deferred. See [the API walkthrough](flask-api.md) for request/response contracts and exactly what the tests prove.

@@ -1,6 +1,6 @@
 # DocLens
 
-**Current stage:** verified CLI retrieval plus an implemented local-generation service. The runtime/model are installed; live answers remain unverified because available RAM is below the readiness target. A Flask question interface is not implemented yet. Read [implementation status](docs/implementation-status.md) for the complete plan and [held-out results](docs/held-out-evaluation.md) for the frozen experiment.
+**Current stage:** verified CLI retrieval plus an implemented local-generation service. The runtime/model are installed; live answers remain unverified because available RAM is below the readiness target. The Flask question API is implemented and tested without model loading; the browser interface remains pending. Read [implementation status](docs/implementation-status.md) for the complete plan and [held-out results](docs/held-out-evaluation.md) for the frozen experiment.
 
 A Python and Flask documentation assistant that will answer questions using retrieved source passages and verifiable citations.
 
@@ -108,3 +108,7 @@ Ollama 0.40.21 and qwen3:1.7b are installed locally inside the project. See [the
 ```
 
 These managed commands start and stop their own local-only runtime session. No model or runtime binary is tracked by Git.
+
+## Flask question API
+
+`POST /api/ask` now validates requests and delegates to the local-generation service with structured errors. The API tests run without a model. Live model acceptance is still pending memory readiness. See [the API walkthrough](docs/flask-api.md) for commands and response semantics.

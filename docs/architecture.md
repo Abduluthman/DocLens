@@ -25,4 +25,4 @@ Every passage should carry a stable ID, document ID, source URL, heading, snapsh
 
 ## Implemented today
 
-Implemented: pinned-source downloading, passage extraction, BM25/MiniLM/RRF retrieval, local embedding cache, CLI search, dataset validation, and frozen retrieval evaluation. The Flask layer currently exposes only `/health` plus Flask's standard static route. Generation and the browser query flow in the target diagram are not implemented. See [implementation status](implementation-status.md) for current and target flows.
+Implemented: pinned-source downloading, passage extraction, BM25/MiniLM/RRF retrieval, local embedding cache, CLI search, dataset validation, and frozen retrieval evaluation. The Flask layer exposes `/health`, `POST /api/ask`, and the standard static route. The local generation service is implemented; live model acceptance is pending RAM readiness, and the browser UI is not implemented. See [implementation status](implementation-status.md) for current and target flows.

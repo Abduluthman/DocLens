@@ -35,7 +35,9 @@ Current status: retrieval prototype evaluated; generated answers, query UI, end-
 - [ ] Verify live local inference, grounded answers, and unsupported-question behavior after memory readiness.
 - [ ] Generate answers with passage-linked citations.
 - [ ] Implement insufficient-evidence behavior and inspect failure cases.
-- [ ] Add a simple question-and-answer interface with evidence display.
+- [x] Implement and test POST /api/ask without loading the model.
+- [ ] Add a browser question-and-answer interface with evidence display.
+- [ ] Verify the HTTP-to-local-model path after memory readiness.
 
 ## 4. Measurement and improvements
 
