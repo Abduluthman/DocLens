@@ -70,3 +70,9 @@ After freeing resources, use:
 Repeated readiness checks write an ignored observation under `evaluation/results/`; they do not continuously dirty the curated tracked report. The managed wrapper stops its own server after the action, including when readiness fails. For a persistent server in your own terminal, use `serve_ollama.py` and stop it with Ctrl+C.
 
 **Step 3 is not fully complete:** model loading, structured live answers, source grounding, and real unsupported-question behavior remain to be verified after memory is available. The UI/query endpoint remains Step 4.
+
+## Reading smoke output
+
+The smoke command now prints a BLOCKED, FAILED, or PASSED summary before the diagnostic report path. Saving a JSON report is not success. A memory block stops remaining cases, reports zero model responses when appropriate, and exits nonzero. Older reports without a summary should be read through their per-case error fields.
+
+Virtual-environment activation is optional when using `.\.venv\Scripts\python.exe` directly. In PowerShell, a quoted path alone prints a string; invoke the activation script with `& ".\.venv\Scripts\Activate.ps1"` if activation is desired.
