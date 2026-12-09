@@ -1,0 +1,534 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <title>Design kit · DocLens</title>
+    <link rel="icon" href="assets/brand/favicon.svg" />
+    <link rel="stylesheet" href="styles/tokens.css" />
+    <link rel="stylesheet" href="styles/base.css" />
+    <link rel="stylesheet" href="styles/kit.css" />
+    <script src="scripts/theme.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <div class="kit-shell">
+      <aside class="rail">
+        <a class="brand" href="index.html"
+          ><img
+            class="brand-lockup brand-light"
+            src="assets/brand/lockup-primary.svg"
+            width="178"
+            height="38"
+            alt="DocLens" /><img
+            class="brand-lockup brand-dark"
+            src="assets/brand/lockup-reversed.svg"
+            width="178"
+            height="38"
+            alt="DocLens"
+        /></a>
+        <nav aria-label="Design kit">
+          <a href="#identity">Identity</a><a href="#foundations">Foundations</a
+          ><a href="#components">Components</a><a href="#evidence">Evidence patterns</a
+          ><a href="#screens">Product experience</a><a href="#motion">Motion & access</a
+          ><a href="#data">Data & measurement</a><a href="#refinement">Research & refinement</a
+          ><a href="#handoff">Handoff & governance</a>
+        </nav>
+        <div class="rail-footer">
+          <p class="meta">Design system 1.1<br />December 2026</p>
+          <button data-theme-toggle>Dark theme</button>
+        </div>
+      </aside>
+      <main id="main" class="kit-main" tabindex="-1">
+        <header class="hero">
+          <div class="row between">
+            <span class="eyebrow">The DocLens design kit</span
+            ><span class="badge">Local by design</span>
+          </div>
+          <div class="hero-grid">
+            <div>
+              <h1>Answers deserve a source.</h1>
+              <p class="intro">
+                A focused reading environment for understanding documentation. Thoughtful questions,
+                readable answers, and the evidence always within reach.
+              </p>
+              <div class="row">
+                <a class="button primary" href="prototype.html">Explore the workspace</a
+                ><a class="button" href="docs/implementation.md">Implementation guide</a>
+              </div>
+            </div>
+            <div class="card hero-specimen">
+              <div class="row between">
+                <span class="badge">Example answer</span><span class="meta">Flask 3.1.2</span>
+              </div>
+              <hr class="rule" />
+              <p class="serif">One application factory.<br />Many testing possibilities.</p>
+              <p>
+                Factories let you create application instances with different settings, so each test
+                can exercise the configuration it needs.
+              </p>
+              <a class="badge source" href="prototype.html#source">S1 · Application factories</a>
+              <hr class="rule" />
+              <p class="meta">
+                A citation opens the passage behind the answer. Source linkage is visible;
+                correctness is never implied.
+              </p>
+            </div>
+          </div>
+          <div class="hero-foot">
+            <span>Focus folio / Identity & interface system</span
+            ><span>Python + Flask · No framework dependency</span>
+          </div>
+        </header>
+        <section class="kit-section" id="identity">
+          <p class="eyebrow">Identity</p>
+          <h2>A document, brought into focus.</h2>
+          <p class="section-intro">
+            The Focus folio mark combines a page with a lens. It expresses reading and inspection,
+            rather than artificial intelligence as spectacle.
+          </p>
+          <div class="grid2">
+            <div class="brand-stage">
+              <img src="assets/brand/lockup-primary.svg" alt="DocLens primary logo" />
+            </div>
+            <div class="card">
+              <h3>Precise. Curious. Candid.</h3>
+              <p>
+                Editorial warmth in the reading experience; technical precision in the evidence.
+                Cobalt belongs to actions. Amber belongs to sources. Status colours explain
+                conditions.
+              </p>
+              <p class="meta">
+                Clearspace: ¼ mark width. Full mark: 32px minimum. Below 32px, use the simplified
+                favicon. Never stretch, add effects, or turn the source accent into a success
+                signal.
+              </p>
+              <div class="link-list">
+                <a href="assets/brand/mark-primary.svg" download>Mark</a
+                ><a href="assets/brand/lockup-primary.svg" download>Lockup</a
+                ><a href="comparisons/index.html">Construction & comparison</a>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="kit-section" id="foundations">
+          <p class="eyebrow">Foundations</p>
+          <h2>A quiet frame. A clear voice.</h2>
+          <p class="section-intro">
+            Two typefaces, a four-pixel rhythm, and semantic colours that work across the entire
+            interface.
+          </p>
+          <div class="swatches">
+            <div>
+              <div class="swatch-color" style="background: var(--brand)"></div>
+              <strong>Cobalt</strong><br /><code>--brand</code>
+            </div>
+            <div>
+              <div class="swatch-color" style="background: var(--ink)"></div>
+              <strong>Ink</strong><br /><code>--ink</code>
+            </div>
+            <div>
+              <div class="swatch-color" style="background: var(--surface)"></div>
+              <strong>Paper</strong><br /><code>--surface</code>
+            </div>
+            <div>
+              <div class="swatch-color" style="background: var(--source)"></div>
+              <strong>Source</strong><br /><code>--source</code>
+            </div>
+            <div>
+              <div class="swatch-color" style="background: var(--success)"></div>
+              <strong>Success</strong><br /><code>--success</code>
+            </div>
+            <div>
+              <div class="swatch-color" style="background: var(--danger)"></div>
+              <strong>Error</strong><br /><code>--danger</code>
+            </div>
+          </div>
+          <div class="grid2" style="margin-top: 32px">
+            <div class="card">
+              <p class="sample-label">Newsreader / Reading & expression</p>
+              <p class="type-display">Read deeper.<br />Know why.</p>
+              <p class="sample-label">Manrope / Interface & explanation</p>
+              <p>
+                The best answer gives you enough context to understand it, and enough evidence to
+                inspect it.
+              </p>
+              <p class="sample-label">System mono / Technical identifiers</p>
+              <code>docs/patterns/appfactories.rst</code>
+              <p class="meta" style="margin-top: 16px">
+                Bundled variable WOFF2 fonts. OFL licences included. Body 16px / 1.65; labels 14px;
+                secondary metadata 13px.
+              </p>
+            </div>
+            <div class="card">
+              <h3>Space creates hierarchy</h3>
+              <div class="spacing-demo">
+                <div>
+                  <div class="spacebar" style="height: 4px"></div>
+                  <small>4</small>
+                </div>
+                <div>
+                  <div class="spacebar" style="height: 8px"></div>
+                  <small>8</small>
+                </div>
+                <div>
+                  <div class="spacebar" style="height: 12px"></div>
+                  <small>12</small>
+                </div>
+                <div>
+                  <div class="spacebar" style="height: 16px"></div>
+                  <small>16</small>
+                </div>
+                <div>
+                  <div class="spacebar" style="height: 24px"></div>
+                  <small>24</small>
+                </div>
+                <div>
+                  <div class="spacebar" style="height: 32px"></div>
+                  <small>32</small>
+                </div>
+                <div>
+                  <div class="spacebar" style="height: 48px"></div>
+                  <small>48</small>
+                </div>
+                <div>
+                  <div class="spacebar" style="height: 64px"></div>
+                  <small>64</small>
+                </div>
+              </div>
+              <hr class="rule" />
+              <p>
+                6px controls, 12px cards, 20px feature surfaces. Borders carry structure; shadows
+                are reserved for overlays.
+              </p>
+              <p class="meta">
+                Desktop: 12 columns, 24px gutters. Tablet: 8 columns, 24px gutters. Mobile: 4
+                columns, 16px gutters. Reading width never exceeds 68ch.
+              </p>
+            </div>
+          </div>
+        </section>
+        <section class="kit-section" id="components">
+          <p class="eyebrow">Components</p>
+          <h2>Familiar controls. Deliberate states.</h2>
+          <p class="section-intro">
+            Native HTML keeps the kit portable to Flask templates. Each control carries a clear
+            label, a visible focus state, and enough space to use comfortably.
+          </p>
+          <div class="grid2">
+            <div class="card">
+              <h3>Actions</h3>
+              <p class="sample-label">Default / Hover / Active / Focus via interaction</p>
+              <div class="row">
+                <button
+                  class="primary"
+                  data-tone="success"
+                  data-toast="Example confirmation. No setting was changed."
+                >
+                  Show confirmation</button
+                ><button data-dialog>Runtime details</button
+                ><button
+                  class="danger"
+                  data-tone="error"
+                  data-toast="Example error: the local runtime is unavailable."
+                >
+                  Show error notice
+                </button>
+              </div>
+              <div id="toast" class="notice toast" role="status" hidden>
+                <div class="toast-content">
+                  <p id="toast-text"></p>
+                  <button class="toast-close" type="button" aria-label="Dismiss example notice">
+                    Dismiss
+                  </button>
+                </div>
+              </div>
+              <p class="sample-label">Disabled / Loading specimen</p>
+              <div class="row">
+                <button disabled>Unavailable</button
+                ><button disabled><span class="spinner" aria-hidden="true"></span>Working…</button>
+              </div>
+              <hr class="rule" />
+              <div class="row">
+                <span class="badge success">Evidence available</span
+                ><span class="badge source">Memory limited</span
+                ><span class="badge error">Runtime unavailable</span>
+              </div>
+            </div>
+            <form class="card" id="sample-form">
+              <h3>Fields & validation</h3>
+              <label for="sample-question">Question</label
+              ><input
+                id="sample-question"
+                required
+                maxlength="1000"
+                placeholder="What would you like to understand?"
+                aria-describedby="sample-help sample-result"
+              />
+              <p id="sample-help" class="meta">
+                Use a specific question. Maximum 1,000 characters.
+              </p>
+              <label for="sample-select">Example collection</label
+              ><select id="sample-select">
+                <option>Flask 3.1.2 documentation</option>
+              </select>
+              <div class="row" style="margin-top: 20px">
+                <button class="primary">Validate example</button>
+              </div>
+              <p id="sample-result" role="status" class="field-error"></p>
+            </form>
+          </div>
+          <div class="grid2" style="margin-top: 24px">
+            <div class="notice warning">
+              <strong>Memory below the target</strong>
+              <p>Free unused memory, then check readiness again. Your question stays in place.</p>
+            </div>
+            <div class="notice error">
+              <strong>The local runtime is unavailable</strong>
+              <p>
+                Start your configured runtime and retry. This is a service problem, not an evidence
+                gap.
+              </p>
+            </div>
+          </div>
+          <details>
+            <summary>Menus, disclosures & dialogs</summary>
+            <p>
+              This disclosure uses native keyboard behaviour. Runtime details opens a native modal
+              dialog with Escape support, focus containment and focus return. Notifications use a
+              polite status region, and remain visible until replaced.
+            </p>
+          </details>
+        </section>
+        <section class="kit-section" id="evidence">
+          <p class="eyebrow">Evidence patterns</p>
+          <h2>Show the passage, not a confidence score.</h2>
+          <p class="section-intro">
+            Answer text and supporting evidence form one experience. A citation is a route to
+            inspection; it is not proof of entailment.
+          </p>
+          <div class="grid2">
+            <div class="card">
+              <div class="row between">
+                <h3>Application factories</h3>
+                <span class="badge source">S1</span>
+              </div>
+              <p>
+                “You can have instances of the application with different settings to test every
+                case.”
+              </p>
+              <hr class="rule" />
+              <p class="mono meta">docs/patterns/appfactories.rst<br />Lines 4–20 · Flask 3.1.2</p>
+              <a href="prototype.html#source">Inspect this source</a>
+            </div>
+            <div class="card">
+              <h3>When there is no supported answer</h3>
+              <p>“I couldn’t find enough evidence in this collection to answer that question.”</p>
+              <p class="muted">
+                Offer a narrower question or a review of available documents. Never replace an
+                evidence gap with an invented answer.
+              </p>
+              <p class="meta">
+                Keep source text literal and render it as text. Preserve release, passage identity
+                and original source link.
+              </p>
+            </div>
+          </div>
+          <details>
+            <summary>The complete state model</summary>
+            <p>
+              Empty → preparing example → answered or insufficient evidence. Runtime unavailable,
+              memory limited, busy, timeout, oversized context and invalid model output are distinct
+              error conditions. A cancelled browser request does not guarantee backend cancellation.
+            </p>
+          </details>
+        </section>
+        <section class="kit-section" id="screens">
+          <p class="eyebrow">Product experience</p>
+          <h2>One workspace, at every size.</h2>
+          <p class="section-intro">
+            Ask, read, inspect. Supporting views expose the collection and the limits of evaluation
+            without distracting from the question.
+          </p>
+          <div class="grid3">
+            <a class="screen-preview" href="prototype.html"
+              ><span class="badge">Desktop</span>
+              <h3 style="margin-top: 24px">Evidence beside<br />the answer.</h3>
+              <p class="muted">
+                Persistent navigation, a focused question composer, and a dedicated source column.
+              </p>
+              <span class="meta">Workspace · Documents · Evaluation · Settings</span></a
+            ><a class="screen-preview" href="prototype.html?view=documents"
+              ><span class="badge">Tablet</span>
+              <h3 style="margin-top: 24px">A collection<br />you can inspect.</h3>
+              <p class="muted">
+                Source details move below the answer. Navigation becomes a compact horizontal strip.
+              </p>
+              <span class="meta">768–1099px · Two-column supporting views</span></a
+            ><a class="screen-preview" href="prototype.html?state=memory"
+              ><span class="badge">Mobile</span>
+              <h3 style="margin-top: 24px">Keep the question.<br />Explain the block.</h3>
+              <p class="muted">
+                One reading column, full-width fields, inline evidence and clear recovery guidance.
+              </p>
+              <span class="meta">320–767px · 44px minimum touch targets</span></a
+            >
+          </div>
+        </section>
+        <section class="kit-section" id="motion">
+          <p class="eyebrow">Motion & access</p>
+          <h2>Feedback you can follow.</h2>
+          <p class="section-intro">
+            Motion explains a change. It never delays reading, distracts from evidence, or disguises
+            an unknown runtime duration.
+          </p>
+          <div class="grid2">
+            <div class="card">
+              <h3>Motion contract</h3>
+              <p>
+                120ms for control feedback. 180ms for selection changes. 280ms maximum for optional
+                panel transitions. No parallax, autoplay or animated answer typing.
+              </p>
+              <p class="meta">
+                Reduced motion removes animation and smooth scrolling. Loading retains a text label
+                even when the spinner stops.
+              </p>
+            </div>
+            <div class="card">
+              <h3>Access by default</h3>
+              <p>
+                Visible 3px focus outlines, descriptive labels, a skip link, native dialogs, text
+                with status colours, and a persistent place in the reading flow.
+              </p>
+              <p class="meta">
+                Normal text contrast ≥4.5:1; control boundaries and focus ≥3:1. Decorative dividers
+                are not control boundaries.
+              </p>
+            </div>
+          </div>
+        </section>
+        <section class="kit-section" id="data">
+          <p class="eyebrow">Data & measurement</p>
+          <h2>Small studies need clear context.</h2>
+          <p class="section-intro">
+            Visualise retrieval measurements with named axes, exact values, and a table. These
+            values are not answer confidence or model accuracy.
+          </p>
+          <div class="card">
+            <div class="row between">
+              <h3>Mean recall at 5</h3>
+              <span class="badge">Frozen retrieval-v1</span>
+            </div>
+            <p class="muted">
+              8 supported held-out questions · 2 unsupported questions reported separately
+            </p>
+            <div class="mini-bars">
+              <div>
+                <div class="row between"><span>BM25</span><span>0.875</span></div>
+                <div class="bar-track"><div class="bar-fill" style="width: 87.5%"></div></div>
+              </div>
+              <div>
+                <div class="row between"><span>MiniLM</span><span>1.000</span></div>
+                <div class="bar-track"><div class="bar-fill teal" style="width: 100%"></div></div>
+              </div>
+              <div>
+                <div class="row between"><span>Hybrid</span><span>1.000</span></div>
+                <div class="bar-track"><div class="bar-fill amber" style="width: 100%"></div></div>
+              </div>
+            </div>
+            <p class="meta" style="margin-top: 20px">
+              Scale 0–1. Agent-reviewed labels; independent human review pending. The held-out set
+              is now exposed. This small sample does not establish general performance.
+            </p>
+            <a href="prototype.html?view=evaluation">Open the measurement table</a>
+          </div>
+        </section>
+        <section class="kit-section" id="refinement">
+          <p class="eyebrow">Refinement 1.1</p>
+          <h2>Evidence behind the design.</h2>
+          <p class="section-intro">
+            The original kit has been challenged against product needs, current research, vector
+            construction and accessibility requirements. The result keeps the useful reading system
+            and corrects its weaker details.
+          </p>
+          <div class="grid2">
+            <div class="card">
+              <h3>Inspect the identity</h3>
+              <p>
+                Compare the original and refined marks at actual sizes from 16 to 1024px. Editable
+                masters and original assets remain available.
+              </p>
+              <a class="button" href="comparisons/index.html">Open before / after review</a>
+            </div>
+            <div class="card">
+              <h3>Review the reasoning</h3>
+              <div class="stack">
+                <p><a href="docs/research/ai-slop.md">AI slop research and evidence</a></p>
+                <p><a href="docs/quality-framework.md">Quality framework</a></p>
+                <p><a href="docs/research/comparative.md">Comparable products and standards</a></p>
+                <p><a href="docs/original-audit.md">Original kit audit</a></p>
+                <p><a href="docs/qa-acceptance.md">Acceptance checks and limitations</a></p>
+                <p><a href="docs/completion-report.md">Completion report</a></p>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="kit-section" id="handoff">
+          <p class="eyebrow">Handoff & governance</p>
+          <h2>Built to adopt, easy to question.</h2>
+          <p class="section-intro">
+            The design kit is separate from the running application. Shared tokens and reusable CSS
+            provide the bridge to a future Flask interface.
+          </p>
+          <div class="grid2">
+            <div class="card">
+              <h3>Start with the source of truth</h3>
+              <div class="stack">
+                <p>
+                  <a href="tokens/tokens.json">Semantic tokens</a><br /><span class="meta"
+                    >Canonical values for both themes.</span
+                  >
+                </p>
+                <p>
+                  <a href="docs/components.md">Component contracts</a><br /><span class="meta"
+                    >Anatomy, states, keyboard and content rules.</span
+                  >
+                </p>
+                <p>
+                  <a href="docs/implementation.md">Flask adoption guide</a><br /><span class="meta"
+                    >Map the API honestly; preserve escaping and error states.</span
+                  >
+                </p>
+              </div>
+            </div>
+            <div class="card">
+              <h3>Review before release</h3>
+              <p><a href="docs/audit.md">Critical audit & verification record</a></p>
+              <p><a href="docs/discovery.md">Reference review & decisions</a></p>
+              <p><a href="README.md">Complete file guide</a></p>
+              <p class="meta">
+                Version 1.1.0 · Update tokens first, regenerate CSS, inspect both themes, then
+                record the change. Live generation remains unverified.
+              </p>
+            </div>
+          </div>
+        </section>
+        <footer class="footer">
+          DocLens · Focus folio · A local design reference, not a connected application.
+        </footer>
+      </main>
+    </div>
+    <dialog id="runtime-dialog" aria-labelledby="dialog-title">
+      <h2 id="dialog-title">Runtime details</h2>
+      <p>This kit does not contact the runtime or load a model.</p>
+      <p class="muted">
+        Configured: Qwen3 1.7B · Q4_K_M. Model identity has been checked in the application; live
+        generation has not been verified.
+      </p>
+      <form method="dialog"><button class="primary">Close details</button></form>
+    </dialog>
+
+    <script src="scripts/kit.js"></script>
+  </body>
+</html>

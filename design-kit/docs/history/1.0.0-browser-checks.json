@@ -1,0 +1,348 @@
+{
+  "date": "2026-12-06",
+  "browser": "Microsoft Edge / Playwright CLI",
+  "results": [
+    {
+      "name": "Tabs: Right selects Evidence",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Tabs: Home selects Answer",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Citation moves focus to source",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Memory error hides stale answer and source",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "State insufficient has recovery text",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "State offline has recovery text",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "State busy has recovery text",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "State timeout has recovery text",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "State invalid has recovery text",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "State context has recovery text",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Whitespace question rejected",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Pending example prevents double submit",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Cancellation restores controls",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Example completes with authorship disclosure",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Clipboard reports real outcome",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Pinned collection has five correct files",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Evaluation has denominator caveat",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Settings separates liveness/readiness",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "light 320px workspace: no page overflow",
+      "passed": true,
+      "detail": "{\"content\":320,\"viewport\":320}"
+    },
+    {
+      "name": "light 320px documents: no page overflow",
+      "passed": true,
+      "detail": "{\"content\":320,\"viewport\":320}"
+    },
+    {
+      "name": "light 320px evaluation: no page overflow",
+      "passed": true,
+      "detail": "{\"content\":320,\"viewport\":320}"
+    },
+    {
+      "name": "light 320px settings: no page overflow",
+      "passed": true,
+      "detail": "{\"content\":320,\"viewport\":320}"
+    },
+    {
+      "name": "light 390px workspace: no page overflow",
+      "passed": true,
+      "detail": "{\"content\":390,\"viewport\":390}"
+    },
+    {
+      "name": "light 390px documents: no page overflow",
+      "passed": true,
+      "detail": "{\"content\":390,\"viewport\":390}"
+    },
+    {
+      "name": "light 390px evaluation: no page overflow",
+      "passed": true,
+      "detail": "{\"content\":390,\"viewport\":390}"
+    },
+    {
+      "name": "light 390px settings: no page overflow",
+      "passed": true,
+      "detail": "{\"content\":390,\"viewport\":390}"
+    },
+    {
+      "name": "light 768px workspace: no page overflow",
+      "passed": true,
+      "detail": "{\"content\":768,\"viewport\":768}"
+    },
+    {
+      "name": "light 768px documents: no page overflow",
+      "passed": true,
+      "detail": "{\"content\":768,\"viewport\":768}"
+    },
+    {
+      "name": "light 768px evaluation: no page overflow",
+      "passed": true,
+      "detail": "{\"content\":768,\"viewport\":768}"
+    },
+    {
+      "name": "light 768px settings: no page overflow",
+      "passed": true,
+      "detail": "{\"content\":768,\"viewport\":768}"
+    },
+    {
+      "name": "light 1440px workspace: no page overflow",
+      "passed": true,
+      "detail": "{\"content\":1440,\"viewport\":1440}"
+    },
+    {
+      "name": "light 1440px documents: no page overflow",
+      "passed": true,
+      "detail": "{\"content\":1440,\"viewport\":1440}"
+    },
+    {
+      "name": "light 1440px evaluation: no page overflow",
+      "passed": true,
+      "detail": "{\"content\":1440,\"viewport\":1440}"
+    },
+    {
+      "name": "light 1440px settings: no page overflow",
+      "passed": true,
+      "detail": "{\"content\":1440,\"viewport\":1440}"
+    },
+    {
+      "name": "dark 320px workspace: no page overflow",
+      "passed": true,
+      "detail": "{\"content\":320,\"viewport\":320}"
+    },
+    {
+      "name": "dark 320px documents: no page overflow",
+      "passed": true,
+      "detail": "{\"content\":320,\"viewport\":320}"
+    },
+    {
+      "name": "dark 320px evaluation: no page overflow",
+      "passed": true,
+      "detail": "{\"content\":320,\"viewport\":320}"
+    },
+    {
+      "name": "dark 320px settings: no page overflow",
+      "passed": true,
+      "detail": "{\"content\":320,\"viewport\":320}"
+    },
+    {
+      "name": "dark 390px workspace: no page overflow",
+      "passed": true,
+      "detail": "{\"content\":390,\"viewport\":390}"
+    },
+    {
+      "name": "dark 390px documents: no page overflow",
+      "passed": true,
+      "detail": "{\"content\":390,\"viewport\":390}"
+    },
+    {
+      "name": "dark 390px evaluation: no page overflow",
+      "passed": true,
+      "detail": "{\"content\":390,\"viewport\":390}"
+    },
+    {
+      "name": "dark 390px settings: no page overflow",
+      "passed": true,
+      "detail": "{\"content\":390,\"viewport\":390}"
+    },
+    {
+      "name": "dark 768px workspace: no page overflow",
+      "passed": true,
+      "detail": "{\"content\":768,\"viewport\":768}"
+    },
+    {
+      "name": "dark 768px documents: no page overflow",
+      "passed": true,
+      "detail": "{\"content\":768,\"viewport\":768}"
+    },
+    {
+      "name": "dark 768px evaluation: no page overflow",
+      "passed": true,
+      "detail": "{\"content\":768,\"viewport\":768}"
+    },
+    {
+      "name": "dark 768px settings: no page overflow",
+      "passed": true,
+      "detail": "{\"content\":768,\"viewport\":768}"
+    },
+    {
+      "name": "dark 1440px workspace: no page overflow",
+      "passed": true,
+      "detail": "{\"content\":1440,\"viewport\":1440}"
+    },
+    {
+      "name": "dark 1440px documents: no page overflow",
+      "passed": true,
+      "detail": "{\"content\":1440,\"viewport\":1440}"
+    },
+    {
+      "name": "dark 1440px evaluation: no page overflow",
+      "passed": true,
+      "detail": "{\"content\":1440,\"viewport\":1440}"
+    },
+    {
+      "name": "dark 1440px settings: no page overflow",
+      "passed": true,
+      "detail": "{\"content\":1440,\"viewport\":1440}"
+    },
+    {
+      "name": "Confirmation demo is explicit and semantic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Error demo announces recovery condition",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Native dialog opened",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Dialog contains focus",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Escape closes and returns focus",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Handbook light 320px: no page overflow",
+      "passed": true,
+      "detail": "{\"content\":320,\"viewport\":320}"
+    },
+    {
+      "name": "Handbook light 390px: no page overflow",
+      "passed": true,
+      "detail": "{\"content\":390,\"viewport\":390}"
+    },
+    {
+      "name": "Handbook light 768px: no page overflow",
+      "passed": true,
+      "detail": "{\"content\":768,\"viewport\":768}"
+    },
+    {
+      "name": "Handbook light 1440px: no page overflow",
+      "passed": true,
+      "detail": "{\"content\":1440,\"viewport\":1440}"
+    },
+    {
+      "name": "Handbook dark 320px: no page overflow",
+      "passed": true,
+      "detail": "{\"content\":320,\"viewport\":320}"
+    },
+    {
+      "name": "Handbook dark 390px: no page overflow",
+      "passed": true,
+      "detail": "{\"content\":390,\"viewport\":390}"
+    },
+    {
+      "name": "Handbook dark 768px: no page overflow",
+      "passed": true,
+      "detail": "{\"content\":768,\"viewport\":768}"
+    },
+    {
+      "name": "Handbook dark 1440px: no page overflow",
+      "passed": true,
+      "detail": "{\"content\":1440,\"viewport\":1440}"
+    },
+    {
+      "name": "Reduced motion removes spinner animation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Bundled fonts loaded",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "No model API calls",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "No uncaught browser errors",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "name": "Theme preference persists across reload",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "errors": [],
+  "apiCalls": []
+}

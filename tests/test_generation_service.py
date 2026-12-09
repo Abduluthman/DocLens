@@ -98,3 +98,38 @@ def test_empty_passage_content_does_not_trigger_inference():
     response=AnswerService(Retriever([source(text=" ")]),client).ask("factory?")
     assert response["status"]=="insufficient_evidence"
     assert not client.calls
+
+
+@pytest.mark.parametrize("profile", ["grounded-v1", "evidence-decision-v2"])
+def test_selected_profile_reaches_client_without_changing_schema_or_guard(profile):
+    from doclens.rag.generation.context import PROMPT_PROFILES
+    client = Client()
+    service = AnswerService(Retriever([source()]), client, prompt_profile=profile)
+    service.ask("How do factories help?")
+    sent = client.calls[0]
+    assert sent["messages"][0]["content"].startswith(PROMPT_PROFILES[profile])
+    assert fits_context(sent["messages"], 4096, 384)
+    assert sent["schema"] == build_messages("How do factories help?", [
+        {"id": "S1", "text": source()["text"], "headings": source()["headings"], "release": "3.1.2"}
+    ])[1]
+    with pytest.raises(ContextBudgetError):
+        AnswerService(Retriever([source(text="x"*10000)]), Client(), prompt_profile=profile).ask("factory?")
+
+
+def test_prompt_profiles_keep_context_selection_identical_at_byte_boundary():
+    from doclens.rag.generation.context import PROMPT_PROFILES
+    assert len(PROMPT_PROFILES["grounded-v1"].encode()) == len(PROMPT_PROFILES["evidence-decision-v2"].encode())
+    client = Client()
+    services = [AnswerService(Retriever([source("a", "a"*1800), source("b", "b"*1200)]), client,
+                              prompt_profile=profile) for profile in PROMPT_PROFILES]
+    results = [s.ask("factory?") for s in services]
+    assert results[0]["evidence"] == results[1]["evidence"]
+    assert services[0].last_context_summary == services[1].last_context_summary
+    assert len(results[0]["evidence"]) == 1
+
+
+def test_unknown_prompt_profile_fails_before_generation():
+    client = Client()
+    with pytest.raises(ValueError, match="Unknown prompt profile"):
+        AnswerService(Retriever([source()]), client, prompt_profile="typo")
+    assert not client.calls

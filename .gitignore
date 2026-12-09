@@ -21,3 +21,7 @@ evaluation/results/*
 !evaluation/results/.gitkeep
 .build-tmp/
 .models/
+
+# Local browser verification artifacts
+/output/
+.playwright-cli/

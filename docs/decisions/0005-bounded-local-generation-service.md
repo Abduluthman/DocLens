@@ -16,4 +16,4 @@ Install the official pinned standalone runtime under ignored project storage. In
 
 The 4 GiB available-memory target is a project readiness target, not a model-fit guarantee. The owner deferred freeing memory while setup proceeds. Unit tests do not establish model grounding, abstention accuracy, or injection resistance. The historical retrieval-v1 experiment remains unchanged; exposed examples may be used for regression, not a new independent quality claim.
 
-See [the service walkthrough](../local-generation-service.md) for operation and remaining acceptance checks.
+See [the service walkthrough](../guides/local-generation-service.md) for operation and remaining acceptance checks.

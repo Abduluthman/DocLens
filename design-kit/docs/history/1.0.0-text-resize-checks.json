@@ -1,0 +1,16 @@
+[
+  {
+    "file": "index.html",
+    "condition": "200% root text size",
+    "width": 1440,
+    "content": 1440,
+    "passed": true
+  },
+  {
+    "file": "prototype.html",
+    "condition": "200% root text size",
+    "width": 1440,
+    "content": 1440,
+    "passed": true
+  }
+]

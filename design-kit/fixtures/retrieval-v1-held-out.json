@@ -1,0 +1,3780 @@
+{
+  "freeze_id": "retrieval-v1",
+  "freeze_sha256": "09869c0256dbbb192c875dd4e3b4147da3cfa8102734e80c336055c676ec55a2",
+  "split": "held_out",
+  "selection_before_evaluation": {
+    "retriever": "keyword",
+    "top_k": 5,
+    "reason": "BM25 had strongest selected-label tuning recall@5; semantic and equal-weight hybrid were retained as comparison candidates."
+  },
+  "label_review": "Agent source review completed; independent human review pending. Labels are not exhaustive.",
+  "question_count": 10,
+  "semantic_fingerprint": "72292b676ad02da6e686a0769235a0a30863405486f6c04308745eb7dd85c9b2",
+  "window_count": 97,
+  "results": {
+    "keyword": [
+      {
+        "top_k": 1,
+        "answerable_count": 8,
+        "unsupported_count": 2,
+        "mean_recall_at_k": 0.875,
+        "mrr_at_k": 0.875,
+        "unsupported_with_results": 2,
+        "questions": [
+          {
+            "id": "q21",
+            "question": "What does SECRET_KEY protect in Flask, and what type of value should it have?",
+            "answerable": true,
+            "first_relevant_rank": null,
+            "recall_at_k": 0.0,
+            "reciprocal_rank_at_k": 0,
+            "results": [
+              {
+                "passage_id": "64a80306de1799e04df6ded8d26d2566455cadb09e74e278e5108cf218b52120",
+                "score": 8.030940975765215,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst#L264-L299",
+                "headings": [
+                  "Configuration Handling",
+                  "Builtin Configuration Values"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "q22",
+            "question": "What is SECRET_KEY_FALLBACKS for, and do all extensions necessarily support it?",
+            "answerable": true,
+            "first_relevant_rank": 1,
+            "recall_at_k": 1.0,
+            "reciprocal_rank_at_k": 1.0,
+            "results": [
+              {
+                "passage_id": "afbfa81fe2faba9a9d83c38ed70218c64d9fac06abdde1f293bf15f76a986aa7",
+                "score": 9.20802935529202,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst#L128-L152",
+                "headings": [
+                  "Configuration Handling",
+                  "Builtin Configuration Values"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "q23",
+            "question": "My test stops at a redirect. How can I follow it and inspect the responses along the way?",
+            "answerable": true,
+            "first_relevant_rank": 1,
+            "recall_at_k": 1.0,
+            "reciprocal_rank_at_k": 1.0,
+            "results": [
+              {
+                "passage_id": "9e73d23a0d5089c866d9aa3eaef56e934d482fc5377dcf3bbebae51e8ec02d71",
+                "score": 11.855512209933725,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/testing.rst#L182-L199",
+                "headings": [
+                  "Testing Flask Applications",
+                  "Following Redirects"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "q24",
+            "question": "How can I set session values before a request without logging in through a route?",
+            "answerable": true,
+            "first_relevant_rank": 1,
+            "recall_at_k": 1.0,
+            "reciprocal_rank_at_k": 1.0,
+            "results": [
+              {
+                "passage_id": "2a96d0cd15e48a9a0a37b225f9f69d4bea392e9358846b0d29249005e1a74320",
+                "score": 15.862125968852048,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/testing.rst#L205-L243",
+                "headings": [
+                  "Testing Flask Applications",
+                  "Accessing and Modifying the Session"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "q25",
+            "question": "How do I execute an application CLI command during a test and capture its output?",
+            "answerable": true,
+            "first_relevant_rank": 1,
+            "recall_at_k": 1.0,
+            "reciprocal_rank_at_k": 1.0,
+            "results": [
+              {
+                "passage_id": "9a64ad1fc89f4827388d2c407f528b56d9f3a4c830cf73d97c54c8b7745080e3",
+                "score": 13.747493796967598,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/testing.rst#L248-L272",
+                "headings": [
+                  "Testing Flask Applications",
+                  "Running Commands with the CLI Runner"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "q26",
+            "question": "Does app.test_request_context() automatically execute before_request handlers?",
+            "answerable": true,
+            "first_relevant_rank": 1,
+            "recall_at_k": 1.0,
+            "reciprocal_rank_at_k": 1.0,
+            "results": [
+              {
+                "passage_id": "798d1737a737c885aa6782a042429f7ed766076dc8d04cdc307c5cf537ebb36d",
+                "score": 9.275631403104356,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/testing.rst#L278-L319",
+                "headings": [
+                  "Testing Flask Applications",
+                  "Tests that depend on an Active Context"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "q27",
+            "question": "If an application and a blueprint provide the same relative template path, which takes priority?",
+            "answerable": true,
+            "first_relevant_rank": 1,
+            "recall_at_k": 1.0,
+            "reciprocal_rank_at_k": 1.0,
+            "results": [
+              {
+                "passage_id": "5230f19ea9dad649e16392f731ef9e43743c2b5eead786b7dfa38b77b153caa7",
+                "score": 23.863767784334282,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/blueprints.rst#L230-L257",
+                "headings": [
+                  "Modular Applications with Blueprints",
+                  "Blueprint Resources"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "q28",
+            "question": "Why does a blueprint 404 handler not catch a request to an invalid URL?",
+            "answerable": true,
+            "first_relevant_rank": 1,
+            "recall_at_k": 1.0,
+            "reciprocal_rank_at_k": 1.0,
+            "results": [
+              {
+                "passage_id": "1fc1ad9304f64726607f66f992a346768a1aa8b606e1fe6a146925e56e63670c",
+                "score": 22.576904047659767,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/blueprints.rst#L287-L315",
+                "headings": [
+                  "Modular Applications with Blueprints",
+                  "Blueprint Error Handlers"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "q29",
+            "question": "How should I configure Redis Sentinel failover for DocLens?",
+            "answerable": false,
+            "first_relevant_rank": null,
+            "recall_at_k": null,
+            "reciprocal_rank_at_k": null,
+            "results": [
+              {
+                "passage_id": "f6000506195689397231386f9dd700612ec6fa0cd7a9984b25250e4c2bd99ccf",
+                "score": 3.950283455391495,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/testing.rst#L38-L80",
+                "headings": [
+                  "Testing Flask Applications",
+                  "Fixtures"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "q30",
+            "question": "What is the exact session expiry duration configured in the DocLens production deployment?",
+            "answerable": false,
+            "first_relevant_rank": null,
+            "recall_at_k": null,
+            "reciprocal_rank_at_k": null,
+            "results": [
+              {
+                "passage_id": "b4bb98e97d79cda65dfa944f0b16b56024d85e08600db7d6de612a48c84f53f7",
+                "score": 7.0681708453909815,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst#L742-L758",
+                "headings": [
+                  "Configuration Handling",
+                  "Development / Production"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "top_k": 3,
+        "answerable_count": 8,
+        "unsupported_count": 2,
+        "mean_recall_at_k": 0.875,
+        "mrr_at_k": 0.875,
+        "unsupported_with_results": 2,
+        "questions": [
+          {
+            "id": "q21",
+            "question": "What does SECRET_KEY protect in Flask, and what type of value should it have?",
+            "answerable": true,
+            "first_relevant_rank": null,
+            "recall_at_k": 0.0,
+            "reciprocal_rank_at_k": 0,
+            "results": [
+              {
+                "passage_id": "64a80306de1799e04df6ded8d26d2566455cadb09e74e278e5108cf218b52120",
+                "score": 8.030940975765215,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst#L264-L299",
+                "headings": [
+                  "Configuration Handling",
+                  "Builtin Configuration Values"
+                ]
+              },
+              {
+                "passage_id": "fabd58347ee7302300465ab02f70deed9c099bc1e8133a5bc0187b1607b88375",
+                "score": 7.857556528322924,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst#L595-L631",
+                "headings": [
+                  "Configuration Handling",
+                  "Configuring from Environment Variables"
+                ]
+              },
+              {
+                "passage_id": "afbfa81fe2faba9a9d83c38ed70218c64d9fac06abdde1f293bf15f76a986aa7",
+                "score": 7.625615270955025,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst#L128-L152",
+                "headings": [
+                  "Configuration Handling",
+                  "Builtin Configuration Values"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "q22",
+            "question": "What is SECRET_KEY_FALLBACKS for, and do all extensions necessarily support it?",
+            "answerable": true,
+            "first_relevant_rank": 1,
+            "recall_at_k": 1.0,
+            "reciprocal_rank_at_k": 1.0,
+            "results": [
+              {
+                "passage_id": "afbfa81fe2faba9a9d83c38ed70218c64d9fac06abdde1f293bf15f76a986aa7",
+                "score": 9.20802935529202,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst#L128-L152",
+                "headings": [
+                  "Configuration Handling",
+                  "Builtin Configuration Values"
+                ]
+              },
+              {
+                "passage_id": "64a80306de1799e04df6ded8d26d2566455cadb09e74e278e5108cf218b52120",
+                "score": 6.227821979813366,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst#L264-L299",
+                "headings": [
+                  "Configuration Handling",
+                  "Builtin Configuration Values"
+                ]
+              },
+              {
+                "passage_id": "017756f4b0c45bfe42c1f3b05f40498c8285746a26b44a3c6e65edcb43391740",
+                "score": 6.173331607412292,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/blueprints.rst#L19-L46",
+                "headings": [
+                  "Modular Applications with Blueprints",
+                  "Why Blueprints?"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "q23",
+            "question": "My test stops at a redirect. How can I follow it and inspect the responses along the way?",
+            "answerable": true,
+            "first_relevant_rank": 1,
+            "recall_at_k": 1.0,
+            "reciprocal_rank_at_k": 1.0,
+            "results": [
+              {
+                "passage_id": "9e73d23a0d5089c866d9aa3eaef56e934d482fc5377dcf3bbebae51e8ec02d71",
+                "score": 11.855512209933725,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/testing.rst#L182-L199",
+                "headings": [
+                  "Testing Flask Applications",
+                  "Following Redirects"
+                ]
+              },
+              {
+                "passage_id": "c6cb1495ba4710ce087d487b10554a06064f8b580670bee796024b6c2919a5de",
+                "score": 8.576370673944872,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/tutorial/layout.rst#L4-L54",
+                "headings": [
+                  "Project Layout"
+                ]
+              },
+              {
+                "passage_id": "9b5af59bfa0ade46dda6465617217f192ab359266d6e2b108103620285c71ce2",
+                "score": 6.965992009653619,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst#L660-L697",
+                "headings": [
+                  "Configuration Handling",
+                  "Development / Production"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "q24",
+            "question": "How can I set session values before a request without logging in through a route?",
+            "answerable": true,
+            "first_relevant_rank": 1,
+            "recall_at_k": 1.0,
+            "reciprocal_rank_at_k": 1.0,
+            "results": [
+              {
+                "passage_id": "2a96d0cd15e48a9a0a37b225f9f69d4bea392e9358846b0d29249005e1a74320",
+                "score": 15.862125968852048,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/testing.rst#L205-L243",
+                "headings": [
+                  "Testing Flask Applications",
+                  "Accessing and Modifying the Session"
+                ]
+              },
+              {
+                "passage_id": "5f6f684e9227a27a18a2935521df879d5229064b821ac0bf2c48b15148defca2",
+                "score": 10.081789814084784,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst#L545-L593",
+                "headings": [
+                  "Configuration Handling",
+                  "Configuring from Environment Variables"
+                ]
+              },
+              {
+                "passage_id": "08f935619f4a478860646f4a7ba2f2169952fe5d08a9fa2f12392a44ce185259",
+                "score": 7.777558279161592,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/testing.rst#L86-L117",
+                "headings": [
+                  "Testing Flask Applications",
+                  "Sending Requests with the Test Client"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "q25",
+            "question": "How do I execute an application CLI command during a test and capture its output?",
+            "answerable": true,
+            "first_relevant_rank": 1,
+            "recall_at_k": 1.0,
+            "reciprocal_rank_at_k": 1.0,
+            "results": [
+              {
+                "passage_id": "9a64ad1fc89f4827388d2c407f528b56d9f3a4c830cf73d97c54c8b7745080e3",
+                "score": 13.747493796967598,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/testing.rst#L248-L272",
+                "headings": [
+                  "Testing Flask Applications",
+                  "Running Commands with the CLI Runner"
+                ]
+              },
+              {
+                "passage_id": "9abcc2cf4fef21343bd1c1e349dc2d94dbc62fabb1c257fb1d10140f38e1b454",
+                "score": 8.943843911127878,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/patterns/appfactories.rst#L90-L105",
+                "headings": [
+                  "Application Factories",
+                  "Using Applications"
+                ]
+              },
+              {
+                "passage_id": "f6000506195689397231386f9dd700612ec6fa0cd7a9984b25250e4c2bd99ccf",
+                "score": 8.513402048197888,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/testing.rst#L38-L80",
+                "headings": [
+                  "Testing Flask Applications",
+                  "Fixtures"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "q26",
+            "question": "Does app.test_request_context() automatically execute before_request handlers?",
+            "answerable": true,
+            "first_relevant_rank": 1,
+            "recall_at_k": 1.0,
+            "reciprocal_rank_at_k": 1.0,
+            "results": [
+              {
+                "passage_id": "798d1737a737c885aa6782a042429f7ed766076dc8d04cdc307c5cf537ebb36d",
+                "score": 9.275631403104356,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/testing.rst#L278-L319",
+                "headings": [
+                  "Testing Flask Applications",
+                  "Tests that depend on an Active Context"
+                ]
+              },
+              {
+                "passage_id": "1fc1ad9304f64726607f66f992a346768a1aa8b606e1fe6a146925e56e63670c",
+                "score": 8.64093181628309,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/blueprints.rst#L287-L315",
+                "headings": [
+                  "Modular Applications with Blueprints",
+                  "Blueprint Error Handlers"
+                ]
+              },
+              {
+                "passage_id": "64a80306de1799e04df6ded8d26d2566455cadb09e74e278e5108cf218b52120",
+                "score": 5.318830856691338,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst#L264-L299",
+                "headings": [
+                  "Configuration Handling",
+                  "Builtin Configuration Values"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "q27",
+            "question": "If an application and a blueprint provide the same relative template path, which takes priority?",
+            "answerable": true,
+            "first_relevant_rank": 1,
+            "recall_at_k": 1.0,
+            "reciprocal_rank_at_k": 1.0,
+            "results": [
+              {
+                "passage_id": "5230f19ea9dad649e16392f731ef9e43743c2b5eead786b7dfa38b77b153caa7",
+                "score": 23.863767784334282,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/blueprints.rst#L230-L257",
+                "headings": [
+                  "Modular Applications with Blueprints",
+                  "Blueprint Resources"
+                ]
+              },
+              {
+                "passage_id": "7f15a1706646a3a9d3c470afb565a145f84a80ff9b1ab6290256e673a38b8c76",
+                "score": 12.894683785827805,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/blueprints.rst#L164-L198",
+                "headings": [
+                  "Modular Applications with Blueprints",
+                  "Blueprint Resources"
+                ]
+              },
+              {
+                "passage_id": "93158dd59b74fdc467082db90b4b06788307a331a03ec6216400d1c158f3935f",
+                "score": 12.20676879238773,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/blueprints.rst#L200-L228",
+                "headings": [
+                  "Modular Applications with Blueprints",
+                  "Blueprint Resources"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "q28",
+            "question": "Why does a blueprint 404 handler not catch a request to an invalid URL?",
+            "answerable": true,
+            "first_relevant_rank": 1,
+            "recall_at_k": 1.0,
+            "reciprocal_rank_at_k": 1.0,
+            "results": [
+              {
+                "passage_id": "1fc1ad9304f64726607f66f992a346768a1aa8b606e1fe6a146925e56e63670c",
+                "score": 22.576904047659767,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/blueprints.rst#L287-L315",
+                "headings": [
+                  "Modular Applications with Blueprints",
+                  "Blueprint Error Handlers"
+                ]
+              },
+              {
+                "passage_id": "017756f4b0c45bfe42c1f3b05f40498c8285746a26b44a3c6e65edcb43391740",
+                "score": 12.383442232145061,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/blueprints.rst#L19-L46",
+                "headings": [
+                  "Modular Applications with Blueprints",
+                  "Why Blueprints?"
+                ]
+              },
+              {
+                "passage_id": "8fa8d6c24ef6ad37cedfdc990f16bb829352970b0a32558199d69f6c5017f22c",
+                "score": 11.479541918483633,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/blueprints.rst#L126-L158",
+                "headings": [
+                  "Modular Applications with Blueprints",
+                  "Nesting Blueprints"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "q29",
+            "question": "How should I configure Redis Sentinel failover for DocLens?",
+            "answerable": false,
+            "first_relevant_rank": null,
+            "recall_at_k": null,
+            "reciprocal_rank_at_k": null,
+            "results": [
+              {
+                "passage_id": "f6000506195689397231386f9dd700612ec6fa0cd7a9984b25250e4c2bd99ccf",
+                "score": 3.950283455391495,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/testing.rst#L38-L80",
+                "headings": [
+                  "Testing Flask Applications",
+                  "Fixtures"
+                ]
+              },
+              {
+                "passage_id": "2f6ae087be2aaef82437595ddce96e476e42376d5c1d5b1af1f90e882d4a4130",
+                "score": 3.753168423158561,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst#L801-L829",
+                "headings": [
+                  "Configuration Handling",
+                  "Instance Folders"
+                ]
+              },
+              {
+                "passage_id": "8fa8d6c24ef6ad37cedfdc990f16bb829352970b0a32558199d69f6c5017f22c",
+                "score": 3.3754511624484445,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/blueprints.rst#L126-L158",
+                "headings": [
+                  "Modular Applications with Blueprints",
+                  "Nesting Blueprints"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "q30",
+            "question": "What is the exact session expiry duration configured in the DocLens production deployment?",
+            "answerable": false,
+            "first_relevant_rank": null,
+            "recall_at_k": null,
+            "reciprocal_rank_at_k": null,
+            "results": [
+              {
+                "passage_id": "b4bb98e97d79cda65dfa944f0b16b56024d85e08600db7d6de612a48c84f53f7",
+                "score": 7.0681708453909815,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst#L742-L758",
+                "headings": [
+                  "Configuration Handling",
+                  "Development / Production"
+                ]
+              },
+              {
+                "passage_id": "9b5af59bfa0ade46dda6465617217f192ab359266d6e2b108103620285c71ce2",
+                "score": 6.378725276214244,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst#L660-L697",
+                "headings": [
+                  "Configuration Handling",
+                  "Development / Production"
+                ]
+              },
+              {
+                "passage_id": "a0650da6eca7d20d7947bc81a2b23e4af626cdb0008f0ad2f94e14afe1ae6aef",
+                "score": 5.696373848644324,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst#L154-L193",
+                "headings": [
+                  "Configuration Handling",
+                  "Builtin Configuration Values"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "top_k": 5,
+        "answerable_count": 8,
+        "unsupported_count": 2,
+        "mean_recall_at_k": 0.875,
+        "mrr_at_k": 0.875,
+        "unsupported_with_results": 2,
+        "questions": [
+          {
+            "id": "q21",
+            "question": "What does SECRET_KEY protect in Flask, and what type of value should it have?",
+            "answerable": true,
+            "first_relevant_rank": null,
+            "recall_at_k": 0.0,
+            "reciprocal_rank_at_k": 0,
+            "results": [
+              {
+                "passage_id": "64a80306de1799e04df6ded8d26d2566455cadb09e74e278e5108cf218b52120",
+                "score": 8.030940975765215,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst#L264-L299",
+                "headings": [
+                  "Configuration Handling",
+                  "Builtin Configuration Values"
+                ]
+              },
+              {
+                "passage_id": "fabd58347ee7302300465ab02f70deed9c099bc1e8133a5bc0187b1607b88375",
+                "score": 7.857556528322924,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst#L595-L631",
+                "headings": [
+                  "Configuration Handling",
+                  "Configuring from Environment Variables"
+                ]
+              },
+              {
+                "passage_id": "afbfa81fe2faba9a9d83c38ed70218c64d9fac06abdde1f293bf15f76a986aa7",
+                "score": 7.625615270955025,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst#L128-L152",
+                "headings": [
+                  "Configuration Handling",
+                  "Builtin Configuration Values"
+                ]
+              },
+              {
+                "passage_id": "d866b097bcc7f5c942ddd3d813e276c31569c596f6bee1f51e7c7a9d39cca357",
+                "score": 6.342313959257543,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst#L301-L336",
+                "headings": [
+                  "Configuration Handling",
+                  "Builtin Configuration Values"
+                ]
+              },
+              {
+                "passage_id": "c107a21630ad330a327c3f5f99527b8cdbd294b83a575be344cd0d47d40b8f27",
+                "score": 6.215814611154416,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/testing.rst#L123-L149",
+                "headings": [
+                  "Testing Flask Applications",
+                  "Sending Requests with the Test Client",
+                  "Form Data"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "q22",
+            "question": "What is SECRET_KEY_FALLBACKS for, and do all extensions necessarily support it?",
+            "answerable": true,
+            "first_relevant_rank": 1,
+            "recall_at_k": 1.0,
+            "reciprocal_rank_at_k": 1.0,
+            "results": [
+              {
+                "passage_id": "afbfa81fe2faba9a9d83c38ed70218c64d9fac06abdde1f293bf15f76a986aa7",
+                "score": 9.20802935529202,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst#L128-L152",
+                "headings": [
+                  "Configuration Handling",
+                  "Builtin Configuration Values"
+                ]
+              },
+              {
+                "passage_id": "64a80306de1799e04df6ded8d26d2566455cadb09e74e278e5108cf218b52120",
+                "score": 6.227821979813366,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst#L264-L299",
+                "headings": [
+                  "Configuration Handling",
+                  "Builtin Configuration Values"
+                ]
+              },
+              {
+                "passage_id": "017756f4b0c45bfe42c1f3b05f40498c8285746a26b44a3c6e65edcb43391740",
+                "score": 6.173331607412292,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/blueprints.rst#L19-L46",
+                "headings": [
+                  "Modular Applications with Blueprints",
+                  "Why Blueprints?"
+                ]
+              },
+              {
+                "passage_id": "fc89883941a08e3ebfb97f9c88b068fe824e05ae5b08c3b1a32385dfb13675ab",
+                "score": 5.81086527114773,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/patterns/appfactories.rst#L58-L85",
+                "headings": [
+                  "Application Factories",
+                  "Factories & Extensions"
+                ]
+              },
+              {
+                "passage_id": "021a8f1466597aebcb8492a1c8858662e58ca2f4d2a4c8d073b48144920eabc7",
+                "score": 5.1573648480064,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst#L104-L126",
+                "headings": [
+                  "Configuration Handling",
+                  "Builtin Configuration Values"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "q23",
+            "question": "My test stops at a redirect. How can I follow it and inspect the responses along the way?",
+            "answerable": true,
+            "first_relevant_rank": 1,
+            "recall_at_k": 1.0,
+            "reciprocal_rank_at_k": 1.0,
+            "results": [
+              {
+                "passage_id": "9e73d23a0d5089c866d9aa3eaef56e934d482fc5377dcf3bbebae51e8ec02d71",
+                "score": 11.855512209933725,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/testing.rst#L182-L199",
+                "headings": [
+                  "Testing Flask Applications",
+                  "Following Redirects"
+                ]
+              },
+              {
+                "passage_id": "c6cb1495ba4710ce087d487b10554a06064f8b580670bee796024b6c2919a5de",
+                "score": 8.576370673944872,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/tutorial/layout.rst#L4-L54",
+                "headings": [
+                  "Project Layout"
+                ]
+              },
+              {
+                "passage_id": "9b5af59bfa0ade46dda6465617217f192ab359266d6e2b108103620285c71ce2",
+                "score": 6.965992009653619,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst#L660-L697",
+                "headings": [
+                  "Configuration Handling",
+                  "Development / Production"
+                ]
+              },
+              {
+                "passage_id": "778dd8c5a14046edfbb75986b0e5b9fc3bd13f9123c9edabaf8c09fe99bc8e30",
+                "score": 5.606046793935685,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst#L637-L655",
+                "headings": [
+                  "Configuration Handling",
+                  "Configuration Best Practices"
+                ]
+              },
+              {
+                "passage_id": "08f935619f4a478860646f4a7ba2f2169952fe5d08a9fa2f12392a44ce185259",
+                "score": 5.420156276022999,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/testing.rst#L86-L117",
+                "headings": [
+                  "Testing Flask Applications",
+                  "Sending Requests with the Test Client"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "q24",
+            "question": "How can I set session values before a request without logging in through a route?",
+            "answerable": true,
+            "first_relevant_rank": 1,
+            "recall_at_k": 1.0,
+            "reciprocal_rank_at_k": 1.0,
+            "results": [
+              {
+                "passage_id": "2a96d0cd15e48a9a0a37b225f9f69d4bea392e9358846b0d29249005e1a74320",
+                "score": 15.862125968852048,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/testing.rst#L205-L243",
+                "headings": [
+                  "Testing Flask Applications",
+                  "Accessing and Modifying the Session"
+                ]
+              },
+              {
+                "passage_id": "5f6f684e9227a27a18a2935521df879d5229064b821ac0bf2c48b15148defca2",
+                "score": 10.081789814084784,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst#L545-L593",
+                "headings": [
+                  "Configuration Handling",
+                  "Configuring from Environment Variables"
+                ]
+              },
+              {
+                "passage_id": "08f935619f4a478860646f4a7ba2f2169952fe5d08a9fa2f12392a44ce185259",
+                "score": 7.777558279161592,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/testing.rst#L86-L117",
+                "headings": [
+                  "Testing Flask Applications",
+                  "Sending Requests with the Test Client"
+                ]
+              },
+              {
+                "passage_id": "35c435a09e5f6772fd1ce80bb942c686b9b796b58add7d43fcc763ebb746d0ac",
+                "score": 7.725179220909823,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst#L425-L450",
+                "headings": [
+                  "Configuration Handling",
+                  "Builtin Configuration Values"
+                ]
+              },
+              {
+                "passage_id": "afbfa81fe2faba9a9d83c38ed70218c64d9fac06abdde1f293bf15f76a986aa7",
+                "score": 7.431334997181882,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst#L128-L152",
+                "headings": [
+                  "Configuration Handling",
+                  "Builtin Configuration Values"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "q25",
+            "question": "How do I execute an application CLI command during a test and capture its output?",
+            "answerable": true,
+            "first_relevant_rank": 1,
+            "recall_at_k": 1.0,
+            "reciprocal_rank_at_k": 1.0,
+            "results": [
+              {
+                "passage_id": "9a64ad1fc89f4827388d2c407f528b56d9f3a4c830cf73d97c54c8b7745080e3",
+                "score": 13.747493796967598,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/testing.rst#L248-L272",
+                "headings": [
+                  "Testing Flask Applications",
+                  "Running Commands with the CLI Runner"
+                ]
+              },
+              {
+                "passage_id": "9abcc2cf4fef21343bd1c1e349dc2d94dbc62fabb1c257fb1d10140f38e1b454",
+                "score": 8.943843911127878,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/patterns/appfactories.rst#L90-L105",
+                "headings": [
+                  "Application Factories",
+                  "Using Applications"
+                ]
+              },
+              {
+                "passage_id": "f6000506195689397231386f9dd700612ec6fa0cd7a9984b25250e4c2bd99ccf",
+                "score": 8.513402048197888,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/testing.rst#L38-L80",
+                "headings": [
+                  "Testing Flask Applications",
+                  "Fixtures"
+                ]
+              },
+              {
+                "passage_id": "8fa8d6c24ef6ad37cedfdc990f16bb829352970b0a32558199d69f6c5017f22c",
+                "score": 7.84746313023482,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/blueprints.rst#L126-L158",
+                "headings": [
+                  "Modular Applications with Blueprints",
+                  "Nesting Blueprints"
+                ]
+              },
+              {
+                "passage_id": "ce86e77e33c39a0c392df7b1a61372237144cbc3d2d471cebac1ebf166e8aa86",
+                "score": 6.699997811184241,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/blueprints.rst#L51-L54",
+                "headings": [
+                  "Modular Applications with Blueprints",
+                  "The Concept of Blueprints"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "q26",
+            "question": "Does app.test_request_context() automatically execute before_request handlers?",
+            "answerable": true,
+            "first_relevant_rank": 1,
+            "recall_at_k": 1.0,
+            "reciprocal_rank_at_k": 1.0,
+            "results": [
+              {
+                "passage_id": "798d1737a737c885aa6782a042429f7ed766076dc8d04cdc307c5cf537ebb36d",
+                "score": 9.275631403104356,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/testing.rst#L278-L319",
+                "headings": [
+                  "Testing Flask Applications",
+                  "Tests that depend on an Active Context"
+                ]
+              },
+              {
+                "passage_id": "1fc1ad9304f64726607f66f992a346768a1aa8b606e1fe6a146925e56e63670c",
+                "score": 8.64093181628309,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/blueprints.rst#L287-L315",
+                "headings": [
+                  "Modular Applications with Blueprints",
+                  "Blueprint Error Handlers"
+                ]
+              },
+              {
+                "passage_id": "64a80306de1799e04df6ded8d26d2566455cadb09e74e278e5108cf218b52120",
+                "score": 5.318830856691338,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst#L264-L299",
+                "headings": [
+                  "Configuration Handling",
+                  "Builtin Configuration Values"
+                ]
+              },
+              {
+                "passage_id": "9abcc2cf4fef21343bd1c1e349dc2d94dbc62fabb1c257fb1d10140f38e1b454",
+                "score": 4.702180085059364,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/patterns/appfactories.rst#L90-L105",
+                "headings": [
+                  "Application Factories",
+                  "Using Applications"
+                ]
+              },
+              {
+                "passage_id": "e91ccb31196072bc5dddad757153bd7fb34252d8fe8ad96b9826c9b9b265bfd2",
+                "score": 4.523210078060022,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst#L66-L102",
+                "headings": [
+                  "Configuration Handling",
+                  "Builtin Configuration Values"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "q27",
+            "question": "If an application and a blueprint provide the same relative template path, which takes priority?",
+            "answerable": true,
+            "first_relevant_rank": 1,
+            "recall_at_k": 1.0,
+            "reciprocal_rank_at_k": 1.0,
+            "results": [
+              {
+                "passage_id": "5230f19ea9dad649e16392f731ef9e43743c2b5eead786b7dfa38b77b153caa7",
+                "score": 23.863767784334282,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/blueprints.rst#L230-L257",
+                "headings": [
+                  "Modular Applications with Blueprints",
+                  "Blueprint Resources"
+                ]
+              },
+              {
+                "passage_id": "7f15a1706646a3a9d3c470afb565a145f84a80ff9b1ab6290256e673a38b8c76",
+                "score": 12.894683785827805,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/blueprints.rst#L164-L198",
+                "headings": [
+                  "Modular Applications with Blueprints",
+                  "Blueprint Resources"
+                ]
+              },
+              {
+                "passage_id": "93158dd59b74fdc467082db90b4b06788307a331a03ec6216400d1c158f3935f",
+                "score": 12.20676879238773,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/blueprints.rst#L200-L228",
+                "headings": [
+                  "Modular Applications with Blueprints",
+                  "Blueprint Resources"
+                ]
+              },
+              {
+                "passage_id": "017756f4b0c45bfe42c1f3b05f40498c8285746a26b44a3c6e65edcb43391740",
+                "score": 11.100252190812412,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/blueprints.rst#L19-L46",
+                "headings": [
+                  "Modular Applications with Blueprints",
+                  "Why Blueprints?"
+                ]
+              },
+              {
+                "passage_id": "191e529d7bfab11873f2202463ff36853a518a79ef8d08b3459f96b33c8a7d77",
+                "score": 10.474727443195174,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/blueprints.rst#L268-L281",
+                "headings": [
+                  "Modular Applications with Blueprints",
+                  "Building URLs"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "q28",
+            "question": "Why does a blueprint 404 handler not catch a request to an invalid URL?",
+            "answerable": true,
+            "first_relevant_rank": 1,
+            "recall_at_k": 1.0,
+            "reciprocal_rank_at_k": 1.0,
+            "results": [
+              {
+                "passage_id": "1fc1ad9304f64726607f66f992a346768a1aa8b606e1fe6a146925e56e63670c",
+                "score": 22.576904047659767,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/blueprints.rst#L287-L315",
+                "headings": [
+                  "Modular Applications with Blueprints",
+                  "Blueprint Error Handlers"
+                ]
+              },
+              {
+                "passage_id": "017756f4b0c45bfe42c1f3b05f40498c8285746a26b44a3c6e65edcb43391740",
+                "score": 12.383442232145061,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/blueprints.rst#L19-L46",
+                "headings": [
+                  "Modular Applications with Blueprints",
+                  "Why Blueprints?"
+                ]
+              },
+              {
+                "passage_id": "8fa8d6c24ef6ad37cedfdc990f16bb829352970b0a32558199d69f6c5017f22c",
+                "score": 11.479541918483633,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/blueprints.rst#L126-L158",
+                "headings": [
+                  "Modular Applications with Blueprints",
+                  "Nesting Blueprints"
+                ]
+              },
+              {
+                "passage_id": "75ec6613f818bd941c9c22e6ec728ae92a14953c000c1ab6d04928c475883729",
+                "score": 10.79178533675788,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/blueprints.rst#L59-L82",
+                "headings": [
+                  "Modular Applications with Blueprints",
+                  "My First Blueprint"
+                ]
+              },
+              {
+                "passage_id": "64a80306de1799e04df6ded8d26d2566455cadb09e74e278e5108cf218b52120",
+                "score": 9.337232715903067,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst#L264-L299",
+                "headings": [
+                  "Configuration Handling",
+                  "Builtin Configuration Values"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "q29",
+            "question": "How should I configure Redis Sentinel failover for DocLens?",
+            "answerable": false,
+            "first_relevant_rank": null,
+            "recall_at_k": null,
+            "reciprocal_rank_at_k": null,
+            "results": [
+              {
+                "passage_id": "f6000506195689397231386f9dd700612ec6fa0cd7a9984b25250e4c2bd99ccf",
+                "score": 3.950283455391495,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/testing.rst#L38-L80",
+                "headings": [
+                  "Testing Flask Applications",
+                  "Fixtures"
+                ]
+              },
+              {
+                "passage_id": "2f6ae087be2aaef82437595ddce96e476e42376d5c1d5b1af1f90e882d4a4130",
+                "score": 3.753168423158561,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst#L801-L829",
+                "headings": [
+                  "Configuration Handling",
+                  "Instance Folders"
+                ]
+              },
+              {
+                "passage_id": "8fa8d6c24ef6ad37cedfdc990f16bb829352970b0a32558199d69f6c5017f22c",
+                "score": 3.3754511624484445,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/blueprints.rst#L126-L158",
+                "headings": [
+                  "Modular Applications with Blueprints",
+                  "Nesting Blueprints"
+                ]
+              },
+              {
+                "passage_id": "c6cb1495ba4710ce087d487b10554a06064f8b580670bee796024b6c2919a5de",
+                "score": 2.955293346818862,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/tutorial/layout.rst#L4-L54",
+                "headings": [
+                  "Project Layout"
+                ]
+              },
+              {
+                "passage_id": "b6ac72a3e2e863fabc15db4f98acb4d8144cc5f8e40f39207cda7507e0373bfa",
+                "score": 2.954550105413384,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/blueprints.rst#L4-L14",
+                "headings": [
+                  "Modular Applications with Blueprints"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "q30",
+            "question": "What is the exact session expiry duration configured in the DocLens production deployment?",
+            "answerable": false,
+            "first_relevant_rank": null,
+            "recall_at_k": null,
+            "reciprocal_rank_at_k": null,
+            "results": [
+              {
+                "passage_id": "b4bb98e97d79cda65dfa944f0b16b56024d85e08600db7d6de612a48c84f53f7",
+                "score": 7.0681708453909815,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst#L742-L758",
+                "headings": [
+                  "Configuration Handling",
+                  "Development / Production"
+                ]
+              },
+              {
+                "passage_id": "9b5af59bfa0ade46dda6465617217f192ab359266d6e2b108103620285c71ce2",
+                "score": 6.378725276214244,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst#L660-L697",
+                "headings": [
+                  "Configuration Handling",
+                  "Development / Production"
+                ]
+              },
+              {
+                "passage_id": "a0650da6eca7d20d7947bc81a2b23e4af626cdb0008f0ad2f94e14afe1ae6aef",
+                "score": 5.696373848644324,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst#L154-L193",
+                "headings": [
+                  "Configuration Handling",
+                  "Builtin Configuration Values"
+                ]
+              },
+              {
+                "passage_id": "64a80306de1799e04df6ded8d26d2566455cadb09e74e278e5108cf218b52120",
+                "score": 5.631618611174037,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst#L264-L299",
+                "headings": [
+                  "Configuration Handling",
+                  "Builtin Configuration Values"
+                ]
+              },
+              {
+                "passage_id": "3b938d909fcf843447bb53671c04974c4230f1878b29eabfdc24297285cb75b1",
+                "score": 5.1967341628464885,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst#L48-L60",
+                "headings": [
+                  "Configuration Handling",
+                  "Debug Mode"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "semantic": [
+      {
+        "top_k": 1,
+        "answerable_count": 8,
+        "unsupported_count": 2,
+        "mean_recall_at_k": 0.625,
+        "mrr_at_k": 0.625,
+        "unsupported_with_results": 2,
+        "questions": [
+          {
+            "id": "q21",
+            "question": "What does SECRET_KEY protect in Flask, and what type of value should it have?",
+            "answerable": true,
+            "first_relevant_rank": null,
+            "recall_at_k": 0.0,
+            "reciprocal_rank_at_k": 0,
+            "results": [
+              {
+                "passage_id": "afbfa81fe2faba9a9d83c38ed70218c64d9fac06abdde1f293bf15f76a986aa7",
+                "score": 0.604921817779541,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst#L128-L152",
+                "headings": [
+                  "Configuration Handling",
+                  "Builtin Configuration Values"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "q22",
+            "question": "What is SECRET_KEY_FALLBACKS for, and do all extensions necessarily support it?",
+            "answerable": true,
+            "first_relevant_rank": null,
+            "recall_at_k": 0.0,
+            "reciprocal_rank_at_k": 0,
+            "results": [
+              {
+                "passage_id": "021a8f1466597aebcb8492a1c8858662e58ca2f4d2a4c8d073b48144920eabc7",
+                "score": 0.46956777572631836,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst#L104-L126",
+                "headings": [
+                  "Configuration Handling",
+                  "Builtin Configuration Values"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "q23",
+            "question": "My test stops at a redirect. How can I follow it and inspect the responses along the way?",
+            "answerable": true,
+            "first_relevant_rank": 1,
+            "recall_at_k": 1.0,
+            "reciprocal_rank_at_k": 1.0,
+            "results": [
+              {
+                "passage_id": "9e73d23a0d5089c866d9aa3eaef56e934d482fc5377dcf3bbebae51e8ec02d71",
+                "score": 0.5507568120956421,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/testing.rst#L182-L199",
+                "headings": [
+                  "Testing Flask Applications",
+                  "Following Redirects"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "q24",
+            "question": "How can I set session values before a request without logging in through a route?",
+            "answerable": true,
+            "first_relevant_rank": null,
+            "recall_at_k": 0.0,
+            "reciprocal_rank_at_k": 0,
+            "results": [
+              {
+                "passage_id": "a0650da6eca7d20d7947bc81a2b23e4af626cdb0008f0ad2f94e14afe1ae6aef",
+                "score": 0.5306618809700012,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst#L154-L193",
+                "headings": [
+                  "Configuration Handling",
+                  "Builtin Configuration Values"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "q25",
+            "question": "How do I execute an application CLI command during a test and capture its output?",
+            "answerable": true,
+            "first_relevant_rank": 1,
+            "recall_at_k": 1.0,
+            "reciprocal_rank_at_k": 1.0,
+            "results": [
+              {
+                "passage_id": "9a64ad1fc89f4827388d2c407f528b56d9f3a4c830cf73d97c54c8b7745080e3",
+                "score": 0.6001749038696289,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/testing.rst#L248-L272",
+                "headings": [
+                  "Testing Flask Applications",
+                  "Running Commands with the CLI Runner"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "q26",
+            "question": "Does app.test_request_context() automatically execute before_request handlers?",
+            "answerable": true,
+            "first_relevant_rank": 1,
+            "recall_at_k": 1.0,
+            "reciprocal_rank_at_k": 1.0,
+            "results": [
+              {
+                "passage_id": "798d1737a737c885aa6782a042429f7ed766076dc8d04cdc307c5cf537ebb36d",
+                "score": 0.626758873462677,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/testing.rst#L278-L319",
+                "headings": [
+                  "Testing Flask Applications",
+                  "Tests that depend on an Active Context"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "q27",
+            "question": "If an application and a blueprint provide the same relative template path, which takes priority?",
+            "answerable": true,
+            "first_relevant_rank": 1,
+            "recall_at_k": 1.0,
+            "reciprocal_rank_at_k": 1.0,
+            "results": [
+              {
+                "passage_id": "5230f19ea9dad649e16392f731ef9e43743c2b5eead786b7dfa38b77b153caa7",
+                "score": 0.6079720258712769,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/blueprints.rst#L230-L257",
+                "headings": [
+                  "Modular Applications with Blueprints",
+                  "Blueprint Resources"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "q28",
+            "question": "Why does a blueprint 404 handler not catch a request to an invalid URL?",
+            "answerable": true,
+            "first_relevant_rank": 1,
+            "recall_at_k": 1.0,
+            "reciprocal_rank_at_k": 1.0,
+            "results": [
+              {
+                "passage_id": "1fc1ad9304f64726607f66f992a346768a1aa8b606e1fe6a146925e56e63670c",
+                "score": 0.6924183368682861,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/blueprints.rst#L287-L315",
+                "headings": [
+                  "Modular Applications with Blueprints",
+                  "Blueprint Error Handlers"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "q29",
+            "question": "How should I configure Redis Sentinel failover for DocLens?",
+            "answerable": false,
+            "first_relevant_rank": null,
+            "recall_at_k": null,
+            "reciprocal_rank_at_k": null,
+            "results": [
+              {
+                "passage_id": "1fc1ad9304f64726607f66f992a346768a1aa8b606e1fe6a146925e56e63670c",
+                "score": 0.3075191378593445,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/blueprints.rst#L287-L315",
+                "headings": [
+                  "Modular Applications with Blueprints",
+                  "Blueprint Error Handlers"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "q30",
+            "question": "What is the exact session expiry duration configured in the DocLens production deployment?",
+            "answerable": false,
+            "first_relevant_rank": null,
+            "recall_at_k": null,
+            "reciprocal_rank_at_k": null,
+            "results": [
+              {
+                "passage_id": "db3fd5022bd217be8ed8eae972c072ec0f24f050a451b0b04b01dbb014ecd257",
+                "score": 0.4165377616882324,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst#L195-L231",
+                "headings": [
+                  "Configuration Handling",
+                  "Builtin Configuration Values"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "top_k": 3,
+        "answerable_count": 8,
+        "unsupported_count": 2,
+        "mean_recall_at_k": 0.875,
+        "mrr_at_k": 0.75,
+        "unsupported_with_results": 2,
+        "questions": [
+          {
+            "id": "q21",
+            "question": "What does SECRET_KEY protect in Flask, and what type of value should it have?",
+            "answerable": true,
+            "first_relevant_rank": null,
+            "recall_at_k": 0.0,
+            "reciprocal_rank_at_k": 0,
+            "results": [
+              {
+                "passage_id": "afbfa81fe2faba9a9d83c38ed70218c64d9fac06abdde1f293bf15f76a986aa7",
+                "score": 0.604921817779541,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst#L128-L152",
+                "headings": [
+                  "Configuration Handling",
+                  "Builtin Configuration Values"
+                ]
+              },
+              {
+                "passage_id": "d27563413c2f63459e4d7216bb9d233d9f234694bd3d17c8532f640585e3b045",
+                "score": 0.5731056928634644,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst#L4-L19",
+                "headings": [
+                  "Configuration Handling"
+                ]
+              },
+              {
+                "passage_id": "db3fd5022bd217be8ed8eae972c072ec0f24f050a451b0b04b01dbb014ecd257",
+                "score": 0.5398802161216736,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst#L195-L231",
+                "headings": [
+                  "Configuration Handling",
+                  "Builtin Configuration Values"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "q22",
+            "question": "What is SECRET_KEY_FALLBACKS for, and do all extensions necessarily support it?",
+            "answerable": true,
+            "first_relevant_rank": 2,
+            "recall_at_k": 1.0,
+            "reciprocal_rank_at_k": 0.5,
+            "results": [
+              {
+                "passage_id": "021a8f1466597aebcb8492a1c8858662e58ca2f4d2a4c8d073b48144920eabc7",
+                "score": 0.46956777572631836,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst#L104-L126",
+                "headings": [
+                  "Configuration Handling",
+                  "Builtin Configuration Values"
+                ]
+              },
+              {
+                "passage_id": "afbfa81fe2faba9a9d83c38ed70218c64d9fac06abdde1f293bf15f76a986aa7",
+                "score": 0.3985109329223633,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst#L128-L152",
+                "headings": [
+                  "Configuration Handling",
+                  "Builtin Configuration Values"
+                ]
+              },
+              {
+                "passage_id": "d27563413c2f63459e4d7216bb9d233d9f234694bd3d17c8532f640585e3b045",
+                "score": 0.32355552911758423,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst#L4-L19",
+                "headings": [
+                  "Configuration Handling"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "q23",
+            "question": "My test stops at a redirect. How can I follow it and inspect the responses along the way?",
+            "answerable": true,
+            "first_relevant_rank": 1,
+            "recall_at_k": 1.0,
+            "reciprocal_rank_at_k": 1.0,
+            "results": [
+              {
+                "passage_id": "9e73d23a0d5089c866d9aa3eaef56e934d482fc5377dcf3bbebae51e8ec02d71",
+                "score": 0.5507568120956421,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/testing.rst#L182-L199",
+                "headings": [
+                  "Testing Flask Applications",
+                  "Following Redirects"
+                ]
+              },
+              {
+                "passage_id": "08f935619f4a478860646f4a7ba2f2169952fe5d08a9fa2f12392a44ce185259",
+                "score": 0.4368599057197571,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/testing.rst#L86-L117",
+                "headings": [
+                  "Testing Flask Applications",
+                  "Sending Requests with the Test Client"
+                ]
+              },
+              {
+                "passage_id": "ddf4643d342e6fae44434834bafe987cd8fb01fbda70d472c26a3bdddf69d124",
+                "score": 0.3563838303089142,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/testing.rst#L25-L32",
+                "headings": [
+                  "Testing Flask Applications",
+                  "Identifying Tests"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "q24",
+            "question": "How can I set session values before a request without logging in through a route?",
+            "answerable": true,
+            "first_relevant_rank": 2,
+            "recall_at_k": 1.0,
+            "reciprocal_rank_at_k": 0.5,
+            "results": [
+              {
+                "passage_id": "a0650da6eca7d20d7947bc81a2b23e4af626cdb0008f0ad2f94e14afe1ae6aef",
+                "score": 0.5306618809700012,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst#L154-L193",
+                "headings": [
+                  "Configuration Handling",
+                  "Builtin Configuration Values"
+                ]
+              },
+              {
+                "passage_id": "2a96d0cd15e48a9a0a37b225f9f69d4bea392e9358846b0d29249005e1a74320",
+                "score": 0.512288510799408,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/testing.rst#L205-L243",
+                "headings": [
+                  "Testing Flask Applications",
+                  "Accessing and Modifying the Session"
+                ]
+              },
+              {
+                "passage_id": "d866b097bcc7f5c942ddd3d813e276c31569c596f6bee1f51e7c7a9d39cca357",
+                "score": 0.4809698462486267,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst#L301-L336",
+                "headings": [
+                  "Configuration Handling",
+                  "Builtin Configuration Values"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "q25",
+            "question": "How do I execute an application CLI command during a test and capture its output?",
+            "answerable": true,
+            "first_relevant_rank": 1,
+            "recall_at_k": 1.0,
+            "reciprocal_rank_at_k": 1.0,
+            "results": [
+              {
+                "passage_id": "9a64ad1fc89f4827388d2c407f528b56d9f3a4c830cf73d97c54c8b7745080e3",
+                "score": 0.6001749038696289,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/testing.rst#L248-L272",
+                "headings": [
+                  "Testing Flask Applications",
+                  "Running Commands with the CLI Runner"
+                ]
+              },
+              {
+                "passage_id": "f6000506195689397231386f9dd700612ec6fa0cd7a9984b25250e4c2bd99ccf",
+                "score": 0.4111008048057556,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/testing.rst#L38-L80",
+                "headings": [
+                  "Testing Flask Applications",
+                  "Fixtures"
+                ]
+              },
+              {
+                "passage_id": "9abcc2cf4fef21343bd1c1e349dc2d94dbc62fabb1c257fb1d10140f38e1b454",
+                "score": 0.40246179699897766,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/patterns/appfactories.rst#L90-L105",
+                "headings": [
+                  "Application Factories",
+                  "Using Applications"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "q26",
+            "question": "Does app.test_request_context() automatically execute before_request handlers?",
+            "answerable": true,
+            "first_relevant_rank": 1,
+            "recall_at_k": 1.0,
+            "reciprocal_rank_at_k": 1.0,
+            "results": [
+              {
+                "passage_id": "798d1737a737c885aa6782a042429f7ed766076dc8d04cdc307c5cf537ebb36d",
+                "score": 0.626758873462677,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/testing.rst#L278-L319",
+                "headings": [
+                  "Testing Flask Applications",
+                  "Tests that depend on an Active Context"
+                ]
+              },
+              {
+                "passage_id": "2a96d0cd15e48a9a0a37b225f9f69d4bea392e9358846b0d29249005e1a74320",
+                "score": 0.4887189567089081,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/testing.rst#L205-L243",
+                "headings": [
+                  "Testing Flask Applications",
+                  "Accessing and Modifying the Session"
+                ]
+              },
+              {
+                "passage_id": "08f935619f4a478860646f4a7ba2f2169952fe5d08a9fa2f12392a44ce185259",
+                "score": 0.47206681966781616,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/testing.rst#L86-L117",
+                "headings": [
+                  "Testing Flask Applications",
+                  "Sending Requests with the Test Client"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "q27",
+            "question": "If an application and a blueprint provide the same relative template path, which takes priority?",
+            "answerable": true,
+            "first_relevant_rank": 1,
+            "recall_at_k": 1.0,
+            "reciprocal_rank_at_k": 1.0,
+            "results": [
+              {
+                "passage_id": "5230f19ea9dad649e16392f731ef9e43743c2b5eead786b7dfa38b77b153caa7",
+                "score": 0.6079720258712769,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/blueprints.rst#L230-L257",
+                "headings": [
+                  "Modular Applications with Blueprints",
+                  "Blueprint Resources"
+                ]
+              },
+              {
+                "passage_id": "7f15a1706646a3a9d3c470afb565a145f84a80ff9b1ab6290256e673a38b8c76",
+                "score": 0.5822445750236511,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/blueprints.rst#L164-L198",
+                "headings": [
+                  "Modular Applications with Blueprints",
+                  "Blueprint Resources"
+                ]
+              },
+              {
+                "passage_id": "93158dd59b74fdc467082db90b4b06788307a331a03ec6216400d1c158f3935f",
+                "score": 0.5542712211608887,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/blueprints.rst#L200-L228",
+                "headings": [
+                  "Modular Applications with Blueprints",
+                  "Blueprint Resources"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "q28",
+            "question": "Why does a blueprint 404 handler not catch a request to an invalid URL?",
+            "answerable": true,
+            "first_relevant_rank": 1,
+            "recall_at_k": 1.0,
+            "reciprocal_rank_at_k": 1.0,
+            "results": [
+              {
+                "passage_id": "1fc1ad9304f64726607f66f992a346768a1aa8b606e1fe6a146925e56e63670c",
+                "score": 0.6924183368682861,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/blueprints.rst#L287-L315",
+                "headings": [
+                  "Modular Applications with Blueprints",
+                  "Blueprint Error Handlers"
+                ]
+              },
+              {
+                "passage_id": "8fa8d6c24ef6ad37cedfdc990f16bb829352970b0a32558199d69f6c5017f22c",
+                "score": 0.46707624197006226,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/blueprints.rst#L126-L158",
+                "headings": [
+                  "Modular Applications with Blueprints",
+                  "Nesting Blueprints"
+                ]
+              },
+              {
+                "passage_id": "75ec6613f818bd941c9c22e6ec728ae92a14953c000c1ab6d04928c475883729",
+                "score": 0.4567667841911316,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/blueprints.rst#L59-L82",
+                "headings": [
+                  "Modular Applications with Blueprints",
+                  "My First Blueprint"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "q29",
+            "question": "How should I configure Redis Sentinel failover for DocLens?",
+            "answerable": false,
+            "first_relevant_rank": null,
+            "recall_at_k": null,
+            "reciprocal_rank_at_k": null,
+            "results": [
+              {
+                "passage_id": "1fc1ad9304f64726607f66f992a346768a1aa8b606e1fe6a146925e56e63670c",
+                "score": 0.3075191378593445,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/blueprints.rst#L287-L315",
+                "headings": [
+                  "Modular Applications with Blueprints",
+                  "Blueprint Error Handlers"
+                ]
+              },
+              {
+                "passage_id": "9e73d23a0d5089c866d9aa3eaef56e934d482fc5377dcf3bbebae51e8ec02d71",
+                "score": 0.27084410190582275,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/testing.rst#L182-L199",
+                "headings": [
+                  "Testing Flask Applications",
+                  "Following Redirects"
+                ]
+              },
+              {
+                "passage_id": "64a80306de1799e04df6ded8d26d2566455cadb09e74e278e5108cf218b52120",
+                "score": 0.23931784927845,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst#L264-L299",
+                "headings": [
+                  "Configuration Handling",
+                  "Builtin Configuration Values"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "q30",
+            "question": "What is the exact session expiry duration configured in the DocLens production deployment?",
+            "answerable": false,
+            "first_relevant_rank": null,
+            "recall_at_k": null,
+            "reciprocal_rank_at_k": null,
+            "results": [
+              {
+                "passage_id": "db3fd5022bd217be8ed8eae972c072ec0f24f050a451b0b04b01dbb014ecd257",
+                "score": 0.4165377616882324,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst#L195-L231",
+                "headings": [
+                  "Configuration Handling",
+                  "Builtin Configuration Values"
+                ]
+              },
+              {
+                "passage_id": "173d2c827bb56b26f9db66015d54f2bff4f31c2af1b091439b659dddaf3ef01e",
+                "score": 0.35504645109176636,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst#L233-L262",
+                "headings": [
+                  "Configuration Handling",
+                  "Builtin Configuration Values"
+                ]
+              },
+              {
+                "passage_id": "35c435a09e5f6772fd1ce80bb942c686b9b796b58add7d43fcc763ebb746d0ac",
+                "score": 0.2905626893043518,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst#L425-L450",
+                "headings": [
+                  "Configuration Handling",
+                  "Builtin Configuration Values"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "top_k": 5,
+        "answerable_count": 8,
+        "unsupported_count": 2,
+        "mean_recall_at_k": 1.0,
+        "mrr_at_k": 0.775,
+        "unsupported_with_results": 2,
+        "questions": [
+          {
+            "id": "q21",
+            "question": "What does SECRET_KEY protect in Flask, and what type of value should it have?",
+            "answerable": true,
+            "first_relevant_rank": 5,
+            "recall_at_k": 1.0,
+            "reciprocal_rank_at_k": 0.2,
+            "results": [
+              {
+                "passage_id": "afbfa81fe2faba9a9d83c38ed70218c64d9fac06abdde1f293bf15f76a986aa7",
+                "score": 0.604921817779541,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst#L128-L152",
+                "headings": [
+                  "Configuration Handling",
+                  "Builtin Configuration Values"
+                ]
+              },
+              {
+                "passage_id": "d27563413c2f63459e4d7216bb9d233d9f234694bd3d17c8532f640585e3b045",
+                "score": 0.5731056928634644,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst#L4-L19",
+                "headings": [
+                  "Configuration Handling"
+                ]
+              },
+              {
+                "passage_id": "db3fd5022bd217be8ed8eae972c072ec0f24f050a451b0b04b01dbb014ecd257",
+                "score": 0.5398802161216736,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst#L195-L231",
+                "headings": [
+                  "Configuration Handling",
+                  "Builtin Configuration Values"
+                ]
+              },
+              {
+                "passage_id": "fabd58347ee7302300465ab02f70deed9c099bc1e8133a5bc0187b1607b88375",
+                "score": 0.539796769618988,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst#L595-L631",
+                "headings": [
+                  "Configuration Handling",
+                  "Configuring from Environment Variables"
+                ]
+              },
+              {
+                "passage_id": "021a8f1466597aebcb8492a1c8858662e58ca2f4d2a4c8d073b48144920eabc7",
+                "score": 0.5284535884857178,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst#L104-L126",
+                "headings": [
+                  "Configuration Handling",
+                  "Builtin Configuration Values"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "q22",
+            "question": "What is SECRET_KEY_FALLBACKS for, and do all extensions necessarily support it?",
+            "answerable": true,
+            "first_relevant_rank": 2,
+            "recall_at_k": 1.0,
+            "reciprocal_rank_at_k": 0.5,
+            "results": [
+              {
+                "passage_id": "021a8f1466597aebcb8492a1c8858662e58ca2f4d2a4c8d073b48144920eabc7",
+                "score": 0.46956777572631836,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst#L104-L126",
+                "headings": [
+                  "Configuration Handling",
+                  "Builtin Configuration Values"
+                ]
+              },
+              {
+                "passage_id": "afbfa81fe2faba9a9d83c38ed70218c64d9fac06abdde1f293bf15f76a986aa7",
+                "score": 0.3985109329223633,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst#L128-L152",
+                "headings": [
+                  "Configuration Handling",
+                  "Builtin Configuration Values"
+                ]
+              },
+              {
+                "passage_id": "d27563413c2f63459e4d7216bb9d233d9f234694bd3d17c8532f640585e3b045",
+                "score": 0.32355552911758423,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst#L4-L19",
+                "headings": [
+                  "Configuration Handling"
+                ]
+              },
+              {
+                "passage_id": "fabd58347ee7302300465ab02f70deed9c099bc1e8133a5bc0187b1607b88375",
+                "score": 0.29639238119125366,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst#L595-L631",
+                "headings": [
+                  "Configuration Handling",
+                  "Configuring from Environment Variables"
+                ]
+              },
+              {
+                "passage_id": "fc89883941a08e3ebfb97f9c88b068fe824e05ae5b08c3b1a32385dfb13675ab",
+                "score": 0.28585103154182434,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/patterns/appfactories.rst#L58-L85",
+                "headings": [
+                  "Application Factories",
+                  "Factories & Extensions"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "q23",
+            "question": "My test stops at a redirect. How can I follow it and inspect the responses along the way?",
+            "answerable": true,
+            "first_relevant_rank": 1,
+            "recall_at_k": 1.0,
+            "reciprocal_rank_at_k": 1.0,
+            "results": [
+              {
+                "passage_id": "9e73d23a0d5089c866d9aa3eaef56e934d482fc5377dcf3bbebae51e8ec02d71",
+                "score": 0.5507568120956421,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/testing.rst#L182-L199",
+                "headings": [
+                  "Testing Flask Applications",
+                  "Following Redirects"
+                ]
+              },
+              {
+                "passage_id": "08f935619f4a478860646f4a7ba2f2169952fe5d08a9fa2f12392a44ce185259",
+                "score": 0.4368599057197571,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/testing.rst#L86-L117",
+                "headings": [
+                  "Testing Flask Applications",
+                  "Sending Requests with the Test Client"
+                ]
+              },
+              {
+                "passage_id": "ddf4643d342e6fae44434834bafe987cd8fb01fbda70d472c26a3bdddf69d124",
+                "score": 0.3563838303089142,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/testing.rst#L25-L32",
+                "headings": [
+                  "Testing Flask Applications",
+                  "Identifying Tests"
+                ]
+              },
+              {
+                "passage_id": "e91ccb31196072bc5dddad757153bd7fb34252d8fe8ad96b9826c9b9b265bfd2",
+                "score": 0.3392835855484009,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst#L66-L102",
+                "headings": [
+                  "Configuration Handling",
+                  "Builtin Configuration Values"
+                ]
+              },
+              {
+                "passage_id": "2a96d0cd15e48a9a0a37b225f9f69d4bea392e9358846b0d29249005e1a74320",
+                "score": 0.31176847219467163,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/testing.rst#L205-L243",
+                "headings": [
+                  "Testing Flask Applications",
+                  "Accessing and Modifying the Session"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "q24",
+            "question": "How can I set session values before a request without logging in through a route?",
+            "answerable": true,
+            "first_relevant_rank": 2,
+            "recall_at_k": 1.0,
+            "reciprocal_rank_at_k": 0.5,
+            "results": [
+              {
+                "passage_id": "a0650da6eca7d20d7947bc81a2b23e4af626cdb0008f0ad2f94e14afe1ae6aef",
+                "score": 0.5306618809700012,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst#L154-L193",
+                "headings": [
+                  "Configuration Handling",
+                  "Builtin Configuration Values"
+                ]
+              },
+              {
+                "passage_id": "2a96d0cd15e48a9a0a37b225f9f69d4bea392e9358846b0d29249005e1a74320",
+                "score": 0.512288510799408,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/testing.rst#L205-L243",
+                "headings": [
+                  "Testing Flask Applications",
+                  "Accessing and Modifying the Session"
+                ]
+              },
+              {
+                "passage_id": "d866b097bcc7f5c942ddd3d813e276c31569c596f6bee1f51e7c7a9d39cca357",
+                "score": 0.4809698462486267,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst#L301-L336",
+                "headings": [
+                  "Configuration Handling",
+                  "Builtin Configuration Values"
+                ]
+              },
+              {
+                "passage_id": "db3fd5022bd217be8ed8eae972c072ec0f24f050a451b0b04b01dbb014ecd257",
+                "score": 0.4394681751728058,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst#L195-L231",
+                "headings": [
+                  "Configuration Handling",
+                  "Builtin Configuration Values"
+                ]
+              },
+              {
+                "passage_id": "173d2c827bb56b26f9db66015d54f2bff4f31c2af1b091439b659dddaf3ef01e",
+                "score": 0.4198543429374695,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst#L233-L262",
+                "headings": [
+                  "Configuration Handling",
+                  "Builtin Configuration Values"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "q25",
+            "question": "How do I execute an application CLI command during a test and capture its output?",
+            "answerable": true,
+            "first_relevant_rank": 1,
+            "recall_at_k": 1.0,
+            "reciprocal_rank_at_k": 1.0,
+            "results": [
+              {
+                "passage_id": "9a64ad1fc89f4827388d2c407f528b56d9f3a4c830cf73d97c54c8b7745080e3",
+                "score": 0.6001749038696289,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/testing.rst#L248-L272",
+                "headings": [
+                  "Testing Flask Applications",
+                  "Running Commands with the CLI Runner"
+                ]
+              },
+              {
+                "passage_id": "f6000506195689397231386f9dd700612ec6fa0cd7a9984b25250e4c2bd99ccf",
+                "score": 0.4111008048057556,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/testing.rst#L38-L80",
+                "headings": [
+                  "Testing Flask Applications",
+                  "Fixtures"
+                ]
+              },
+              {
+                "passage_id": "9abcc2cf4fef21343bd1c1e349dc2d94dbc62fabb1c257fb1d10140f38e1b454",
+                "score": 0.40246179699897766,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/patterns/appfactories.rst#L90-L105",
+                "headings": [
+                  "Application Factories",
+                  "Using Applications"
+                ]
+              },
+              {
+                "passage_id": "2382f62d961b751c1e837a5cc8a26ee1460a0debff74b08e207f28c17b3acab1",
+                "score": 0.3687225580215454,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/testing.rst#L4-L19",
+                "headings": [
+                  "Testing Flask Applications"
+                ]
+              },
+              {
+                "passage_id": "778dd8c5a14046edfbb75986b0e5b9fc3bd13f9123c9edabaf8c09fe99bc8e30",
+                "score": 0.3599151372909546,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst#L637-L655",
+                "headings": [
+                  "Configuration Handling",
+                  "Configuration Best Practices"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "q26",
+            "question": "Does app.test_request_context() automatically execute before_request handlers?",
+            "answerable": true,
+            "first_relevant_rank": 1,
+            "recall_at_k": 1.0,
+            "reciprocal_rank_at_k": 1.0,
+            "results": [
+              {
+                "passage_id": "798d1737a737c885aa6782a042429f7ed766076dc8d04cdc307c5cf537ebb36d",
+                "score": 0.626758873462677,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/testing.rst#L278-L319",
+                "headings": [
+                  "Testing Flask Applications",
+                  "Tests that depend on an Active Context"
+                ]
+              },
+              {
+                "passage_id": "2a96d0cd15e48a9a0a37b225f9f69d4bea392e9358846b0d29249005e1a74320",
+                "score": 0.4887189567089081,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/testing.rst#L205-L243",
+                "headings": [
+                  "Testing Flask Applications",
+                  "Accessing and Modifying the Session"
+                ]
+              },
+              {
+                "passage_id": "08f935619f4a478860646f4a7ba2f2169952fe5d08a9fa2f12392a44ce185259",
+                "score": 0.47206681966781616,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/testing.rst#L86-L117",
+                "headings": [
+                  "Testing Flask Applications",
+                  "Sending Requests with the Test Client"
+                ]
+              },
+              {
+                "passage_id": "9e73d23a0d5089c866d9aa3eaef56e934d482fc5377dcf3bbebae51e8ec02d71",
+                "score": 0.4554241895675659,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/testing.rst#L182-L199",
+                "headings": [
+                  "Testing Flask Applications",
+                  "Following Redirects"
+                ]
+              },
+              {
+                "passage_id": "d866b097bcc7f5c942ddd3d813e276c31569c596f6bee1f51e7c7a9d39cca357",
+                "score": 0.45460250973701477,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst#L301-L336",
+                "headings": [
+                  "Configuration Handling",
+                  "Builtin Configuration Values"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "q27",
+            "question": "If an application and a blueprint provide the same relative template path, which takes priority?",
+            "answerable": true,
+            "first_relevant_rank": 1,
+            "recall_at_k": 1.0,
+            "reciprocal_rank_at_k": 1.0,
+            "results": [
+              {
+                "passage_id": "5230f19ea9dad649e16392f731ef9e43743c2b5eead786b7dfa38b77b153caa7",
+                "score": 0.6079720258712769,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/blueprints.rst#L230-L257",
+                "headings": [
+                  "Modular Applications with Blueprints",
+                  "Blueprint Resources"
+                ]
+              },
+              {
+                "passage_id": "7f15a1706646a3a9d3c470afb565a145f84a80ff9b1ab6290256e673a38b8c76",
+                "score": 0.5822445750236511,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/blueprints.rst#L164-L198",
+                "headings": [
+                  "Modular Applications with Blueprints",
+                  "Blueprint Resources"
+                ]
+              },
+              {
+                "passage_id": "93158dd59b74fdc467082db90b4b06788307a331a03ec6216400d1c158f3935f",
+                "score": 0.5542712211608887,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/blueprints.rst#L200-L228",
+                "headings": [
+                  "Modular Applications with Blueprints",
+                  "Blueprint Resources"
+                ]
+              },
+              {
+                "passage_id": "017756f4b0c45bfe42c1f3b05f40498c8285746a26b44a3c6e65edcb43391740",
+                "score": 0.5534572005271912,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/blueprints.rst#L19-L46",
+                "headings": [
+                  "Modular Applications with Blueprints",
+                  "Why Blueprints?"
+                ]
+              },
+              {
+                "passage_id": "75ec6613f818bd941c9c22e6ec728ae92a14953c000c1ab6d04928c475883729",
+                "score": 0.5401613116264343,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/blueprints.rst#L59-L82",
+                "headings": [
+                  "Modular Applications with Blueprints",
+                  "My First Blueprint"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "q28",
+            "question": "Why does a blueprint 404 handler not catch a request to an invalid URL?",
+            "answerable": true,
+            "first_relevant_rank": 1,
+            "recall_at_k": 1.0,
+            "reciprocal_rank_at_k": 1.0,
+            "results": [
+              {
+                "passage_id": "1fc1ad9304f64726607f66f992a346768a1aa8b606e1fe6a146925e56e63670c",
+                "score": 0.6924183368682861,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/blueprints.rst#L287-L315",
+                "headings": [
+                  "Modular Applications with Blueprints",
+                  "Blueprint Error Handlers"
+                ]
+              },
+              {
+                "passage_id": "8fa8d6c24ef6ad37cedfdc990f16bb829352970b0a32558199d69f6c5017f22c",
+                "score": 0.46707624197006226,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/blueprints.rst#L126-L158",
+                "headings": [
+                  "Modular Applications with Blueprints",
+                  "Nesting Blueprints"
+                ]
+              },
+              {
+                "passage_id": "75ec6613f818bd941c9c22e6ec728ae92a14953c000c1ab6d04928c475883729",
+                "score": 0.4567667841911316,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/blueprints.rst#L59-L82",
+                "headings": [
+                  "Modular Applications with Blueprints",
+                  "My First Blueprint"
+                ]
+              },
+              {
+                "passage_id": "93158dd59b74fdc467082db90b4b06788307a331a03ec6216400d1c158f3935f",
+                "score": 0.4290555417537689,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/blueprints.rst#L200-L228",
+                "headings": [
+                  "Modular Applications with Blueprints",
+                  "Blueprint Resources"
+                ]
+              },
+              {
+                "passage_id": "ba3b63433f5bdd4c84d5d611bc0370ea1e51e59a4a3c0fd4b0071703a7e6cfee",
+                "score": 0.39934074878692627,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/blueprints.rst#L87-L121",
+                "headings": [
+                  "Modular Applications with Blueprints",
+                  "Registering Blueprints"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "q29",
+            "question": "How should I configure Redis Sentinel failover for DocLens?",
+            "answerable": false,
+            "first_relevant_rank": null,
+            "recall_at_k": null,
+            "reciprocal_rank_at_k": null,
+            "results": [
+              {
+                "passage_id": "1fc1ad9304f64726607f66f992a346768a1aa8b606e1fe6a146925e56e63670c",
+                "score": 0.3075191378593445,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/blueprints.rst#L287-L315",
+                "headings": [
+                  "Modular Applications with Blueprints",
+                  "Blueprint Error Handlers"
+                ]
+              },
+              {
+                "passage_id": "9e73d23a0d5089c866d9aa3eaef56e934d482fc5377dcf3bbebae51e8ec02d71",
+                "score": 0.27084410190582275,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/testing.rst#L182-L199",
+                "headings": [
+                  "Testing Flask Applications",
+                  "Following Redirects"
+                ]
+              },
+              {
+                "passage_id": "64a80306de1799e04df6ded8d26d2566455cadb09e74e278e5108cf218b52120",
+                "score": 0.23931784927845,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst#L264-L299",
+                "headings": [
+                  "Configuration Handling",
+                  "Builtin Configuration Values"
+                ]
+              },
+              {
+                "passage_id": "e91ccb31196072bc5dddad757153bd7fb34252d8fe8ad96b9826c9b9b265bfd2",
+                "score": 0.23008091747760773,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst#L66-L102",
+                "headings": [
+                  "Configuration Handling",
+                  "Builtin Configuration Values"
+                ]
+              },
+              {
+                "passage_id": "8fa8d6c24ef6ad37cedfdc990f16bb829352970b0a32558199d69f6c5017f22c",
+                "score": 0.2056635618209839,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/blueprints.rst#L126-L158",
+                "headings": [
+                  "Modular Applications with Blueprints",
+                  "Nesting Blueprints"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "q30",
+            "question": "What is the exact session expiry duration configured in the DocLens production deployment?",
+            "answerable": false,
+            "first_relevant_rank": null,
+            "recall_at_k": null,
+            "reciprocal_rank_at_k": null,
+            "results": [
+              {
+                "passage_id": "db3fd5022bd217be8ed8eae972c072ec0f24f050a451b0b04b01dbb014ecd257",
+                "score": 0.4165377616882324,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst#L195-L231",
+                "headings": [
+                  "Configuration Handling",
+                  "Builtin Configuration Values"
+                ]
+              },
+              {
+                "passage_id": "173d2c827bb56b26f9db66015d54f2bff4f31c2af1b091439b659dddaf3ef01e",
+                "score": 0.35504645109176636,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst#L233-L262",
+                "headings": [
+                  "Configuration Handling",
+                  "Builtin Configuration Values"
+                ]
+              },
+              {
+                "passage_id": "35c435a09e5f6772fd1ce80bb942c686b9b796b58add7d43fcc763ebb746d0ac",
+                "score": 0.2905626893043518,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst#L425-L450",
+                "headings": [
+                  "Configuration Handling",
+                  "Builtin Configuration Values"
+                ]
+              },
+              {
+                "passage_id": "d866b097bcc7f5c942ddd3d813e276c31569c596f6bee1f51e7c7a9d39cca357",
+                "score": 0.28905585408210754,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst#L301-L336",
+                "headings": [
+                  "Configuration Handling",
+                  "Builtin Configuration Values"
+                ]
+              },
+              {
+                "passage_id": "afbfa81fe2faba9a9d83c38ed70218c64d9fac06abdde1f293bf15f76a986aa7",
+                "score": 0.28081053495407104,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst#L128-L152",
+                "headings": [
+                  "Configuration Handling",
+                  "Builtin Configuration Values"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "hybrid": [
+      {
+        "top_k": 1,
+        "answerable_count": 8,
+        "unsupported_count": 2,
+        "mean_recall_at_k": 0.875,
+        "mrr_at_k": 0.875,
+        "unsupported_with_results": 2,
+        "questions": [
+          {
+            "id": "q21",
+            "question": "What does SECRET_KEY protect in Flask, and what type of value should it have?",
+            "answerable": true,
+            "first_relevant_rank": null,
+            "recall_at_k": 0.0,
+            "reciprocal_rank_at_k": 0,
+            "results": [
+              {
+                "passage_id": "afbfa81fe2faba9a9d83c38ed70218c64d9fac06abdde1f293bf15f76a986aa7",
+                "score": 0.032266458495966696,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst#L128-L152",
+                "headings": [
+                  "Configuration Handling",
+                  "Builtin Configuration Values"
+                ],
+                "component_ranks": {
+                  "keyword": 3,
+                  "semantic": 1
+                }
+              }
+            ]
+          },
+          {
+            "id": "q22",
+            "question": "What is SECRET_KEY_FALLBACKS for, and do all extensions necessarily support it?",
+            "answerable": true,
+            "first_relevant_rank": 1,
+            "recall_at_k": 1.0,
+            "reciprocal_rank_at_k": 1.0,
+            "results": [
+              {
+                "passage_id": "afbfa81fe2faba9a9d83c38ed70218c64d9fac06abdde1f293bf15f76a986aa7",
+                "score": 0.03252247488101534,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst#L128-L152",
+                "headings": [
+                  "Configuration Handling",
+                  "Builtin Configuration Values"
+                ],
+                "component_ranks": {
+                  "keyword": 1,
+                  "semantic": 2
+                }
+              }
+            ]
+          },
+          {
+            "id": "q23",
+            "question": "My test stops at a redirect. How can I follow it and inspect the responses along the way?",
+            "answerable": true,
+            "first_relevant_rank": 1,
+            "recall_at_k": 1.0,
+            "reciprocal_rank_at_k": 1.0,
+            "results": [
+              {
+                "passage_id": "9e73d23a0d5089c866d9aa3eaef56e934d482fc5377dcf3bbebae51e8ec02d71",
+                "score": 0.03278688524590164,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/testing.rst#L182-L199",
+                "headings": [
+                  "Testing Flask Applications",
+                  "Following Redirects"
+                ],
+                "component_ranks": {
+                  "keyword": 1,
+                  "semantic": 1
+                }
+              }
+            ]
+          },
+          {
+            "id": "q24",
+            "question": "How can I set session values before a request without logging in through a route?",
+            "answerable": true,
+            "first_relevant_rank": 1,
+            "recall_at_k": 1.0,
+            "reciprocal_rank_at_k": 1.0,
+            "results": [
+              {
+                "passage_id": "2a96d0cd15e48a9a0a37b225f9f69d4bea392e9358846b0d29249005e1a74320",
+                "score": 0.03252247488101534,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/testing.rst#L205-L243",
+                "headings": [
+                  "Testing Flask Applications",
+                  "Accessing and Modifying the Session"
+                ],
+                "component_ranks": {
+                  "keyword": 1,
+                  "semantic": 2
+                }
+              }
+            ]
+          },
+          {
+            "id": "q25",
+            "question": "How do I execute an application CLI command during a test and capture its output?",
+            "answerable": true,
+            "first_relevant_rank": 1,
+            "recall_at_k": 1.0,
+            "reciprocal_rank_at_k": 1.0,
+            "results": [
+              {
+                "passage_id": "9a64ad1fc89f4827388d2c407f528b56d9f3a4c830cf73d97c54c8b7745080e3",
+                "score": 0.03278688524590164,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/testing.rst#L248-L272",
+                "headings": [
+                  "Testing Flask Applications",
+                  "Running Commands with the CLI Runner"
+                ],
+                "component_ranks": {
+                  "keyword": 1,
+                  "semantic": 1
+                }
+              }
+            ]
+          },
+          {
+            "id": "q26",
+            "question": "Does app.test_request_context() automatically execute before_request handlers?",
+            "answerable": true,
+            "first_relevant_rank": 1,
+            "recall_at_k": 1.0,
+            "reciprocal_rank_at_k": 1.0,
+            "results": [
+              {
+                "passage_id": "798d1737a737c885aa6782a042429f7ed766076dc8d04cdc307c5cf537ebb36d",
+                "score": 0.03278688524590164,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/testing.rst#L278-L319",
+                "headings": [
+                  "Testing Flask Applications",
+                  "Tests that depend on an Active Context"
+                ],
+                "component_ranks": {
+                  "keyword": 1,
+                  "semantic": 1
+                }
+              }
+            ]
+          },
+          {
+            "id": "q27",
+            "question": "If an application and a blueprint provide the same relative template path, which takes priority?",
+            "answerable": true,
+            "first_relevant_rank": 1,
+            "recall_at_k": 1.0,
+            "reciprocal_rank_at_k": 1.0,
+            "results": [
+              {
+                "passage_id": "5230f19ea9dad649e16392f731ef9e43743c2b5eead786b7dfa38b77b153caa7",
+                "score": 0.03278688524590164,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/blueprints.rst#L230-L257",
+                "headings": [
+                  "Modular Applications with Blueprints",
+                  "Blueprint Resources"
+                ],
+                "component_ranks": {
+                  "keyword": 1,
+                  "semantic": 1
+                }
+              }
+            ]
+          },
+          {
+            "id": "q28",
+            "question": "Why does a blueprint 404 handler not catch a request to an invalid URL?",
+            "answerable": true,
+            "first_relevant_rank": 1,
+            "recall_at_k": 1.0,
+            "reciprocal_rank_at_k": 1.0,
+            "results": [
+              {
+                "passage_id": "1fc1ad9304f64726607f66f992a346768a1aa8b606e1fe6a146925e56e63670c",
+                "score": 0.03278688524590164,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/blueprints.rst#L287-L315",
+                "headings": [
+                  "Modular Applications with Blueprints",
+                  "Blueprint Error Handlers"
+                ],
+                "component_ranks": {
+                  "keyword": 1,
+                  "semantic": 1
+                }
+              }
+            ]
+          },
+          {
+            "id": "q29",
+            "question": "How should I configure Redis Sentinel failover for DocLens?",
+            "answerable": false,
+            "first_relevant_rank": null,
+            "recall_at_k": null,
+            "reciprocal_rank_at_k": null,
+            "results": [
+              {
+                "passage_id": "8fa8d6c24ef6ad37cedfdc990f16bb829352970b0a32558199d69f6c5017f22c",
+                "score": 0.03125763125763126,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/blueprints.rst#L126-L158",
+                "headings": [
+                  "Modular Applications with Blueprints",
+                  "Nesting Blueprints"
+                ],
+                "component_ranks": {
+                  "keyword": 3,
+                  "semantic": 5
+                }
+              }
+            ]
+          },
+          {
+            "id": "q30",
+            "question": "What is the exact session expiry duration configured in the DocLens production deployment?",
+            "answerable": false,
+            "first_relevant_rank": null,
+            "recall_at_k": null,
+            "reciprocal_rank_at_k": null,
+            "results": [
+              {
+                "passage_id": "d866b097bcc7f5c942ddd3d813e276c31569c596f6bee1f51e7c7a9d39cca357",
+                "score": 0.03055037313432836,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst#L301-L336",
+                "headings": [
+                  "Configuration Handling",
+                  "Builtin Configuration Values"
+                ],
+                "component_ranks": {
+                  "keyword": 7,
+                  "semantic": 4
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "top_k": 3,
+        "answerable_count": 8,
+        "unsupported_count": 2,
+        "mean_recall_at_k": 1.0,
+        "mrr_at_k": 0.9166666666666666,
+        "unsupported_with_results": 2,
+        "questions": [
+          {
+            "id": "q21",
+            "question": "What does SECRET_KEY protect in Flask, and what type of value should it have?",
+            "answerable": true,
+            "first_relevant_rank": 3,
+            "recall_at_k": 1.0,
+            "reciprocal_rank_at_k": 0.3333333333333333,
+            "results": [
+              {
+                "passage_id": "afbfa81fe2faba9a9d83c38ed70218c64d9fac06abdde1f293bf15f76a986aa7",
+                "score": 0.032266458495966696,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst#L128-L152",
+                "headings": [
+                  "Configuration Handling",
+                  "Builtin Configuration Values"
+                ],
+                "component_ranks": {
+                  "keyword": 3,
+                  "semantic": 1
+                }
+              },
+              {
+                "passage_id": "fabd58347ee7302300465ab02f70deed9c099bc1e8133a5bc0187b1607b88375",
+                "score": 0.031754032258064516,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst#L595-L631",
+                "headings": [
+                  "Configuration Handling",
+                  "Configuring from Environment Variables"
+                ],
+                "component_ranks": {
+                  "keyword": 2,
+                  "semantic": 4
+                }
+              },
+              {
+                "passage_id": "021a8f1466597aebcb8492a1c8858662e58ca2f4d2a4c8d073b48144920eabc7",
+                "score": 0.029877369007803793,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst#L104-L126",
+                "headings": [
+                  "Configuration Handling",
+                  "Builtin Configuration Values"
+                ],
+                "component_ranks": {
+                  "keyword": 9,
+                  "semantic": 5
+                }
+              }
+            ]
+          },
+          {
+            "id": "q22",
+            "question": "What is SECRET_KEY_FALLBACKS for, and do all extensions necessarily support it?",
+            "answerable": true,
+            "first_relevant_rank": 1,
+            "recall_at_k": 1.0,
+            "reciprocal_rank_at_k": 1.0,
+            "results": [
+              {
+                "passage_id": "afbfa81fe2faba9a9d83c38ed70218c64d9fac06abdde1f293bf15f76a986aa7",
+                "score": 0.03252247488101534,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst#L128-L152",
+                "headings": [
+                  "Configuration Handling",
+                  "Builtin Configuration Values"
+                ],
+                "component_ranks": {
+                  "keyword": 1,
+                  "semantic": 2
+                }
+              },
+              {
+                "passage_id": "021a8f1466597aebcb8492a1c8858662e58ca2f4d2a4c8d073b48144920eabc7",
+                "score": 0.03177805800756621,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst#L104-L126",
+                "headings": [
+                  "Configuration Handling",
+                  "Builtin Configuration Values"
+                ],
+                "component_ranks": {
+                  "keyword": 5,
+                  "semantic": 1
+                }
+              },
+              {
+                "passage_id": "64a80306de1799e04df6ded8d26d2566455cadb09e74e278e5108cf218b52120",
+                "score": 0.031054405392392875,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst#L264-L299",
+                "headings": [
+                  "Configuration Handling",
+                  "Builtin Configuration Values"
+                ],
+                "component_ranks": {
+                  "keyword": 2,
+                  "semantic": 7
+                }
+              }
+            ]
+          },
+          {
+            "id": "q23",
+            "question": "My test stops at a redirect. How can I follow it and inspect the responses along the way?",
+            "answerable": true,
+            "first_relevant_rank": 1,
+            "recall_at_k": 1.0,
+            "reciprocal_rank_at_k": 1.0,
+            "results": [
+              {
+                "passage_id": "9e73d23a0d5089c866d9aa3eaef56e934d482fc5377dcf3bbebae51e8ec02d71",
+                "score": 0.03278688524590164,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/testing.rst#L182-L199",
+                "headings": [
+                  "Testing Flask Applications",
+                  "Following Redirects"
+                ],
+                "component_ranks": {
+                  "keyword": 1,
+                  "semantic": 1
+                }
+              },
+              {
+                "passage_id": "08f935619f4a478860646f4a7ba2f2169952fe5d08a9fa2f12392a44ce185259",
+                "score": 0.0315136476426799,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/testing.rst#L86-L117",
+                "headings": [
+                  "Testing Flask Applications",
+                  "Sending Requests with the Test Client"
+                ],
+                "component_ranks": {
+                  "keyword": 5,
+                  "semantic": 2
+                }
+              },
+              {
+                "passage_id": "c6cb1495ba4710ce087d487b10554a06064f8b580670bee796024b6c2919a5de",
+                "score": 0.016129032258064516,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/tutorial/layout.rst#L4-L54",
+                "headings": [
+                  "Project Layout"
+                ],
+                "component_ranks": {
+                  "keyword": 2
+                }
+              }
+            ]
+          },
+          {
+            "id": "q24",
+            "question": "How can I set session values before a request without logging in through a route?",
+            "answerable": true,
+            "first_relevant_rank": 1,
+            "recall_at_k": 1.0,
+            "reciprocal_rank_at_k": 1.0,
+            "results": [
+              {
+                "passage_id": "2a96d0cd15e48a9a0a37b225f9f69d4bea392e9358846b0d29249005e1a74320",
+                "score": 0.03252247488101534,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/testing.rst#L205-L243",
+                "headings": [
+                  "Testing Flask Applications",
+                  "Accessing and Modifying the Session"
+                ],
+                "component_ranks": {
+                  "keyword": 1,
+                  "semantic": 2
+                }
+              },
+              {
+                "passage_id": "d866b097bcc7f5c942ddd3d813e276c31569c596f6bee1f51e7c7a9d39cca357",
+                "score": 0.03057889822595705,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst#L301-L336",
+                "headings": [
+                  "Configuration Handling",
+                  "Builtin Configuration Values"
+                ],
+                "component_ranks": {
+                  "keyword": 8,
+                  "semantic": 3
+                }
+              },
+              {
+                "passage_id": "08f935619f4a478860646f4a7ba2f2169952fe5d08a9fa2f12392a44ce185259",
+                "score": 0.03036576949620428,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/testing.rst#L86-L117",
+                "headings": [
+                  "Testing Flask Applications",
+                  "Sending Requests with the Test Client"
+                ],
+                "component_ranks": {
+                  "keyword": 3,
+                  "semantic": 9
+                }
+              }
+            ]
+          },
+          {
+            "id": "q25",
+            "question": "How do I execute an application CLI command during a test and capture its output?",
+            "answerable": true,
+            "first_relevant_rank": 1,
+            "recall_at_k": 1.0,
+            "reciprocal_rank_at_k": 1.0,
+            "results": [
+              {
+                "passage_id": "9a64ad1fc89f4827388d2c407f528b56d9f3a4c830cf73d97c54c8b7745080e3",
+                "score": 0.03278688524590164,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/testing.rst#L248-L272",
+                "headings": [
+                  "Testing Flask Applications",
+                  "Running Commands with the CLI Runner"
+                ],
+                "component_ranks": {
+                  "keyword": 1,
+                  "semantic": 1
+                }
+              },
+              {
+                "passage_id": "9abcc2cf4fef21343bd1c1e349dc2d94dbc62fabb1c257fb1d10140f38e1b454",
+                "score": 0.03200204813108039,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/patterns/appfactories.rst#L90-L105",
+                "headings": [
+                  "Application Factories",
+                  "Using Applications"
+                ],
+                "component_ranks": {
+                  "keyword": 2,
+                  "semantic": 3
+                }
+              },
+              {
+                "passage_id": "f6000506195689397231386f9dd700612ec6fa0cd7a9984b25250e4c2bd99ccf",
+                "score": 0.03200204813108039,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/testing.rst#L38-L80",
+                "headings": [
+                  "Testing Flask Applications",
+                  "Fixtures"
+                ],
+                "component_ranks": {
+                  "keyword": 3,
+                  "semantic": 2
+                }
+              }
+            ]
+          },
+          {
+            "id": "q26",
+            "question": "Does app.test_request_context() automatically execute before_request handlers?",
+            "answerable": true,
+            "first_relevant_rank": 1,
+            "recall_at_k": 1.0,
+            "reciprocal_rank_at_k": 1.0,
+            "results": [
+              {
+                "passage_id": "798d1737a737c885aa6782a042429f7ed766076dc8d04cdc307c5cf537ebb36d",
+                "score": 0.03278688524590164,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/testing.rst#L278-L319",
+                "headings": [
+                  "Testing Flask Applications",
+                  "Tests that depend on an Active Context"
+                ],
+                "component_ranks": {
+                  "keyword": 1,
+                  "semantic": 1
+                }
+              },
+              {
+                "passage_id": "e91ccb31196072bc5dddad757153bd7fb34252d8fe8ad96b9826c9b9b265bfd2",
+                "score": 0.029877369007803793,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst#L66-L102",
+                "headings": [
+                  "Configuration Handling",
+                  "Builtin Configuration Values"
+                ],
+                "component_ranks": {
+                  "keyword": 5,
+                  "semantic": 9
+                }
+              },
+              {
+                "passage_id": "c107a21630ad330a327c3f5f99527b8cdbd294b83a575be344cd0d47d40b8f27",
+                "score": 0.029437229437229435,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/testing.rst#L123-L149",
+                "headings": [
+                  "Testing Flask Applications",
+                  "Sending Requests with the Test Client",
+                  "Form Data"
+                ],
+                "component_ranks": {
+                  "keyword": 10,
+                  "semantic": 6
+                }
+              }
+            ]
+          },
+          {
+            "id": "q27",
+            "question": "If an application and a blueprint provide the same relative template path, which takes priority?",
+            "answerable": true,
+            "first_relevant_rank": 1,
+            "recall_at_k": 1.0,
+            "reciprocal_rank_at_k": 1.0,
+            "results": [
+              {
+                "passage_id": "5230f19ea9dad649e16392f731ef9e43743c2b5eead786b7dfa38b77b153caa7",
+                "score": 0.03278688524590164,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/blueprints.rst#L230-L257",
+                "headings": [
+                  "Modular Applications with Blueprints",
+                  "Blueprint Resources"
+                ],
+                "component_ranks": {
+                  "keyword": 1,
+                  "semantic": 1
+                }
+              },
+              {
+                "passage_id": "7f15a1706646a3a9d3c470afb565a145f84a80ff9b1ab6290256e673a38b8c76",
+                "score": 0.03225806451612903,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/blueprints.rst#L164-L198",
+                "headings": [
+                  "Modular Applications with Blueprints",
+                  "Blueprint Resources"
+                ],
+                "component_ranks": {
+                  "keyword": 2,
+                  "semantic": 2
+                }
+              },
+              {
+                "passage_id": "93158dd59b74fdc467082db90b4b06788307a331a03ec6216400d1c158f3935f",
+                "score": 0.031746031746031744,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/blueprints.rst#L200-L228",
+                "headings": [
+                  "Modular Applications with Blueprints",
+                  "Blueprint Resources"
+                ],
+                "component_ranks": {
+                  "keyword": 3,
+                  "semantic": 3
+                }
+              }
+            ]
+          },
+          {
+            "id": "q28",
+            "question": "Why does a blueprint 404 handler not catch a request to an invalid URL?",
+            "answerable": true,
+            "first_relevant_rank": 1,
+            "recall_at_k": 1.0,
+            "reciprocal_rank_at_k": 1.0,
+            "results": [
+              {
+                "passage_id": "1fc1ad9304f64726607f66f992a346768a1aa8b606e1fe6a146925e56e63670c",
+                "score": 0.03278688524590164,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/blueprints.rst#L287-L315",
+                "headings": [
+                  "Modular Applications with Blueprints",
+                  "Blueprint Error Handlers"
+                ],
+                "component_ranks": {
+                  "keyword": 1,
+                  "semantic": 1
+                }
+              },
+              {
+                "passage_id": "8fa8d6c24ef6ad37cedfdc990f16bb829352970b0a32558199d69f6c5017f22c",
+                "score": 0.03200204813108039,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/blueprints.rst#L126-L158",
+                "headings": [
+                  "Modular Applications with Blueprints",
+                  "Nesting Blueprints"
+                ],
+                "component_ranks": {
+                  "keyword": 3,
+                  "semantic": 2
+                }
+              },
+              {
+                "passage_id": "75ec6613f818bd941c9c22e6ec728ae92a14953c000c1ab6d04928c475883729",
+                "score": 0.03149801587301587,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/blueprints.rst#L59-L82",
+                "headings": [
+                  "Modular Applications with Blueprints",
+                  "My First Blueprint"
+                ],
+                "component_ranks": {
+                  "keyword": 4,
+                  "semantic": 3
+                }
+              }
+            ]
+          },
+          {
+            "id": "q29",
+            "question": "How should I configure Redis Sentinel failover for DocLens?",
+            "answerable": false,
+            "first_relevant_rank": null,
+            "recall_at_k": null,
+            "reciprocal_rank_at_k": null,
+            "results": [
+              {
+                "passage_id": "8fa8d6c24ef6ad37cedfdc990f16bb829352970b0a32558199d69f6c5017f22c",
+                "score": 0.03125763125763126,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/blueprints.rst#L126-L158",
+                "headings": [
+                  "Modular Applications with Blueprints",
+                  "Nesting Blueprints"
+                ],
+                "component_ranks": {
+                  "keyword": 3,
+                  "semantic": 5
+                }
+              },
+              {
+                "passage_id": "1fc1ad9304f64726607f66f992a346768a1aa8b606e1fe6a146925e56e63670c",
+                "score": 0.01639344262295082,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/blueprints.rst#L287-L315",
+                "headings": [
+                  "Modular Applications with Blueprints",
+                  "Blueprint Error Handlers"
+                ],
+                "component_ranks": {
+                  "semantic": 1
+                }
+              },
+              {
+                "passage_id": "f6000506195689397231386f9dd700612ec6fa0cd7a9984b25250e4c2bd99ccf",
+                "score": 0.01639344262295082,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/testing.rst#L38-L80",
+                "headings": [
+                  "Testing Flask Applications",
+                  "Fixtures"
+                ],
+                "component_ranks": {
+                  "keyword": 1
+                }
+              }
+            ]
+          },
+          {
+            "id": "q30",
+            "question": "What is the exact session expiry duration configured in the DocLens production deployment?",
+            "answerable": false,
+            "first_relevant_rank": null,
+            "recall_at_k": null,
+            "reciprocal_rank_at_k": null,
+            "results": [
+              {
+                "passage_id": "d866b097bcc7f5c942ddd3d813e276c31569c596f6bee1f51e7c7a9d39cca357",
+                "score": 0.03055037313432836,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst#L301-L336",
+                "headings": [
+                  "Configuration Handling",
+                  "Builtin Configuration Values"
+                ],
+                "component_ranks": {
+                  "keyword": 7,
+                  "semantic": 4
+                }
+              },
+              {
+                "passage_id": "a0650da6eca7d20d7947bc81a2b23e4af626cdb0008f0ad2f94e14afe1ae6aef",
+                "score": 0.03036576949620428,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst#L154-L193",
+                "headings": [
+                  "Configuration Handling",
+                  "Builtin Configuration Values"
+                ],
+                "component_ranks": {
+                  "keyword": 3,
+                  "semantic": 9
+                }
+              },
+              {
+                "passage_id": "2a96d0cd15e48a9a0a37b225f9f69d4bea392e9358846b0d29249005e1a74320",
+                "score": 0.030303030303030304,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/testing.rst#L205-L243",
+                "headings": [
+                  "Testing Flask Applications",
+                  "Accessing and Modifying the Session"
+                ],
+                "component_ranks": {
+                  "keyword": 6,
+                  "semantic": 6
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "top_k": 5,
+        "answerable_count": 8,
+        "unsupported_count": 2,
+        "mean_recall_at_k": 1.0,
+        "mrr_at_k": 0.9166666666666666,
+        "unsupported_with_results": 2,
+        "questions": [
+          {
+            "id": "q21",
+            "question": "What does SECRET_KEY protect in Flask, and what type of value should it have?",
+            "answerable": true,
+            "first_relevant_rank": 3,
+            "recall_at_k": 1.0,
+            "reciprocal_rank_at_k": 0.3333333333333333,
+            "results": [
+              {
+                "passage_id": "afbfa81fe2faba9a9d83c38ed70218c64d9fac06abdde1f293bf15f76a986aa7",
+                "score": 0.032266458495966696,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst#L128-L152",
+                "headings": [
+                  "Configuration Handling",
+                  "Builtin Configuration Values"
+                ],
+                "component_ranks": {
+                  "keyword": 3,
+                  "semantic": 1
+                }
+              },
+              {
+                "passage_id": "fabd58347ee7302300465ab02f70deed9c099bc1e8133a5bc0187b1607b88375",
+                "score": 0.031754032258064516,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst#L595-L631",
+                "headings": [
+                  "Configuration Handling",
+                  "Configuring from Environment Variables"
+                ],
+                "component_ranks": {
+                  "keyword": 2,
+                  "semantic": 4
+                }
+              },
+              {
+                "passage_id": "021a8f1466597aebcb8492a1c8858662e58ca2f4d2a4c8d073b48144920eabc7",
+                "score": 0.029877369007803793,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst#L104-L126",
+                "headings": [
+                  "Configuration Handling",
+                  "Builtin Configuration Values"
+                ],
+                "component_ranks": {
+                  "keyword": 9,
+                  "semantic": 5
+                }
+              },
+              {
+                "passage_id": "64a80306de1799e04df6ded8d26d2566455cadb09e74e278e5108cf218b52120",
+                "score": 0.01639344262295082,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst#L264-L299",
+                "headings": [
+                  "Configuration Handling",
+                  "Builtin Configuration Values"
+                ],
+                "component_ranks": {
+                  "keyword": 1
+                }
+              },
+              {
+                "passage_id": "d27563413c2f63459e4d7216bb9d233d9f234694bd3d17c8532f640585e3b045",
+                "score": 0.016129032258064516,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst#L4-L19",
+                "headings": [
+                  "Configuration Handling"
+                ],
+                "component_ranks": {
+                  "semantic": 2
+                }
+              }
+            ]
+          },
+          {
+            "id": "q22",
+            "question": "What is SECRET_KEY_FALLBACKS for, and do all extensions necessarily support it?",
+            "answerable": true,
+            "first_relevant_rank": 1,
+            "recall_at_k": 1.0,
+            "reciprocal_rank_at_k": 1.0,
+            "results": [
+              {
+                "passage_id": "afbfa81fe2faba9a9d83c38ed70218c64d9fac06abdde1f293bf15f76a986aa7",
+                "score": 0.03252247488101534,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst#L128-L152",
+                "headings": [
+                  "Configuration Handling",
+                  "Builtin Configuration Values"
+                ],
+                "component_ranks": {
+                  "keyword": 1,
+                  "semantic": 2
+                }
+              },
+              {
+                "passage_id": "021a8f1466597aebcb8492a1c8858662e58ca2f4d2a4c8d073b48144920eabc7",
+                "score": 0.03177805800756621,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst#L104-L126",
+                "headings": [
+                  "Configuration Handling",
+                  "Builtin Configuration Values"
+                ],
+                "component_ranks": {
+                  "keyword": 5,
+                  "semantic": 1
+                }
+              },
+              {
+                "passage_id": "64a80306de1799e04df6ded8d26d2566455cadb09e74e278e5108cf218b52120",
+                "score": 0.031054405392392875,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst#L264-L299",
+                "headings": [
+                  "Configuration Handling",
+                  "Builtin Configuration Values"
+                ],
+                "component_ranks": {
+                  "keyword": 2,
+                  "semantic": 7
+                }
+              },
+              {
+                "passage_id": "fc89883941a08e3ebfb97f9c88b068fe824e05ae5b08c3b1a32385dfb13675ab",
+                "score": 0.031009615384615385,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/patterns/appfactories.rst#L58-L85",
+                "headings": [
+                  "Application Factories",
+                  "Factories & Extensions"
+                ],
+                "component_ranks": {
+                  "keyword": 4,
+                  "semantic": 5
+                }
+              },
+              {
+                "passage_id": "e91ccb31196072bc5dddad757153bd7fb34252d8fe8ad96b9826c9b9b265bfd2",
+                "score": 0.028991596638655463,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst#L66-L102",
+                "headings": [
+                  "Configuration Handling",
+                  "Builtin Configuration Values"
+                ],
+                "component_ranks": {
+                  "keyword": 8,
+                  "semantic": 10
+                }
+              }
+            ]
+          },
+          {
+            "id": "q23",
+            "question": "My test stops at a redirect. How can I follow it and inspect the responses along the way?",
+            "answerable": true,
+            "first_relevant_rank": 1,
+            "recall_at_k": 1.0,
+            "reciprocal_rank_at_k": 1.0,
+            "results": [
+              {
+                "passage_id": "9e73d23a0d5089c866d9aa3eaef56e934d482fc5377dcf3bbebae51e8ec02d71",
+                "score": 0.03278688524590164,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/testing.rst#L182-L199",
+                "headings": [
+                  "Testing Flask Applications",
+                  "Following Redirects"
+                ],
+                "component_ranks": {
+                  "keyword": 1,
+                  "semantic": 1
+                }
+              },
+              {
+                "passage_id": "08f935619f4a478860646f4a7ba2f2169952fe5d08a9fa2f12392a44ce185259",
+                "score": 0.0315136476426799,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/testing.rst#L86-L117",
+                "headings": [
+                  "Testing Flask Applications",
+                  "Sending Requests with the Test Client"
+                ],
+                "component_ranks": {
+                  "keyword": 5,
+                  "semantic": 2
+                }
+              },
+              {
+                "passage_id": "c6cb1495ba4710ce087d487b10554a06064f8b580670bee796024b6c2919a5de",
+                "score": 0.016129032258064516,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/tutorial/layout.rst#L4-L54",
+                "headings": [
+                  "Project Layout"
+                ],
+                "component_ranks": {
+                  "keyword": 2
+                }
+              },
+              {
+                "passage_id": "9b5af59bfa0ade46dda6465617217f192ab359266d6e2b108103620285c71ce2",
+                "score": 0.015873015873015872,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst#L660-L697",
+                "headings": [
+                  "Configuration Handling",
+                  "Development / Production"
+                ],
+                "component_ranks": {
+                  "keyword": 3
+                }
+              },
+              {
+                "passage_id": "ddf4643d342e6fae44434834bafe987cd8fb01fbda70d472c26a3bdddf69d124",
+                "score": 0.015873015873015872,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/testing.rst#L25-L32",
+                "headings": [
+                  "Testing Flask Applications",
+                  "Identifying Tests"
+                ],
+                "component_ranks": {
+                  "semantic": 3
+                }
+              }
+            ]
+          },
+          {
+            "id": "q24",
+            "question": "How can I set session values before a request without logging in through a route?",
+            "answerable": true,
+            "first_relevant_rank": 1,
+            "recall_at_k": 1.0,
+            "reciprocal_rank_at_k": 1.0,
+            "results": [
+              {
+                "passage_id": "2a96d0cd15e48a9a0a37b225f9f69d4bea392e9358846b0d29249005e1a74320",
+                "score": 0.03252247488101534,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/testing.rst#L205-L243",
+                "headings": [
+                  "Testing Flask Applications",
+                  "Accessing and Modifying the Session"
+                ],
+                "component_ranks": {
+                  "keyword": 1,
+                  "semantic": 2
+                }
+              },
+              {
+                "passage_id": "d866b097bcc7f5c942ddd3d813e276c31569c596f6bee1f51e7c7a9d39cca357",
+                "score": 0.03057889822595705,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst#L301-L336",
+                "headings": [
+                  "Configuration Handling",
+                  "Builtin Configuration Values"
+                ],
+                "component_ranks": {
+                  "keyword": 8,
+                  "semantic": 3
+                }
+              },
+              {
+                "passage_id": "08f935619f4a478860646f4a7ba2f2169952fe5d08a9fa2f12392a44ce185259",
+                "score": 0.03036576949620428,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/testing.rst#L86-L117",
+                "headings": [
+                  "Testing Flask Applications",
+                  "Sending Requests with the Test Client"
+                ],
+                "component_ranks": {
+                  "keyword": 3,
+                  "semantic": 9
+                }
+              },
+              {
+                "passage_id": "afbfa81fe2faba9a9d83c38ed70218c64d9fac06abdde1f293bf15f76a986aa7",
+                "score": 0.030309988518943745,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst#L128-L152",
+                "headings": [
+                  "Configuration Handling",
+                  "Builtin Configuration Values"
+                ],
+                "component_ranks": {
+                  "keyword": 5,
+                  "semantic": 7
+                }
+              },
+              {
+                "passage_id": "7efb65e50d76fad06be39c24e0c995246598ea91b86d66729738ce8caa0d8a89",
+                "score": 0.029437229437229435,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst#L377-L423",
+                "headings": [
+                  "Configuration Handling",
+                  "Builtin Configuration Values"
+                ],
+                "component_ranks": {
+                  "keyword": 10,
+                  "semantic": 6
+                }
+              }
+            ]
+          },
+          {
+            "id": "q25",
+            "question": "How do I execute an application CLI command during a test and capture its output?",
+            "answerable": true,
+            "first_relevant_rank": 1,
+            "recall_at_k": 1.0,
+            "reciprocal_rank_at_k": 1.0,
+            "results": [
+              {
+                "passage_id": "9a64ad1fc89f4827388d2c407f528b56d9f3a4c830cf73d97c54c8b7745080e3",
+                "score": 0.03278688524590164,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/testing.rst#L248-L272",
+                "headings": [
+                  "Testing Flask Applications",
+                  "Running Commands with the CLI Runner"
+                ],
+                "component_ranks": {
+                  "keyword": 1,
+                  "semantic": 1
+                }
+              },
+              {
+                "passage_id": "9abcc2cf4fef21343bd1c1e349dc2d94dbc62fabb1c257fb1d10140f38e1b454",
+                "score": 0.03200204813108039,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/patterns/appfactories.rst#L90-L105",
+                "headings": [
+                  "Application Factories",
+                  "Using Applications"
+                ],
+                "component_ranks": {
+                  "keyword": 2,
+                  "semantic": 3
+                }
+              },
+              {
+                "passage_id": "f6000506195689397231386f9dd700612ec6fa0cd7a9984b25250e4c2bd99ccf",
+                "score": 0.03200204813108039,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/testing.rst#L38-L80",
+                "headings": [
+                  "Testing Flask Applications",
+                  "Fixtures"
+                ],
+                "component_ranks": {
+                  "keyword": 3,
+                  "semantic": 2
+                }
+              },
+              {
+                "passage_id": "798d1737a737c885aa6782a042429f7ed766076dc8d04cdc307c5cf537ebb36d",
+                "score": 0.029850746268656716,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/testing.rst#L278-L319",
+                "headings": [
+                  "Testing Flask Applications",
+                  "Tests that depend on an Active Context"
+                ],
+                "component_ranks": {
+                  "keyword": 7,
+                  "semantic": 7
+                }
+              },
+              {
+                "passage_id": "c107a21630ad330a327c3f5f99527b8cdbd294b83a575be344cd0d47d40b8f27",
+                "score": 0.028991596638655463,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/testing.rst#L123-L149",
+                "headings": [
+                  "Testing Flask Applications",
+                  "Sending Requests with the Test Client",
+                  "Form Data"
+                ],
+                "component_ranks": {
+                  "keyword": 10,
+                  "semantic": 8
+                }
+              }
+            ]
+          },
+          {
+            "id": "q26",
+            "question": "Does app.test_request_context() automatically execute before_request handlers?",
+            "answerable": true,
+            "first_relevant_rank": 1,
+            "recall_at_k": 1.0,
+            "reciprocal_rank_at_k": 1.0,
+            "results": [
+              {
+                "passage_id": "798d1737a737c885aa6782a042429f7ed766076dc8d04cdc307c5cf537ebb36d",
+                "score": 0.03278688524590164,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/testing.rst#L278-L319",
+                "headings": [
+                  "Testing Flask Applications",
+                  "Tests that depend on an Active Context"
+                ],
+                "component_ranks": {
+                  "keyword": 1,
+                  "semantic": 1
+                }
+              },
+              {
+                "passage_id": "e91ccb31196072bc5dddad757153bd7fb34252d8fe8ad96b9826c9b9b265bfd2",
+                "score": 0.029877369007803793,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst#L66-L102",
+                "headings": [
+                  "Configuration Handling",
+                  "Builtin Configuration Values"
+                ],
+                "component_ranks": {
+                  "keyword": 5,
+                  "semantic": 9
+                }
+              },
+              {
+                "passage_id": "c107a21630ad330a327c3f5f99527b8cdbd294b83a575be344cd0d47d40b8f27",
+                "score": 0.029437229437229435,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/testing.rst#L123-L149",
+                "headings": [
+                  "Testing Flask Applications",
+                  "Sending Requests with the Test Client",
+                  "Form Data"
+                ],
+                "component_ranks": {
+                  "keyword": 10,
+                  "semantic": 6
+                }
+              },
+              {
+                "passage_id": "1af12bf97fae4bd7f6363e37397f61a11fdf92074a674e17349013f000eb3d53",
+                "score": 0.029411764705882353,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/patterns/appfactories.rst#L110-L118",
+                "headings": [
+                  "Application Factories",
+                  "Factory Improvements"
+                ],
+                "component_ranks": {
+                  "keyword": 8,
+                  "semantic": 8
+                }
+              },
+              {
+                "passage_id": "1fc1ad9304f64726607f66f992a346768a1aa8b606e1fe6a146925e56e63670c",
+                "score": 0.016129032258064516,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/blueprints.rst#L287-L315",
+                "headings": [
+                  "Modular Applications with Blueprints",
+                  "Blueprint Error Handlers"
+                ],
+                "component_ranks": {
+                  "keyword": 2
+                }
+              }
+            ]
+          },
+          {
+            "id": "q27",
+            "question": "If an application and a blueprint provide the same relative template path, which takes priority?",
+            "answerable": true,
+            "first_relevant_rank": 1,
+            "recall_at_k": 1.0,
+            "reciprocal_rank_at_k": 1.0,
+            "results": [
+              {
+                "passage_id": "5230f19ea9dad649e16392f731ef9e43743c2b5eead786b7dfa38b77b153caa7",
+                "score": 0.03278688524590164,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/blueprints.rst#L230-L257",
+                "headings": [
+                  "Modular Applications with Blueprints",
+                  "Blueprint Resources"
+                ],
+                "component_ranks": {
+                  "keyword": 1,
+                  "semantic": 1
+                }
+              },
+              {
+                "passage_id": "7f15a1706646a3a9d3c470afb565a145f84a80ff9b1ab6290256e673a38b8c76",
+                "score": 0.03225806451612903,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/blueprints.rst#L164-L198",
+                "headings": [
+                  "Modular Applications with Blueprints",
+                  "Blueprint Resources"
+                ],
+                "component_ranks": {
+                  "keyword": 2,
+                  "semantic": 2
+                }
+              },
+              {
+                "passage_id": "93158dd59b74fdc467082db90b4b06788307a331a03ec6216400d1c158f3935f",
+                "score": 0.031746031746031744,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/blueprints.rst#L200-L228",
+                "headings": [
+                  "Modular Applications with Blueprints",
+                  "Blueprint Resources"
+                ],
+                "component_ranks": {
+                  "keyword": 3,
+                  "semantic": 3
+                }
+              },
+              {
+                "passage_id": "017756f4b0c45bfe42c1f3b05f40498c8285746a26b44a3c6e65edcb43391740",
+                "score": 0.03125,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/blueprints.rst#L19-L46",
+                "headings": [
+                  "Modular Applications with Blueprints",
+                  "Why Blueprints?"
+                ],
+                "component_ranks": {
+                  "keyword": 4,
+                  "semantic": 4
+                }
+              },
+              {
+                "passage_id": "e65d9d3d2b9f130a29c4a6ed6599c8ceffdacf4c1430d2217b2cefc893f0c4e8",
+                "score": 0.029850746268656716,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/patterns/appfactories.rst#L4-L20",
+                "headings": [
+                  "Application Factories"
+                ],
+                "component_ranks": {
+                  "keyword": 7,
+                  "semantic": 7
+                }
+              }
+            ]
+          },
+          {
+            "id": "q28",
+            "question": "Why does a blueprint 404 handler not catch a request to an invalid URL?",
+            "answerable": true,
+            "first_relevant_rank": 1,
+            "recall_at_k": 1.0,
+            "reciprocal_rank_at_k": 1.0,
+            "results": [
+              {
+                "passage_id": "1fc1ad9304f64726607f66f992a346768a1aa8b606e1fe6a146925e56e63670c",
+                "score": 0.03278688524590164,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/blueprints.rst#L287-L315",
+                "headings": [
+                  "Modular Applications with Blueprints",
+                  "Blueprint Error Handlers"
+                ],
+                "component_ranks": {
+                  "keyword": 1,
+                  "semantic": 1
+                }
+              },
+              {
+                "passage_id": "8fa8d6c24ef6ad37cedfdc990f16bb829352970b0a32558199d69f6c5017f22c",
+                "score": 0.03200204813108039,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/blueprints.rst#L126-L158",
+                "headings": [
+                  "Modular Applications with Blueprints",
+                  "Nesting Blueprints"
+                ],
+                "component_ranks": {
+                  "keyword": 3,
+                  "semantic": 2
+                }
+              },
+              {
+                "passage_id": "75ec6613f818bd941c9c22e6ec728ae92a14953c000c1ab6d04928c475883729",
+                "score": 0.03149801587301587,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/blueprints.rst#L59-L82",
+                "headings": [
+                  "Modular Applications with Blueprints",
+                  "My First Blueprint"
+                ],
+                "component_ranks": {
+                  "keyword": 4,
+                  "semantic": 3
+                }
+              },
+              {
+                "passage_id": "017756f4b0c45bfe42c1f3b05f40498c8285746a26b44a3c6e65edcb43391740",
+                "score": 0.030834914611005692,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/blueprints.rst#L19-L46",
+                "headings": [
+                  "Modular Applications with Blueprints",
+                  "Why Blueprints?"
+                ],
+                "component_ranks": {
+                  "keyword": 2,
+                  "semantic": 8
+                }
+              },
+              {
+                "passage_id": "93158dd59b74fdc467082db90b4b06788307a331a03ec6216400d1c158f3935f",
+                "score": 0.030776515151515152,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/blueprints.rst#L200-L228",
+                "headings": [
+                  "Modular Applications with Blueprints",
+                  "Blueprint Resources"
+                ],
+                "component_ranks": {
+                  "keyword": 6,
+                  "semantic": 4
+                }
+              }
+            ]
+          },
+          {
+            "id": "q29",
+            "question": "How should I configure Redis Sentinel failover for DocLens?",
+            "answerable": false,
+            "first_relevant_rank": null,
+            "recall_at_k": null,
+            "reciprocal_rank_at_k": null,
+            "results": [
+              {
+                "passage_id": "8fa8d6c24ef6ad37cedfdc990f16bb829352970b0a32558199d69f6c5017f22c",
+                "score": 0.03125763125763126,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/blueprints.rst#L126-L158",
+                "headings": [
+                  "Modular Applications with Blueprints",
+                  "Nesting Blueprints"
+                ],
+                "component_ranks": {
+                  "keyword": 3,
+                  "semantic": 5
+                }
+              },
+              {
+                "passage_id": "1fc1ad9304f64726607f66f992a346768a1aa8b606e1fe6a146925e56e63670c",
+                "score": 0.01639344262295082,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/blueprints.rst#L287-L315",
+                "headings": [
+                  "Modular Applications with Blueprints",
+                  "Blueprint Error Handlers"
+                ],
+                "component_ranks": {
+                  "semantic": 1
+                }
+              },
+              {
+                "passage_id": "f6000506195689397231386f9dd700612ec6fa0cd7a9984b25250e4c2bd99ccf",
+                "score": 0.01639344262295082,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/testing.rst#L38-L80",
+                "headings": [
+                  "Testing Flask Applications",
+                  "Fixtures"
+                ],
+                "component_ranks": {
+                  "keyword": 1
+                }
+              },
+              {
+                "passage_id": "2f6ae087be2aaef82437595ddce96e476e42376d5c1d5b1af1f90e882d4a4130",
+                "score": 0.016129032258064516,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst#L801-L829",
+                "headings": [
+                  "Configuration Handling",
+                  "Instance Folders"
+                ],
+                "component_ranks": {
+                  "keyword": 2
+                }
+              },
+              {
+                "passage_id": "9e73d23a0d5089c866d9aa3eaef56e934d482fc5377dcf3bbebae51e8ec02d71",
+                "score": 0.016129032258064516,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/testing.rst#L182-L199",
+                "headings": [
+                  "Testing Flask Applications",
+                  "Following Redirects"
+                ],
+                "component_ranks": {
+                  "semantic": 2
+                }
+              }
+            ]
+          },
+          {
+            "id": "q30",
+            "question": "What is the exact session expiry duration configured in the DocLens production deployment?",
+            "answerable": false,
+            "first_relevant_rank": null,
+            "recall_at_k": null,
+            "reciprocal_rank_at_k": null,
+            "results": [
+              {
+                "passage_id": "d866b097bcc7f5c942ddd3d813e276c31569c596f6bee1f51e7c7a9d39cca357",
+                "score": 0.03055037313432836,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst#L301-L336",
+                "headings": [
+                  "Configuration Handling",
+                  "Builtin Configuration Values"
+                ],
+                "component_ranks": {
+                  "keyword": 7,
+                  "semantic": 4
+                }
+              },
+              {
+                "passage_id": "a0650da6eca7d20d7947bc81a2b23e4af626cdb0008f0ad2f94e14afe1ae6aef",
+                "score": 0.03036576949620428,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst#L154-L193",
+                "headings": [
+                  "Configuration Handling",
+                  "Builtin Configuration Values"
+                ],
+                "component_ranks": {
+                  "keyword": 3,
+                  "semantic": 9
+                }
+              },
+              {
+                "passage_id": "2a96d0cd15e48a9a0a37b225f9f69d4bea392e9358846b0d29249005e1a74320",
+                "score": 0.030303030303030304,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/testing.rst#L205-L243",
+                "headings": [
+                  "Testing Flask Applications",
+                  "Accessing and Modifying the Session"
+                ],
+                "component_ranks": {
+                  "keyword": 6,
+                  "semantic": 6
+                }
+              },
+              {
+                "passage_id": "afbfa81fe2faba9a9d83c38ed70218c64d9fac06abdde1f293bf15f76a986aa7",
+                "score": 0.02967032967032967,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst#L128-L152",
+                "headings": [
+                  "Configuration Handling",
+                  "Builtin Configuration Values"
+                ],
+                "component_ranks": {
+                  "keyword": 10,
+                  "semantic": 5
+                }
+              },
+              {
+                "passage_id": "b4bb98e97d79cda65dfa944f0b16b56024d85e08600db7d6de612a48c84f53f7",
+                "score": 0.01639344262295082,
+                "source_url": "https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/config.rst#L742-L758",
+                "headings": [
+                  "Configuration Handling",
+                  "Development / Production"
+                ],
+                "component_ranks": {
+                  "keyword": 1
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "interpretation": "One exposed holdout from a small agent-reviewed dataset. Further changes driven by these results require new independent evaluation data for a new final claim."
+}

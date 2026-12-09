@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-06",
+  "results": [
+    {
+      "name": "Forced-colour boundary preserved",
+      "passed": true
+    },
+    {
+      "name": "Vision simulation protanopia",
+      "rendered": true
+    },
+    {
+      "name": "Vision simulation deuteranopia",
+      "rendered": true
+    },
+    {
+      "name": "Vision simulation tritanopia",
+      "rendered": true
+    },
+    {
+      "name": "Vision simulation achromatopsia",
+      "rendered": true
+    },
+    {
+      "name": "Logo export 16",
+      "rendered": true
+    },
+    {
+      "name": "Logo export 24",
+      "rendered": true
+    },
+    {
+      "name": "Logo export 32",
+      "rendered": true
+    },
+    {
+      "name": "Logo export 48",
+      "rendered": true
+    },
+    {
+      "name": "Logo export 64",
+      "rendered": true
+    },
+    {
+      "name": "Logo export 128",
+      "rendered": true
+    },
+    {
+      "name": "Logo export 256",
+      "rendered": true
+    },
+    {
+      "name": "Logo export 512",
+      "rendered": true
+    },
+    {
+      "name": "Logo export 1024",
+      "rendered": true
+    }
+  ]
+}

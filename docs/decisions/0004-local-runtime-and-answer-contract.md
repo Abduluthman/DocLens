@@ -16,4 +16,4 @@ Define generation independently of Flask using a Protocol and a strict final-ans
 
 The small quantized model reduces resource needs but may fail instruction-following or factual grounding checks. CPU latency and repeated load time are unmeasured. Schema validity and reference identity do not prove citation entailment. Use live checks and new evaluation evidence before making quality claims.
 
-See [the local generation plan](../local-generation-plan.md) and [answer contract](../answer-contract.md) for sources, configuration, and acceptance criteria. This decision does not install a runtime or assert that live generation works.
+See [the local generation plan](../experiments/generation/initial-model-selection.md) and [answer contract](../guides/answer-contract.md) for sources, configuration, and acceptance criteria. This decision does not install a runtime or assert that live generation works.

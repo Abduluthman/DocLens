@@ -1,0 +1,18 @@
+{
+  "retrieved": "2026-12-06",
+  "licence": "SIL OFL 1.1",
+  "fonts": [
+    {
+      "family": "manrope",
+      "upstream": "https://github.com/google/fonts/tree/main/ofl/manrope",
+      "source_sha256": "3ae11c49db0455a3cc33e37d380f20fdb8c7f8b41dc07625c177e3d87a9d6ae6",
+      "woff2_sha256": "1dc4ff84f82962f78f17c26962ac21222efc213bdbca1a80df74f76ebce835ca"
+    },
+    {
+      "family": "newsreader",
+      "upstream": "https://github.com/google/fonts/tree/main/ofl/newsreader",
+      "source_sha256": "8a08d13f8a6c0d51be379a60af84f945f65369a67e509ee3c3bdcc421254d7c1",
+      "woff2_sha256": "422106f2c02477ae4d5ffa4d7bfb89064f6d1b8695a065c8789f22a698dc0568"
+    }
+  ]
+}

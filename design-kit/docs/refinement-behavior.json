@@ -1,0 +1,146 @@
+{
+  "date": "2026-12-06",
+  "results": [
+    {
+      "name": "Tab Right activates Evidence",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "New answer resets active Answer tab",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Citation focuses source",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Error is part of field description",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Invalid question has text, boundary and focus",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Pending state has a usable focus target",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Cancel restores submit focus",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Navigation cancels pending work and focuses title",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "View title updates",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Return from cancelled view is empty",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Recovery state insufficient",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Recovery state memory",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Recovery state offline",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Recovery state busy",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Recovery state timeout",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Recovery state invalid",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Recovery state context",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Copy reports actual outcome",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Notice dismissal returns triggering focus",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Escape dismisses notice",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Modal Shift+Tab contained",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Modal Tab contained",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Escape restores modal trigger",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Malformed stored theme rejected",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Unsaved theme follows OS",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "User theme persists",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Reduced motion removes animation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "No uncaught page errors",
+      "passed": true,
+      "detail": "[]"
+    }
+  ],
+  "errors": []
+}

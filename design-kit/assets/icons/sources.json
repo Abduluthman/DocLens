@@ -1,0 +1,47 @@
+{
+  "library": "Lucide",
+  "commit": "2f44fd7ca3943a86f73de4416ab316c8261eb232",
+  "source": "https://github.com/lucide-icons/lucide",
+  "icons": {
+    "search": {
+      "upstream": "search",
+      "git_blob": "03e442a5440cff92c219fe3a3c1f2b0788d30701",
+      "sha256": "283d371c2e433817bb9c0c8310caa6c77fa4177c0f4f1168d9c83b97af7389dc"
+    },
+    "document": {
+      "upstream": "file-text",
+      "git_blob": "67dc5b9d1a07a1b501ba87d62563b914c059096e",
+      "sha256": "52ca55846c202335fb870c8aa23e9345630ec10489303756d62e750f7109605c"
+    },
+    "copy": {
+      "upstream": "copy",
+      "git_blob": "f62ce99c1f34989a5f70cd15192f8adf9140f4ed",
+      "sha256": "ea80e566c7a12628a447cb53179b19aea4f60b9143e2becd0d0f20bf260e5718"
+    },
+    "check": {
+      "upstream": "check",
+      "git_blob": "5abe1527434e7b251bde0661f99af96178976d8c",
+      "sha256": "7f33acc9a77a61659531044525fc008edebe215bf4dcf1c789c8674ad3277db0"
+    },
+    "warning": {
+      "upstream": "triangle-exclamation-point",
+      "git_blob": "3232fb062dc26463279016cd7483677de9ef9bbd",
+      "sha256": "4866f38b8560d410f21e3226413e0b77997b6dfbb6931fadfe0a0d5aef9ffeb4"
+    },
+    "close": {
+      "upstream": "x",
+      "git_blob": "e31794349d3eecea1b3ae8e974b68bb8f4becda7",
+      "sha256": "4a9cdab38fbb96162e7dace28e33f4ca0e49d8963a6162abc3d4691b7d675117"
+    },
+    "settings": {
+      "upstream": "settings",
+      "git_blob": "4c6263af909841a3911f41a385021778eacba736",
+      "sha256": "0ae27fd0f81999229e3127ac96c5b32edfea448e291d509e76212b917551d66b"
+    },
+    "external": {
+      "upstream": "external-link",
+      "git_blob": "a73a9ba286ebaac4c7fc65bf9303a2fb9624ae76",
+      "sha256": "3891241b8c3bfc3a8a930078f26ffc5a7e9763da6d0162ace2050b28d4c1d1fe"
+    }
+  }
+}

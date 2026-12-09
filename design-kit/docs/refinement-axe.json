@@ -1,0 +1,222 @@
+{
+  "date": "2026-12-06",
+  "reducedMotion": true,
+  "scans": [
+    {
+      "name": "light index.html",
+      "version": "4.14.1",
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            {
+              "target": [
+                "#sample-select"
+              ],
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            }
+          ]
+        }
+      ],
+      "passes": 27
+    },
+    {
+      "name": "light comparisons/index.html",
+      "version": "4.14.1",
+      "violations": [],
+      "incomplete": [],
+      "passes": 18
+    },
+    {
+      "name": "light Workspace",
+      "version": "4.14.1",
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            {
+              "target": [
+                "#scenario"
+              ],
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            }
+          ]
+        }
+      ],
+      "passes": 29
+    },
+    {
+      "name": "light Documents",
+      "version": "4.14.1",
+      "violations": [],
+      "incomplete": [],
+      "passes": 23
+    },
+    {
+      "name": "light Evaluation",
+      "version": "4.14.1",
+      "violations": [],
+      "incomplete": [],
+      "passes": 25
+    },
+    {
+      "name": "light Settings",
+      "version": "4.14.1",
+      "violations": [],
+      "incomplete": [],
+      "passes": 23
+    },
+    {
+      "name": "light memory recovery",
+      "version": "4.14.1",
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            {
+              "target": [
+                "#scenario"
+              ],
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            }
+          ]
+        }
+      ],
+      "passes": 26
+    },
+    {
+      "name": "light insufficient evidence",
+      "version": "4.14.1",
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            {
+              "target": [
+                "#scenario"
+              ],
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            }
+          ]
+        }
+      ],
+      "passes": 26
+    },
+    {
+      "name": "dark index.html",
+      "version": "4.14.1",
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            {
+              "target": [
+                "#sample-select"
+              ],
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            }
+          ]
+        }
+      ],
+      "passes": 27
+    },
+    {
+      "name": "dark comparisons/index.html",
+      "version": "4.14.1",
+      "violations": [],
+      "incomplete": [],
+      "passes": 18
+    },
+    {
+      "name": "dark Workspace",
+      "version": "4.14.1",
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            {
+              "target": [
+                "#scenario"
+              ],
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            }
+          ]
+        }
+      ],
+      "passes": 29
+    },
+    {
+      "name": "dark Documents",
+      "version": "4.14.1",
+      "violations": [],
+      "incomplete": [],
+      "passes": 23
+    },
+    {
+      "name": "dark Evaluation",
+      "version": "4.14.1",
+      "violations": [],
+      "incomplete": [],
+      "passes": 25
+    },
+    {
+      "name": "dark Settings",
+      "version": "4.14.1",
+      "violations": [],
+      "incomplete": [],
+      "passes": 23
+    },
+    {
+      "name": "dark memory recovery",
+      "version": "4.14.1",
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            {
+              "target": [
+                "#scenario"
+              ],
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            }
+          ]
+        }
+      ],
+      "passes": 26
+    },
+    {
+      "name": "dark insufficient evidence",
+      "version": "4.14.1",
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            {
+              "target": [
+                "#scenario"
+              ],
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            }
+          ]
+        }
+      ],
+      "passes": 26
+    },
+    {
+      "name": "Open modal dialog",
+      "version": "4.14.1",
+      "violations": [],
+      "incomplete": [],
+      "passes": 13
+    }
+  ],
+  "violationCount": 0
+}

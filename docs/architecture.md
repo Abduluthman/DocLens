@@ -1,28 +1,45 @@
 # Architecture
 
-## Proposed data flow
+## Implemented flow
 
 ```mermaid
 flowchart LR
-    D[Selected documentation] --> I[CLI ingestion]
-    I --> P[Passages and metadata]
-    P --> V[Search index]
-    Q[User question] --> F[Flask route]
-    F --> R[Retrieval service]
-    V --> R
-    R --> G[Answer generation]
-    G --> C[Answer and source citations]
-    C --> F
+    D[Pinned Flask sources] --> I[Separate ingestion commands]
+    I --> P[55 passages with provenance]
+    P --> R[BM25 retrieval]
+    Q[Browser question] --> F[Flask validation and lazy service slot]
+    F --> R
+    R --> C[Bounded evidence or quote assembly]
+    C --> G[Guarded local model]
+    G --> V[Strict output and source identity checks]
+    V --> U[Literal response and inspectable source]
 ```
 
-## Module boundaries
+Evidence sufficiency is an unpassed quality gate. Neither the diagram nor the existence of reference validation guarantees that an answer or excerpt is appropriate for the question. See [current status](implementation-status.md).
 
-`web` owns HTTP input validation, status codes, and presentation. `rag` owns ingestion, retrieval, and generation without importing Flask. Provider clients will be configured explicitly rather than created at module import time.
+## Responsibilities
 
-Start with synchronous question handling. Run ingestion separately as a CLI job so document processing does not occupy web request workers. Consider a task queue if ingestion later becomes a user-facing feature.
+| Component | Responsibility |
+| --- | --- |
+| `web` | Flask factory, request validation, lazy single-request service slot, status envelopes and presentation |
+| `rag/ingestion` | Repeatable source-preserving extraction outside HTTP request handling |
+| `rag/retrieval` | Inspectable BM25 default; optional semantic/hybrid experiments |
+| `rag/generation/service.py` | Default whole-passage assembly, model output validation and source resolution |
+| `rag/generation/extractive.py` | Bounded exact-quote assembly and server-side copying |
+| `rag/generation/answerability.py` | Two fixed failed development strategies; not release-approved logic |
+| `rag/generation/client.py`, `transport.py` | Pinned local identity, memory/context/output limits, loopback transport and errors |
+| Browser modules | Request state, literal text, citation identity, Unicode slice validation and evidence inspection |
 
-Every passage should carry a stable ID, document ID, source URL, heading, snapshot/version, and text. Generated citation references must map back to retrieved passage IDs. Retrieved text is evidence, not application instructions.
+Services have no Flask dependency. Clients are constructed explicitly and lazily rather than loading a model during import or page viewing. Ingestion remains a separate command. The app is synchronous and scoped to one user/one active question; no task queue, standalone vector database or multi-user architecture is required.
 
-## Implemented today
+## Contracts and modes
 
-Implemented: pinned-source downloading, passage extraction, BM25/MiniLM/RRF retrieval, local embedding cache, CLI search, dataset validation, and frozen retrieval evaluation. The Flask layer exposes `/health`, `POST /api/ask`, and the standard static route. The local generation service is implemented; live model acceptance is pending RAM readiness, and the browser UI is not implemented. See [implementation status](implementation-status.md) for current and target flows.
+`POST /api/ask` accepts only the current question. The server owns source IDs, URLs, settings and mode selection. Generated output resolves S IDs against supplied evidence; extractive strategies select a quote and Python copies the corresponding original substring. Invalid output is an operational error, not a fabricated evidence refusal.
+
+The default is `generative` with `grounded-v1`. The experimental modes and profiles are preserved for reproducibility, not as features that all need to ship. A local model replacement belongs behind these existing boundaries; it does not require new pages, collection features or a service rewrite. [API details](guides/flask-api.md) and [answer contracts](guides/answer-contract.md) explain the current shapes.
+
+## Source and design ownership
+
+Pinned manifests/configuration stay under docs/corpus and docs/models at stable paths used by code and historical records. Datasets, retained observations and the immutable freeze stay under evaluation. The design kit is the authoring source; the approved runtime asset subset is deliberately copied into Flask for packaging. Application behavior/styles are maintained outside that copied subset.
+
+See [the retrospective](retrospective.md) for decisions and limitations, and [handoff](handoff.md) for the next constrained model assessment.

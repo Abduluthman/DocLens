@@ -1,0 +1,80 @@
+/* Application composition and states; shared design files are synced separately. */
+.app-shell {
+  min-height: 100vh;
+}
+.app-nav nav a {
+  display: block;
+  padding: 10px 18px;
+  border-radius: 8px;
+  min-height: var(--size-target);
+  text-decoration: none;
+  color: var(--ink);
+  font-size: var(--type-label);
+}
+.app-nav nav a:hover,
+.app-nav nav a[aria-current="page"] {
+  background: var(--raised);
+  color: var(--brand);
+}
+.app-nav nav a[aria-current="page"] {
+  font-weight: 750;
+}
+.release-note {
+  margin-bottom: var(--space-6);
+}
+#request-status {
+  margin-top: var(--space-6);
+}
+.preserved-text {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+#answer-text {
+  margin-top: var(--space-6);
+}
+#source-title {
+  margin-top: var(--space-6);
+}
+#source-id {
+  margin: 0;
+  color: var(--source);
+}
+#response-question {
+  white-space: pre-wrap;
+}
+#source-location,
+#source-url {
+  overflow-wrap: anywhere;
+}
+#feedback {
+  margin-top: var(--space-6);
+}
+#question:read-only {
+  color: var(--muted);
+}
+.evidence-choice {
+  width: 100%;
+  text-align: left;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.evidence-choice[aria-current="true"] {
+  border-color: var(--brand);
+  box-shadow: inset 3px 0 var(--brand);
+}
+.evidence-choice .source-name {
+  flex: 1;
+  min-width: 12ch;
+}
+.source-panel[hidden] {
+  display: none;
+}
+#source blockquote {
+  margin-top: var(--space-6);
+}
+@media (forced-colors: active) {
+  .evidence-choice[aria-current="true"] {
+    border: 3px solid Highlight;
+    box-shadow: none;
+  }
+}

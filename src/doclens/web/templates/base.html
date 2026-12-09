@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>{% block title %}DocLens{% endblock %}</title>
+  <link rel="icon" href="{{ url_for('static', filename='design/assets/brand/favicon.svg') }}">
+  <script src="{{ url_for('static', filename='design/scripts/theme.js') }}"></script>
+  <link rel="stylesheet" href="{{ url_for('static', filename='design/styles/tokens.css') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='design/styles/base.css') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='design/styles/layout.css') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='workspace.css') }}">
+  {% block scripts %}{% endblock %}
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="app-shell">
+    <aside class="app-nav">
+      <a class="brand" href="{{ url_for('pages.workspace') }}">
+        <img class="brand-lockup brand-light" src="{{ url_for('static', filename='design/assets/brand/lockup-primary.svg') }}" width="178" height="38" alt="DocLens">
+        <img class="brand-lockup brand-dark" src="{{ url_for('static', filename='design/assets/brand/lockup-reversed.svg') }}" width="178" height="38" alt="DocLens">
+      </a>
+      <nav aria-label="Application">
+        <a href="{{ url_for('pages.workspace') }}" {% if current_page == 'workspace' %}aria-current="page"{% endif %}>Workspace</a>
+        <a href="{{ url_for('pages.collection') }}" {% if current_page == 'collection' %}aria-current="page"{% endif %}>Collection</a>
+      </nav>
+      <div class="nav-bottom">
+        {% if collection %}<p class="meta">Flask {{ collection.release }}<br>{{ collection.documents|length }} pinned documents</p>{% endif %}
+        <p class="meta">Read the answer.<br>Inspect the source.</p>
+      </div>
+    </aside>
+    <main id="main" class="app-main" tabindex="-1">
+      <header class="app-header">
+        <h1>{% block heading %}Workspace{% endblock %}</h1>
+        <div class="row"><span class="badge source">{% if config.DOCLENS_ANSWER_MODE != "generative" %}Extractive mode unverified{% else %}Live generation unverified{% endif %}</span><button type="button" data-theme-toggle>Dark theme</button></div>
+      </header>
+      {% block content %}{% endblock %}
+      <footer class="app-footer"><p>Local workspace · Each question is independent.</p></footer>
+    </main>
+  </div>
+</body>
+</html>

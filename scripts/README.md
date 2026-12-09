@@ -1,13 +1,24 @@
-# Scripts
+# Script index
 
-`download_corpus.py` downloads or verifies the pinned Flask source collection described in `docs/corpus/flask.json`. Run it with the project virtual environment from the repository root. `extract_passages.py` creates source-linked JSONL passages from the verified local collection. `search.py` rebuilds an in-memory keyword index and returns passages. `evaluate_retrieval.py` measures the seed retrieval baseline. Generated-answer evaluation is not implemented yet.
+Run from the repository root with `.\.venv\Scripts\python.exe`. Scripts are operational/development tools, not extra product features. [Handoff](../docs/handoff.md) explains the next task; [scope](../docs/project-scope.md) defines the boundary.
 
-`validate_dataset.py` checks the expanded dataset without scoring. `evaluate_retrieval.py --split tuning` evaluates the development split (default); `--split seed` reproduces the historical run. Held-out evaluation is reserved for a later frozen comparison.
+| Task | Scripts | Notes |
+| --- | --- | --- |
+| Source setup | `download_corpus.py`, `extract_passages.py` | Pinned collection and 55 source-linked passages; generated files stay local |
+| Retrieval | `search.py`, `validate_dataset.py`, `evaluate_retrieval.py` | Default BM25; tuning is the ordinary evaluation split |
+| Optional retrieval experiments | `download_model.py`, `compare_retrieval.py` | MiniLM embeddings and fixed RRF; not required for the default app |
+| Historical freeze | `freeze_retrieval.py`, `evaluate_held_out.py` | Original freeze must not be replaced; held-out split is now exposed |
+| Runtime setup | `install_ollama.py`, `pull_local_model.py` | Downloads/records the configured runtime/model; model pull can update default pins |
+| Persistent local runtime | `serve_ollama.py` | Keep running while the ordinary browser or ask CLI uses it |
+| Managed session | `local_runtime.py` | pull/check/smoke/ask runs in an owned temporary server session and then stops it |
+| Readiness | `check_local_generation.py` | Checks identity/RAM/loaded state without inference |
+| Direct question | `ask.py` | Uses an already-running runtime; requests real inference |
+| Live smoke | `smoke_local_generation.py` | Integration observations, not a final quality benchmark |
+| Live answering evaluation | `evaluate_live_answers.py` | Real HTTP/model calls, named modes, raw reports, identity-checked resume and no overwrite |
+| Instruction controls | `check_instruction_following.py` | Two fixed local inference controls, not an answer-quality candidate |
+| Runtime design assets | `sync_design_assets.py` | Copies the approved runtime subset from design-kit; review adoption changes |
+| Documentation links | `check_docs.py` | Offline local-link/anchor checks; no model or network |
 
-`download_model.py` fetches and hash-verifies the pinned model files. `search.py --retriever semantic` searches with local embeddings; its default remains keyword. `compare_retrieval.py` compares both retrievers on tuning only and caches passage-window vectors.
+Live evaluation modes are generative, extractive-v1, answerability-v1 and quote-gate-v1. Only generative uses the named generative prompt profiles. Experimental sufficiency modes have fixed instruction identities; neither passed the latest development screen. See [bounded comparison](../docs/experiments/generation/bounded-answering-decision-v1.md).
 
-`search.py --retriever hybrid` applies the fixed RRF configuration. `compare_retrieval.py` now evaluates keyword, semantic, and hybrid and writes `hybrid-comparison-tuning.json`; historical two-way report files are retained.
-
-`freeze_retrieval.py` recorded the original retrieval-v1 experiment and refuses to overwrite it. `evaluate_held_out.py` validates that freeze, evaluates the held-out split, and refuses to overwrite its existing report. The completed report is retained under `evaluation/reports/`. Changes to frozen source files or dependencies require a new experiment record.
-
-Local generation: `install_ollama.py` installs the hash-verified project runtime; `serve_ollama.py` serves in a user terminal; `pull_local_model.py` obtains model weights without inference. `local_runtime.py pull|check|smoke|ask` manages an isolated server session. `ask.py` uses the service with an already-running runtime. Readiness and smoke reports are generated under ignored `evaluation/results/`. Real live-generation checks remain pending RAM readiness.
+Generated evaluation outputs go under ignored `evaluation/results/`. Reviewed, self-contained records belong under `evaluation/reports/`. Preserve original outputs, do not replace the freeze, and do not run inference scripts as part of ordinary unit verification. Use `--help` for arguments before an operational run.

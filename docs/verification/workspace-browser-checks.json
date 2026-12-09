@@ -1,0 +1,265 @@
+{
+  "date": "2026-12-07",
+  "results": [
+    {
+      "name": "GET starts empty without API requests",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Whitespace rejected before HTTP",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Only the trimmed question is posted",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Actual API response displayed",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Only cited source receives answer citation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "All retrieved context remains inspectable",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Keyboard opens evidence tab",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Uncited source is clearly labelled and focused",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Source link uses exact returned destination",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "New response resets Answer tab",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Copy reports successful write",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Clipboard denial has manual fallback",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Recovery for memory",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Recovery for offline",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Recovery for timeout",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Recovery for invalid output",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Recovery for context",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Evidence gap is distinct from failure",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Untrusted answer and source are literal text",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Unsafe source URL is not actionable",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Mismatched citation fails closed",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Non-JSON response is not rendered",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Network failure preserves question",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Pending request has focus and duplicate protection",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Stop waiting is honest and restores focus",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Continuing server work yields real busy response",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Request recovers after server finishes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Answered workspace light 320px",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Answered workspace light 390px",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Answered workspace light 768px",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Answered workspace light 1440px",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Answered workspace dark 320px",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Answered workspace dark 390px",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Answered workspace dark 768px",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Answered workspace dark 1440px",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Collection is a real server page",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Collection light 320px",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Collection light 390px",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Collection light 768px",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Collection light 1440px",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Collection dark 320px",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Collection dark 390px",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Collection dark 768px",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Collection dark 1440px",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Initial workspace automated accessibility scan",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "name": "Answered workspace automated accessibility scan",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "name": "No uncaught browser errors",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "name": "Exactly one slow request",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "requestCount": 16,
+  "errors": [],
+  "accessibility": {
+    "initial": {
+      "violations": [],
+      "incomplete": []
+    },
+    "answered": {
+      "violations": [],
+      "incomplete": []
+    }
+  },
+  "service": "Controlled HTTP service; no model inference",
+  "clipboard": "Success and denial injected in this isolated browser document",
+  "scope": "Real Flask HTTP with controlled service; no local model loading or inference.",
+  "python_tests_passed": 119,
+  "client_contract_tests_passed": 6,
+  "wheel_runtime_files_verified": 19,
+  "wheel_import_and_pages_verified": true,
+  "frozen_inputs_verified": 20
+}

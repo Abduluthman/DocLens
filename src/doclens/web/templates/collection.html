@@ -1,0 +1,17 @@
+{% extends 'base.html' %}
+{% block title %}Collection · DocLens{% endblock %}
+{% block heading %}Collection{% endblock %}
+{% block content %}
+<p class="eyebrow">Know what is in scope</p><h2>The documentation behind the answer.</h2>
+{% if collection %}
+<p class="page-intro">{{ collection.documents|length }} documentation files from Flask {{ collection.release }}. This collection is pinned to a specific source commit.</p>
+<div class="support-grid">
+  {% for document in collection.documents %}<article class="doc-card"><h3><code>{{ document.id }}</code></h3><p class="meta">Flask {{ collection.release }}</p><a href="{{ document.source_url }}" target="_blank" rel="noopener noreferrer">Read original document<span class="sr-only"> (opens in a new tab)</span></a></article>{% endfor %}
+</div>
+<details><summary>Collection provenance</summary><p class="mono meta">{{ collection.name }}<br>{{ collection.commit }}</p></details>
+<p class="muted">The current workspace answers from this collection. Adding documents and changing configuration are separate maintenance tasks.</p>
+{% else %}
+<div class="notice warning"><h3>Collection metadata is unavailable</h3><p>The source manifest could not be read. Check the local project setup before asking a question.</p></div>
+{% endif %}
+<p><a class="button primary" href="{{ url_for('pages.workspace') }}">Ask a question</a></p>
+{% endblock %}

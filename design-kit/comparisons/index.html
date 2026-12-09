@@ -1,0 +1,604 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Identity review · DocLens</title>
+    <link rel="icon" href="../assets/brand/favicon.svg" />
+    <link rel="stylesheet" href="../styles/tokens.css" />
+    <link rel="stylesheet" href="../styles/base.css" />
+    <script src="../scripts/theme.js"></script>
+    <style>
+      main {
+        max-width: 1240px;
+        padding: 40px 24px;
+        margin: auto;
+      }
+      .comparison {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 24px;
+      }
+      .stage {
+        background: #f5f7fb;
+        color: #19263b;
+        padding: 28px;
+        border: 1px solid #7d8ba0;
+        border-radius: 8px;
+        overflow: auto;
+      }
+      .stage.dark {
+        background: #101827;
+        color: #eff3fb;
+      }
+      .stage.neutral {
+        background: #d6dce6;
+        color: #19263b;
+      }
+      .stage.blue {
+        background: #234de1;
+        color: #fff;
+      }
+      .size-row {
+        display: flex;
+        align-items: end;
+        gap: 28px;
+        flex-wrap: wrap;
+      }
+      .size-cell {
+        display: grid;
+        gap: 12px;
+        justify-items: center;
+      }
+      .large {
+        overflow: auto;
+        border: 1px solid var(--line);
+        padding: 24px;
+        margin: 24px 0;
+      }
+      .size-cell p {
+        font-size: 14px;
+        margin: 0;
+      }
+      section {
+        padding: 40px 0;
+        border-bottom: 1px solid var(--line);
+      }
+      h1 {
+        font-size: 3.5rem;
+      }
+      .anatomy {
+        width: 100%;
+        height: auto;
+        max-width: 640px;
+      }
+      .icon-grid {
+        display: flex;
+        gap: 28px;
+        flex-wrap: wrap;
+      }
+      .icon-item {
+        display: grid;
+        gap: 12px;
+        justify-items: center;
+      }
+      .icon-item img {
+ background:white; padding:8px;box-sizing:content-box;
+        width: 24px;
+        height: 24px;
+      }
+      @media (max-width: 700px) {
+        .comparison {
+          grid-template-columns: 1fr;
+        }
+        main {
+          padding: 24px 16px;
+        }
+        h1 {
+          font-size: 2.5rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <main id="main" tabindex="-1">
+      <div class="row between">
+        <a href="../index.html">DocLens design kit</a><button data-theme-toggle>Dark theme</button>
+      </div>
+      <p class="eyebrow" style="margin-top: 32px">Refinement 1.1.0</p>
+      <h1>Geometry before decoration.</h1>
+      <p>
+        Original assets are preserved in the versioned archive. These are actual SVGs at explicit
+        CSS sizes, not blurred or upscaled repairs. Large specimens scroll locally to preserve
+        intended size.
+      </p>
+      <section>
+        <h2>Before / after</h2>
+        <div class="comparison">
+          <div class="stage">
+            <h3>Original · 128px</h3>
+            <img
+              src="before/mark-primary.svg"
+              width="128"
+              height="128"
+              alt="Original DocLens mark"
+              style="max-width: none"
+            />
+            <p>Duplicated page segments, inconsistent handle weight and unresolved joins.</p>
+          </div>
+          <div class="stage">
+            <h3>Refined · 128px</h3>
+            <img
+              src="../assets/brand/mark-primary.svg"
+              width="128"
+              height="128"
+              alt="Refined DocLens mark"
+              style="max-width: none"
+            />
+            <p>
+              Continuous page contour; one joined optic shape; consistent visual weight and clear
+              separation.
+            </p>
+          </div>
+        </div>
+        <div class="comparison" style="margin-top: 24px">
+          <div class="stage">
+            <p>Original tiny mark · 16 / 24px</p>
+            <img
+              src="before/favicon.svg"
+              width="16"
+              height="16"
+              alt="Original 16 pixel favicon"
+              style="max-width: none"
+            /><img
+              src="before/favicon.svg"
+              width="24"
+              height="24"
+              alt="Original 24 pixel favicon"
+              style="max-width: none"
+            />
+          </div>
+          <div class="stage">
+            <p>Optical small variant · 16 / 24px</p>
+            <img
+              src="../assets/brand/favicon.svg"
+              width="16"
+              height="16"
+              alt="Refined 16 pixel favicon"
+              style="max-width: none"
+            /><img
+              src="../assets/brand/favicon.svg"
+              width="24"
+              height="24"
+              alt="Refined 24 pixel favicon"
+              style="max-width: none"
+            />
+          </div>
+        </div>
+      </section>
+      <section>
+        <h2>Construction</h2>
+        <img
+          class="anatomy"
+          src="../assets/brand/construction.svg"
+          alt="Mark construction showing the continuous page contour and single lens-and-handle silhouette"
+        />
+        <p>
+          Full-size artwork: 64-unit viewBox, 4-unit visual weight, 12/8-unit optic radii, 14-unit
+          tile radius. The page and optic stay separated. Below 32px the dedicated 16-unit optical
+          master replaces the chamfer with a square-grid bracket.
+        </p>
+        <div class="link-list">
+          <a href="../assets/brand/editable/mark-primary.svg">Editable master</a
+          ><a href="../assets/brand/mark-primary.svg" download>Production SVG</a
+          ><a href="../docs/brand.md">Usage guide</a>
+        </div>
+      </section>
+      <section>
+        <h2>Small sizes, four backgrounds</h2>
+        <h3>Light</h3>
+        <div class="stage">
+          <div class="size-row">
+            <div class="size-cell">
+              <img
+                src="../assets/brand/favicon.svg"
+                width="16"
+                height="16"
+                alt="16px on light"
+                style="max-width: none"
+              />
+              <p>16 × 16</p>
+            </div>
+            <div class="size-cell">
+              <img
+                src="../assets/brand/favicon.svg"
+                width="24"
+                height="24"
+                alt="24px on light"
+                style="max-width: none"
+              />
+              <p>24 × 24</p>
+            </div>
+            <div class="size-cell">
+              <img
+                src="../assets/brand/mark-primary.svg"
+                width="32"
+                height="32"
+                alt="32px on light"
+                style="max-width: none"
+              />
+              <p>32 × 32</p>
+            </div>
+            <div class="size-cell">
+              <img
+                src="../assets/brand/mark-primary.svg"
+                width="48"
+                height="48"
+                alt="48px on light"
+                style="max-width: none"
+              />
+              <p>48 × 48</p>
+            </div>
+            <div class="size-cell">
+              <img
+                src="../assets/brand/mark-primary.svg"
+                width="64"
+                height="64"
+                alt="64px on light"
+                style="max-width: none"
+              />
+              <p>64 × 64</p>
+            </div>
+            <div class="size-cell">
+              <img
+                src="../assets/brand/mark-primary.svg"
+                width="128"
+                height="128"
+                alt="128px on light"
+                style="max-width: none"
+              />
+              <p>128 × 128</p>
+            </div>
+          </div>
+        </div>
+        <h3>Dark</h3>
+        <div class="stage dark">
+          <div class="size-row">
+            <div class="size-cell">
+              <img
+                src="../assets/brand/favicon.svg"
+                width="16"
+                height="16"
+                alt="16px on dark"
+                style="max-width: none"
+              />
+              <p>16 × 16</p>
+            </div>
+            <div class="size-cell">
+              <img
+                src="../assets/brand/favicon.svg"
+                width="24"
+                height="24"
+                alt="24px on dark"
+                style="max-width: none"
+              />
+              <p>24 × 24</p>
+            </div>
+            <div class="size-cell">
+              <img
+                src="../assets/brand/mark-primary.svg"
+                width="32"
+                height="32"
+                alt="32px on dark"
+                style="max-width: none"
+              />
+              <p>32 × 32</p>
+            </div>
+            <div class="size-cell">
+              <img
+                src="../assets/brand/mark-primary.svg"
+                width="48"
+                height="48"
+                alt="48px on dark"
+                style="max-width: none"
+              />
+              <p>48 × 48</p>
+            </div>
+            <div class="size-cell">
+              <img
+                src="../assets/brand/mark-primary.svg"
+                width="64"
+                height="64"
+                alt="64px on dark"
+                style="max-width: none"
+              />
+              <p>64 × 64</p>
+            </div>
+            <div class="size-cell">
+              <img
+                src="../assets/brand/mark-primary.svg"
+                width="128"
+                height="128"
+                alt="128px on dark"
+                style="max-width: none"
+              />
+              <p>128 × 128</p>
+            </div>
+          </div>
+        </div>
+        <h3>Neutral</h3>
+        <div class="stage neutral">
+          <div class="size-row">
+            <div class="size-cell">
+              <img
+                src="../assets/brand/favicon.svg"
+                width="16"
+                height="16"
+                alt="16px on neutral"
+                style="max-width: none"
+              />
+              <p>16 × 16</p>
+            </div>
+            <div class="size-cell">
+              <img
+                src="../assets/brand/favicon.svg"
+                width="24"
+                height="24"
+                alt="24px on neutral"
+                style="max-width: none"
+              />
+              <p>24 × 24</p>
+            </div>
+            <div class="size-cell">
+              <img
+                src="../assets/brand/mark-primary.svg"
+                width="32"
+                height="32"
+                alt="32px on neutral"
+                style="max-width: none"
+              />
+              <p>32 × 32</p>
+            </div>
+            <div class="size-cell">
+              <img
+                src="../assets/brand/mark-primary.svg"
+                width="48"
+                height="48"
+                alt="48px on neutral"
+                style="max-width: none"
+              />
+              <p>48 × 48</p>
+            </div>
+            <div class="size-cell">
+              <img
+                src="../assets/brand/mark-primary.svg"
+                width="64"
+                height="64"
+                alt="64px on neutral"
+                style="max-width: none"
+              />
+              <p>64 × 64</p>
+            </div>
+            <div class="size-cell">
+              <img
+                src="../assets/brand/mark-primary.svg"
+                width="128"
+                height="128"
+                alt="128px on neutral"
+                style="max-width: none"
+              />
+              <p>128 × 128</p>
+            </div>
+          </div>
+        </div>
+        <h3>Brand</h3>
+        <div class="stage blue">
+          <div class="size-row">
+            <div class="size-cell">
+              <img
+                src="../assets/brand/favicon.svg"
+                width="16"
+                height="16"
+                alt="16px on brand"
+                style="max-width: none"
+              />
+              <p>16 × 16</p>
+            </div>
+            <div class="size-cell">
+              <img
+                src="../assets/brand/favicon.svg"
+                width="24"
+                height="24"
+                alt="24px on brand"
+                style="max-width: none"
+              />
+              <p>24 × 24</p>
+            </div>
+            <div class="size-cell">
+              <img
+                src="../assets/brand/mark-primary.svg"
+                width="32"
+                height="32"
+                alt="32px on brand"
+                style="max-width: none"
+              />
+              <p>32 × 32</p>
+            </div>
+            <div class="size-cell">
+              <img
+                src="../assets/brand/mark-primary.svg"
+                width="48"
+                height="48"
+                alt="48px on brand"
+                style="max-width: none"
+              />
+              <p>48 × 48</p>
+            </div>
+            <div class="size-cell">
+              <img
+                src="../assets/brand/mark-primary.svg"
+                width="64"
+                height="64"
+                alt="64px on brand"
+                style="max-width: none"
+              />
+              <p>64 × 64</p>
+            </div>
+            <div class="size-cell">
+              <img
+                src="../assets/brand/mark-primary.svg"
+                width="128"
+                height="128"
+                alt="128px on brand"
+                style="max-width: none"
+              />
+              <p>128 × 128</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section>
+        <h2>Large-size inspection</h2>
+        <p>
+          The 256, 512 and 1024px specimens keep their exact CSS dimensions. Scroll within each
+          panel on smaller screens.
+        </p>
+        <div class="large">
+          <h3>256 × 256</h3>
+          <img
+            src="../assets/brand/mark-primary.svg"
+            width="256"
+            height="256"
+            alt="256 pixel mark"
+            style="max-width: none"
+          />
+        </div>
+        <div class="large">
+          <h3>512 × 512</h3>
+          <img
+            src="../assets/brand/mark-primary.svg"
+            width="512"
+            height="512"
+            alt="512 pixel mark"
+            style="max-width: none"
+          />
+        </div>
+        <div class="large">
+          <h3>1024 × 1024</h3>
+          <img
+            src="../assets/brand/mark-primary.svg"
+            width="1024"
+            height="1024"
+            alt="1024 pixel mark"
+            style="max-width: none"
+          />
+        </div>
+      </section>
+      <section>
+        <h2>Monochrome & lockups</h2>
+        <div class="comparison">
+          <div class="stage">
+            <img
+              src="../assets/brand/mark-mono-dark.svg"
+              width="64"
+              height="64"
+              alt="Ink monochrome mark"
+              style="max-width: none"
+            /><img
+              src="../assets/brand/lockup-primary.svg"
+              width="300"
+              alt="Primary horizontal lockup"
+              style="max-width: 100%; height: auto"
+            />
+          </div>
+          <div class="stage dark">
+            <img
+              src="../assets/brand/mark-mono-light.svg"
+              width="64"
+              height="64"
+              alt="White monochrome mark"
+              style="max-width: none"
+            /><img
+              src="../assets/brand/lockup-reversed.svg"
+              width="300"
+              alt="Reversed horizontal lockup"
+              style="max-width: 100%; height: auto"
+            />
+          </div>
+        </div>
+      </section>
+      <section>
+        <h2>Interface icon subset</h2>
+        <p>
+          Standard controls use Lucide, not the brand geometry. The eight existing identifiers are
+          retained for adoption.
+        </p>
+        <div class="icon-grid">
+          <div class="icon-item">
+            <img src="../assets/icons/search.svg" alt="" /><span>search</span>
+          </div>
+          <div class="icon-item">
+            <img src="../assets/icons/document.svg" alt="" /><span>document</span>
+          </div>
+          <div class="icon-item">
+            <img src="../assets/icons/copy.svg" alt="" /><span>copy</span>
+          </div>
+          <div class="icon-item">
+            <img src="../assets/icons/check.svg" alt="" /><span>check</span>
+          </div>
+          <div class="icon-item">
+            <img src="../assets/icons/warning.svg" alt="" /><span>warning</span>
+          </div>
+          <div class="icon-item">
+            <img src="../assets/icons/close.svg" alt="" /><span>close</span>
+          </div>
+          <div class="icon-item">
+            <img src="../assets/icons/settings.svg" alt="" /><span>settings</span>
+          </div>
+          <div class="icon-item">
+            <img src="../assets/icons/external.svg" alt="" /><span>external</span>
+          </div>
+        </div>
+        <p style="margin-top: 24px">
+          Icon labels are required in unfamiliar contexts. Decorative icons are hidden from
+          assistive technology.
+        </p>
+      </section>
+      <section>
+        <h2>Interface comparison</h2>
+        <p>
+          The original tilted specimen and glow have been removed. The reading hierarchy and source
+          inspection workflow remain.
+        </p>
+        <div class="comparison">
+          <div>
+            <h3>Original</h3>
+            <a href="before/cover.png"
+              ><img
+                src="before/cover.png"
+                alt="Original handbook cover"
+                style="width: 100%; height: auto"
+            /></a>
+          </div>
+          <div>
+            <h3>Refined</h3>
+            <a href="after/cover.png"
+              ><img
+                src="after/cover.png"
+                alt="Refined handbook cover"
+                style="width: 100%; height: auto"
+            /></a>
+          </div>
+        </div>
+      </section>
+      <footer>
+        <p>
+          Research and test records distinguish measurable requirements, heuristic review and
+          subjective optical judgments. This sheet is a review surface, not a trademark-clearance or
+          accessibility certification.
+        </p>
+      </footer>
+    </main>
+  </body>
+</html>

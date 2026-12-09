@@ -2,7 +2,7 @@
 
 ## Selection
 
-Five official Flask documentation source files from release **3.1.2**: project layout, application factories, blueprints, configuration, and testing. These topics match our starter application and give us questions whose answers we can inspect manually.
+Five official Flask documentation source files from release **3.1.2**: project layout, application factories, blueprints, configuration, and testing. These topics match the scoped application and give us questions whose answers we can inspect manually.
 
 This is a deliberately bounded historical snapshot, not a claim to use the latest Flask documentation. The Flask version running DocLens may differ from the version described by this corpus. Future answers must identify the corpus version.
 
@@ -10,7 +10,7 @@ This is a deliberately bounded historical snapshot, not a claim to use the lates
 
 ## Local files and reproduction
 
-Original UTF-8 reStructuredText files are under `data/raw/flask/`. They preserve headings, Sphinx directives, references, and code examples; parsing these structures is a later step. The license is metadata, not retrieval content.
+Original UTF-8 reStructuredText files are under `data/raw/flask/`. They preserve headings, Sphinx directives, references, and code examples; the implemented extraction preserves headings/code with documented limits. The license is metadata, not retrieval content.
 
 From the project root:
 
@@ -30,6 +30,8 @@ License: BSD-3-Clause. The original copyright notice, terms, and disclaimer are 
 
 ## Inspect before processing
 
-Open `data/raw/flask/docs__patterns__appfactories.rst`. Look for the document title, section headings, literal code blocks, and reference directives. A future passage splitter must keep code together and attach the source document and heading to each passage.
+Open `data/raw/flask/docs__patterns__appfactories.rst`. Look for the document title, section headings, literal code blocks, and reference directives. The implemented splitter keeps code with source and heading metadata; see [passage extraction](../guides/passage-extraction.md).
 
-At this stage, nothing has been embedded or indexed and no model is called.
+This page describes collection provenance. Extraction, retrieval and local inference have since been implemented; see [current status](../implementation-status.md).
+
+A publishable copy of the Flask licence is retained with the [design/source notices](../../design-kit/assets/Flask-LICENSE.txt), alongside the source excerpts preserved in evaluation reports.

@@ -1,3 +1,7 @@
 # Preserve exact bytes: the retrieval-v1 experiment records file SHA-256 hashes.
 # Leave line endings unchanged even when a global core.autocrlf setting is enabled.
 * -text whitespace=cr-at-eol
+
+# Preserve upstream OFL notice bytes, including intentional trailing spaces.
+design-kit/assets/fonts/*-OFL.txt whitespace=-blank-at-eol,cr-at-eol
+src/doclens/web/static/design/assets/fonts/*-OFL.txt whitespace=-blank-at-eol,cr-at-eol

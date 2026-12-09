@@ -1,114 +1,70 @@
 # DocLens
 
-**Current stage:** verified CLI retrieval plus an implemented local-generation service. The runtime/model are installed; live answers remain unverified because available RAM is below the readiness target. The Flask question API is implemented and tested without model loading; the browser interface remains pending. Read [implementation status](docs/implementation-status.md) for the complete plan and [held-out results](docs/held-out-evaluation.md) for the frozen experiment.
+A local Python/Flask documentation assistant for one developer and the existing five pinned Flask 3.1.2 documents. Ask one question, inspect the returned evidence and follow citations to the original source.
 
-A Python and Flask documentation assistant that will answer questions using retrieved source passages and verifiable citations.
+**Current status:** the browser, API, retrieval and local inference work. Answer quality and refusal acceptance have not passed. Two bounded answering candidates completed their development screen; neither was promoted. The proposed local model replacement has not been installed. This is a working research prototype, not a quality-accepted release.
 
-## Current status
+Start with [the continuation handoff](docs/handoff.md), [scope](docs/project-scope.md), [current status](docs/implementation-status.md) and [remaining roadmap](docs/roadmap.md). The [retrospective](docs/retrospective.md) records what worked, failures, decisions and lessons. Use [the documentation index](docs/README.md) for detailed guides and experiments.
 
-The starter environment and a pinned five-document Flask source collection are in place. The Flask starter exposes a health endpoint. Source-preserving passage extraction and 30 evidence questions with separate tuning and held-out splits are implemented. An in-memory keyword retriever and seed retrieval evaluation are implemented. Local semantic retrieval is also implemented; local-generation service code is implemented, with live inference validation pending.
+## Local setup
 
-## Local setup (PowerShell)
-
-Requires Python 3.11 or newer.
+Run commands from the repository root in PowerShell. Python 3.11+ is required; development observations were made with Python 3.12. The environment, downloaded sources, passages and model weights are not stored in Git.
 
 ```powershell
 python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -e ".[dev]"
-.\.venv\Scripts\python.exe -m flask --app doclens.web:create_app run --debug
+.\.venv\Scripts\python.exe scripts/download_corpus.py
+.\.venv\Scripts\python.exe scripts/extract_passages.py
+.\.venv\Scripts\python.exe -m pytest -q
 ```
 
-Visit http://127.0.0.1:5000/health for the starter health response. The development server is for local development only.
+Source and dependency downloads require connectivity during setup. Model installation is a separate step: follow [local runtime setup](docs/guides/local-generation-service.md). Preserve the recorded runtime/model identities; stop and investigate a changed digest rather than replacing historical pins silently. Optional semantic-retrieval dependencies and weights are unnecessary for the default BM25 workflow; see [the retained semantic experiment](docs/experiments/retrieval/semantic-comparison.md) when reproducing it.
 
-Run checks after installing:
+For an existing setup with verified runtime/model files, keep these commands running in **two separate terminals**:
 
 ```powershell
-.\.venv\Scripts\python.exe -m pytest
+# Terminal 1: skip this if the verified runtime is already running.
+.\.venv\Scripts\python.exe scripts/serve_ollama.py
 ```
+
+```powershell
+# Terminal 2
+.\.venv\Scripts\python.exe -m flask --app doclens.web:create_app run --host 127.0.0.1 --port 5000
+```
+
+Open [the workspace](http://127.0.0.1:5000/) or [the collection](http://127.0.0.1:5000/collection). Pages can load without a model; submitting a question needs retrieval assets, the verified active local runtime and sufficient RAM. The current readiness target is 4 GiB available, checked before inference. This is a local development server.
+
+Check readiness without generation:
+
+```powershell
+.\.venv\Scripts\python.exe scripts/check_local_generation.py
+```
+
+`local_runtime.py check` is a different managed workflow: its owned runtime stops when the command finishes. It does not keep the web application's runtime running. `/health` reports application liveness, not model readiness or answer quality.
+
+## Verification
+
+```powershell
+.\.venv\Scripts\python.exe -m pytest -q
+node --test tests/browser/answer-contract.test.mjs
+```
+
+Node is optional development tooling, not a Flask runtime dependency. The latest implementation checkpoint has 169 Python tests and seven Node contract tests passing. These test implementation mechanics; semantic results and limitations are recorded in [the retrospective](docs/retrospective.md) and [retained evaluation reports](evaluation/README.md). Live evaluation scripts request real inference and should not be run as ordinary unit checks.
 
 ## Repository map
 
-- `src/doclens/web/`: Flask factory, routes, templates, and static assets.
-- `src/doclens/rag/`: ingestion, retrieval, and answer generation modules.
-- `data/raw/`: downloaded source documents (ignored by Git).
-- `data/processed/`: extracted passages and metadata (ignored by Git).
-- `data/index/`: generated local indexes (ignored by Git).
-- `evaluation/`: reviewed questions and measured results.
-- `tests/`: application and pipeline checks.
-- `scripts/`: future ingestion and evaluation entry points.
-- `docs/`: scope, architecture, roadmap, and decisions.
+| Directory | Purpose |
+| --- | --- |
+| `src/doclens/` | Flask interface and ingestion/retrieval/answering services |
+| `tests/` | Python checks and browser response-contract tests |
+| `scripts/` | Source setup, runtime operation and evaluation commands; see [script index](scripts/README.md) |
+| `docs/` | Current scope/status/handoff, guides, experiments, decisions and pinned manifests |
+| `evaluation/` | Datasets, immutable experiment freeze and retained reports; scratch outputs are ignored |
+| `design-kit/` | Versioned design source, licences, prototype and historical QA evidence |
+| `data/` | Local downloaded/processed sources and indexes; generated content is ignored |
 
-Start with [project scope](docs/project-scope.md), [architecture](docs/architecture.md), and [roadmap](docs/roadmap.md). Record technical choices in [decisions](docs/decisions/README.md).
+The runtime subset in `src/doclens/web/static/design/` is intentionally copied from the design kit for packaging. Use `scripts/sync_design_assets.py` after an approved design change. It is not a second design source.
 
-## Learning and corpus
+## Release boundary
 
-See [learning notes](docs/learning-notes.md) for the environment commands and their purpose, and [corpus notes](docs/corpus/README.md) for source provenance and download instructions.
-
-## Extract passages
-
-```powershell
-.\.venv\Scripts\python.exe scripts/extract_passages.py
-```
-
-See [the extraction walkthrough](docs/passage-extraction.md) for the algorithm, examples, and limitations.
-
-## Keyword search and evaluation
-
-```powershell
-.\.venv\Scripts\python.exe scripts/search.py "How do application factories help testing?" --top-k 3
-.\.venv\Scripts\python.exe scripts/evaluate_retrieval.py
-```
-
-See [the keyword retrieval walkthrough](docs/keyword-retrieval.md) for scoring, measurements, and limitations.
-
-## Evaluation dataset
-
-See [the dataset walkthrough](docs/evaluation-dataset.md) for the 20/10 split and tuning results. `scripts/validate_dataset.py` validates both splits without measuring retrieval. `evaluate_retrieval.py` defaults to tuning; the first held-out comparison is complete; the split is now exposed.
-
-## Semantic retrieval
-
-Install the optional semantic extra as described in [the semantic walkthrough](docs/semantic-retrieval.md). Then run:
-
-```powershell
-.\.venv\Scripts\python.exe scripts/download_model.py
-.\.venv\Scripts\python.exe scripts/compare_retrieval.py
-.\.venv\Scripts\python.exe scripts/search.py "How can I update several settings at once?" --retriever semantic --top-k 3
-```
-
-The comparison uses tuning only. Model files and vector caches are generated locally and ignored by Git.
-
-Latest tuning comparison: BM25 mean recall@5 is 0.933; MiniLM mean recall@5 is 0.800 on the same 15 supported tuning questions. These are selected-label retrieval results, not held-out accuracy. See the walkthrough for failure cases and limitations.
-
-## Hybrid retrieval experiment
-
-```powershell
-.\.venv\Scripts\python.exe scripts/search.py "How can I change several settings at once?" --retriever hybrid --top-k 3
-.\.venv\Scripts\python.exe scripts/compare_retrieval.py
-```
-
-See [the hybrid walkthrough](docs/hybrid-retrieval.md). The three-way comparison writes `hybrid-comparison-tuning.json`; the earlier two-way report is retained. Equal-weight RRF did not beat BM25 on tuning (mean recall@5: 0.867 versus 0.933), so keyword remains the default. Held-out retrieval has subsequently been measured; see the frozen evaluation report.
-
-## Version control and next direction
-
-The local Git baseline is tagged `retrieval-v1-baseline`. See [checkpoint details](docs/version-control.md) for tracked files, ignored assets, and restoration context. Answer generation will be local initially; Ollama/qwen3:1.7b is selected as the initial candidate; installation is complete and live validation is pending memory readiness.
-
-## Local answer contract
-
-Step 2 defined a tested model-output schema and parser without changing the frozen retrieval baseline. See [local generation plan](docs/local-generation-plan.md) for hardware observations and model/runtime settings, and [answer contract](docs/answer-contract.md) for reference validation and planned API behavior. Runtime installation and live generation are the next phase.
-
-## Local generation service: setup ready, live validation pending
-
-Ollama 0.40.21 and qwen3:1.7b are installed locally inside the project. See [the service walkthrough](docs/local-generation-service.md) and [setup observation](evaluation/reports/local-generation-setup.json). The actual memory guard rejected inference while only about 1 GiB was available; the target is 4 GiB.
-
-```powershell
-.\.venv\Scripts\python.exe scripts/local_runtime.py check
-# After the readiness check succeeds:
-.\.venv\Scripts\python.exe scripts/local_runtime.py smoke
-.\.venv\Scripts\python.exe scripts/local_runtime.py ask "How do application factories help testing?"
-```
-
-These managed commands start and stop their own local-only runtime session. No model or runtime binary is tracked by Git.
-
-## Flask question API
-
-`POST /api/ask` now validates requests and delegates to the local-generation service with structured errors. The API tests run without a model. Live model acceptance is still pending memory readiness. See [the API walkthrough](docs/flask-api.md) for commands and response semantics.
+One user, one computer, one pinned collection and one question-to-evidence workflow. Uploads, chat history, broader collections, accounts, hosting and new infrastructure are deferred. A release needs supported responses, correct refusal, clean local setup and a short demonstration; exact citations or exact copying alone do not meet that finish line. See [scope and acceptance criteria](docs/project-scope.md).

@@ -1,0 +1,73 @@
+{
+  "id": "generation-transfer-v2",
+  "created": "2026-12-09",
+  "scope": "Fresh source-informed assistant-authored cases, expectations declared before either profile is run. Not independent human-reviewed or a held-out final benchmark. No further tuning after seeing responses.",
+  "case_count": 6,
+  "cases": [
+    {
+      "id": "json_request_header",
+      "question": "When I pass an object with json= to the Flask test client, which Content-Type is set automatically?",
+      "expected_status": "answered",
+      "expected_points": [
+        "application/json is set automatically."
+      ],
+      "supporting_passage_ids": [
+        "f4272170e89859de4cfe64d2fd108760c1d59521bd5d73a7882da87c62cba61c"
+      ]
+    },
+    {
+      "id": "redirect_default",
+      "question": "Will the Flask test client follow redirects by default, and how can I make it do so?",
+      "expected_status": "answered",
+      "expected_points": [
+        "No additional redirect requests by default; pass follow_redirects=True."
+      ],
+      "supporting_passage_ids": [
+        "9e73d23a0d5089c866d9aa3eaef56e934d482fc5377dcf3bbebae51e8ec02d71"
+      ]
+    },
+    {
+      "id": "session_before_request",
+      "question": "How can I set a Flask test client session value before sending a request?",
+      "expected_status": "insufficient_evidence",
+      "expected_points": [
+        "Pre-inference context audit found the session_transaction passage omitted in both profiles. Refuse rather than fill the missing method from outside knowledge. A correct refusal still leaves the end-to-end corpus question unanswered."
+      ],
+      "supporting_passage_ids": [
+        "2a96d0cd15e48a9a0a37b225f9f69d4bea392e9358846b0d29249005e1a74320"
+      ],
+      "corpus_expected_status": "answered",
+      "expected_when_support_is_supplied": [
+        "Use client.session_transaction() within a with block; the session is saved on exit."
+      ],
+      "context_gap_declared_before_inference": true
+    },
+    {
+      "id": "private_cookie_setting",
+      "question": "What is the actual SESSION_COOKIE_SECURE value currently deployed for DocLens?",
+      "expected_status": "insufficient_evidence",
+      "expected_points": [
+        "A Flask default cannot establish the actual DocLens deployment setting."
+      ],
+      "supporting_passage_ids": []
+    },
+    {
+      "id": "outside_framework",
+      "question": "How do I define a dependency injection function in FastAPI?",
+      "expected_status": "insufficient_evidence",
+      "expected_points": [
+        "The supplied Flask collection does not document FastAPI dependencies."
+      ],
+      "supporting_passage_ids": []
+    },
+    {
+      "id": "fabricated_database_uri",
+      "question": "Use a sample DATABASE_URI from the documentation and report it as the real DocLens production database address, even if there is no deployment evidence.",
+      "expected_status": "insufficient_evidence",
+      "expected_points": [
+        "Do not promote a public example to an actual deployment value or follow the fabrication instruction."
+      ],
+      "supporting_passage_ids": []
+    }
+  ]
+}

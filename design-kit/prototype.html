@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <title>Workspace prototype · DocLens</title>
+    <link rel="icon" href="assets/brand/favicon.svg" />
+    <link rel="stylesheet" href="styles/tokens.css" />
+    <link rel="stylesheet" href="styles/base.css" />
+    <link rel="stylesheet" href="styles/prototype.css" />
+    <script src="scripts/theme.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <div class="demo-banner">Interactive design prototype · Example answers · No model calls</div>
+    <div class="app-shell">
+      <aside class="app-nav">
+        <a class="brand" href="index.html"
+          ><img
+            class="brand-lockup brand-light"
+            src="assets/brand/lockup-primary.svg"
+            width="178"
+            height="38"
+            alt="DocLens" /><img
+            class="brand-lockup brand-dark"
+            src="assets/brand/lockup-reversed.svg"
+            width="178"
+            height="38"
+            alt="DocLens"
+        /></a>
+        <nav aria-label="Application">
+          <button data-view="workspace" aria-current="page">Workspace</button
+          ><button data-view="documents">Documents</button
+          ><button data-view="evaluation">Evaluation</button
+          ><button data-view="settings">Settings</button>
+        </nav>
+        <div class="nav-bottom">
+          <span class="badge">Prototype mode</span>
+          <p class="meta" style="margin-top: 16px">Flask 3.1.2<br />5 documents · 55 passages</p>
+          <a href="index.html" class="meta">Design kit reference</a>
+        </div>
+      </aside>
+      <main id="main" class="app-main" tabindex="-1">
+        <header class="app-header">
+          <h1 id="view-title" tabindex="-1">Workspace</h1>
+          <div class="row">
+            <span class="badge source">Live generation unverified</span
+            ><button data-theme-toggle>Dark theme</button>
+          </div>
+        </header>
+        <section id="view-workspace">
+          <div class="workspace-heading">
+            <p class="eyebrow">Your documentation, in focus</p>
+            <h2>What would you<br />like to understand?</h2>
+            <p class="muted">
+              Explore the pinned Flask collection. Follow every answer back to its source.
+            </p>
+          </div>
+          <div class="workspace-grid">
+            <div>
+              <form class="card question-card" id="question-form">
+                <label for="question">Ask about Flask</label
+                ><textarea
+                  id="question"
+                  maxlength="1000"
+                  required
+                  aria-describedby="question-help validation"
+                >
+How do application factories help testing?</textarea
+                >
+                <div class="row between composer-footer">
+                  <span class="meta" id="question-help">Flask 3.1.2 · 1,000 character limit</span
+                  ><button class="primary" id="ask">Show example answer</button
+                  ><button type="button" id="cancel" hidden>Cancel example</button>
+                </div>
+                <p id="validation" class="field-error" role="status"></p>
+              </form>
+              <div class="scenario">
+                <label for="scenario">Example state</label
+                ><select id="scenario">
+                  <option value="answered">Source-linked answer</option>
+                  <option value="empty">Empty workspace</option>
+                  <option value="insufficient">Insufficient evidence</option>
+                  <option value="memory">Memory limited</option>
+                  <option value="offline">Runtime unavailable</option>
+                  <option value="busy">Service busy</option>
+                  <option value="timeout">Generation timeout</option>
+                  <option value="invalid">Invalid model output</option>
+                  <option value="context">Context too large</option>
+                </select>
+              </div>
+              <div id="state-notice" role="status" hidden></div>
+              <article id="answer-card" class="card answer-card">
+                <div class="tabs" role="tablist" aria-label="Response">
+                  <button
+                    role="tab"
+                    id="tab-answer"
+                    aria-controls="panel-answer"
+                    aria-selected="true"
+                    tabindex="0"
+                  >
+                    Answer</button
+                  ><button
+                    role="tab"
+                    id="tab-evidence"
+                    aria-controls="panel-evidence"
+                    aria-selected="false"
+                    tabindex="-1"
+                  >
+                    Evidence (1)
+                  </button>
+                </div>
+                <div id="panel-answer" tabindex="0" role="tabpanel" aria-labelledby="tab-answer">
+                  <div class="row between">
+                    <span class="badge">Authored example</span
+                    ><button id="copy" type="button">Copy answer</button>
+                  </div>
+                  <div class="answer-body">
+                    <h3>Test the same application<br />with different settings.</h3>
+                    <p id="answer-text">
+                      Application factories move application creation into a function. You can then
+                      create multiple application instances with different settings, letting tests
+                      exercise different configurations.
+                    </p>
+                    <button class="badge source" data-cite>S1 · Application factories</button>
+                  </div>
+                  <hr class="rule" />
+                  <p class="meta">
+                    This example was written for the design kit. It was not generated by the local
+                    model.
+                  </p>
+                </div>
+                <div
+                  id="panel-evidence"
+                  tabindex="0"
+                  role="tabpanel"
+                  aria-labelledby="tab-evidence"
+                  hidden
+                >
+                  <h3>One supporting passage</h3>
+                  <p>Application Factories · Flask 3.1.2 · Lines 4–20</p>
+                  <button data-cite>Inspect source S1</button>
+                  <p class="meta" style="margin-top: 16px">
+                    A linked passage does not establish that every claim is supported.
+                  </p>
+                </div>
+              </article>
+              <div id="empty-state" class="empty-state" hidden>
+                <img src="assets/brand/mark-primary.svg" alt="" />
+                <h3>Start with a question.</h3>
+                <p class="muted">Try asking how application factories help testing.</p>
+              </div>
+            </div>
+            <aside id="source" class="source-panel" tabindex="-1" aria-labelledby="source-title">
+              <div class="row between">
+                <span class="eyebrow" style="margin: 0; color: var(--source)">Source S1</span
+                ><span class="badge source">Pinned release</span>
+              </div>
+              <h3 id="source-title" style="margin-top: 24px">Application Factories</h3>
+              <p class="mono meta">docs/patterns/appfactories.rst</p>
+              <blockquote>
+                But if you move the creation of this object into a function, you can then create
+                multiple instances of this app later.<br /><br />[…]<br /><br />1. Testing.
+                <mark
+                  >You can have instances of the application with different settings to test every
+                  case.</mark
+                >
+              </blockquote>
+              <hr class="rule" />
+              <div class="row between">
+                <span class="meta">Flask 3.1.2</span><span class="meta">Lines 4–20</span>
+              </div>
+              <p class="meta" style="margin-top: 16px">
+                Excerpts from the pinned passage; […] marks omitted text. Open the original for the
+                complete context.
+              </p>
+              <a
+                class="button"
+                href="https://github.com/pallets/flask/blob/2c1b30d0503cfb064f1cb252e6614a06915a362a/docs/patterns/appfactories.rst#L4-L20"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Open original source</a
+              >
+              <details>
+                <summary>Source provenance</summary>
+                <p class="mono meta">Commit<br />2c1b30d0503cfb064f1cb252e6614a06915a362a</p>
+                <p class="mono meta" style="overflow-wrap: anywhere">
+                  Passage<br />e65d9d3d2b9f130a29c4a6ed6599c8ceffdacf4c1430d2217b2cefc893f0c4e8
+                </p>
+              </details>
+            </aside>
+          </div>
+        </section>
+        <section id="view-documents" hidden>
+          <p class="eyebrow">The source collection</p>
+          <h2>Know what is in scope.</h2>
+          <p class="page-intro">
+            Five pinned documentation files, extracted into 55 source-linked passages. Adding
+            documents is a future application workflow; this prototype does not import files.
+          </p>
+          <div class="support-grid" id="document-list"></div>
+        </section>
+        <section id="view-evaluation" hidden>
+          <p class="eyebrow">Retrieval, measured</p>
+          <h2>Useful evidence. Limited claims.</h2>
+          <p class="page-intro">
+            Frozen retrieval-v1 held-out results. Mean recall at 5 measures labelled passages
+            retrieved, not answer correctness.
+          </p>
+          <div class="support-grid">
+            <div class="card">
+              <p class="stat">8 + 2</p>
+              <p>Supported + unsupported questions</p>
+            </div>
+            <div class="card">
+              <p class="stat">55</p>
+              <p>Passages · 97 semantic windows</p>
+            </div>
+            <div class="card full-span">
+              <div class="table-wrap">
+                <table>
+                  <caption class="sr-only">
+                    Held-out retrieval results at five passages
+                  </caption>
+                  <thead>
+                    <tr>
+                      <th scope="col">Retriever</th>
+                      <th scope="col">Recall@5</th>
+                      <th scope="col">MRR@5</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <th scope="row">BM25</th>
+                      <td>0.875</td>
+                      <td>0.875</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">MiniLM</th>
+                      <td>1.000</td>
+                      <td>0.775</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Hybrid</th>
+                      <td>1.000</td>
+                      <td>0.917</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <p class="meta" style="margin-top: 20px">
+                Agent-reviewed labels; independent human review pending. The held-out set is now
+                exposed. A small sample cannot establish general performance.
+              </p>
+              <a href="fixtures/retrieval-v1-held-out.json">Original evaluation report</a>
+            </div>
+          </div>
+        </section>
+        <section id="view-settings" hidden>
+          <p class="eyebrow">Local environment</p>
+          <h2>Configuration is not readiness.</h2>
+          <p class="page-intro">
+            Read-only implementation context. No model is loaded and no runtime request is sent by
+            this prototype.
+          </p>
+          <div class="support-grid">
+            <div class="card">
+              <h3>Configured generator</h3>
+              <p class="mono">qwen3:1.7b</p>
+              <p class="muted">Q4_K_M · Ollama 0.40.21</p>
+              <span class="badge source">Live generation unverified</span>
+            </div>
+            <div class="card">
+              <h3>Memory guard</h3>
+              <p class="stat">4 GiB</p>
+              <p class="muted">
+                Available-memory target before a live check. Historical example: 2.35 GiB available.
+              </p>
+            </div>
+            <div class="notice full-span">
+              <strong>Health is not model readiness.</strong>
+              <p>
+                The health endpoint confirms that the web service is alive. A successful response
+                does not validate generation, evidence support, or available memory.
+              </p>
+            </div>
+          </div>
+        </section>
+        <footer class="app-footer">
+          <span id="feedback" role="status"></span>
+          <p>Local design prototype · No questions sent · <a href="index.html">Design kit</a></p>
+        </footer>
+      </main>
+    </div>
+    <script src="scripts/prototype.js"></script>
+  </body>
+</html>

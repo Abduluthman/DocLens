@@ -1,0 +1,402 @@
+{
+  "date": "2026-12-06",
+  "results": [
+    {
+      "name": "index.html light 320px",
+      "passed": true,
+      "width": 320,
+      "content": 320
+    },
+    {
+      "name": "index.html light 390px",
+      "passed": true,
+      "width": 390,
+      "content": 390
+    },
+    {
+      "name": "index.html light 768px",
+      "passed": true,
+      "width": 768,
+      "content": 768
+    },
+    {
+      "name": "index.html light 1024px",
+      "passed": true,
+      "width": 1024,
+      "content": 1024
+    },
+    {
+      "name": "index.html light 1440px",
+      "passed": true,
+      "width": 1440,
+      "content": 1440
+    },
+    {
+      "name": "comparisons/index.html light 320px",
+      "passed": true,
+      "width": 320,
+      "content": 320
+    },
+    {
+      "name": "comparisons/index.html light 390px",
+      "passed": true,
+      "width": 390,
+      "content": 390
+    },
+    {
+      "name": "comparisons/index.html light 768px",
+      "passed": true,
+      "width": 768,
+      "content": 768
+    },
+    {
+      "name": "comparisons/index.html light 1024px",
+      "passed": true,
+      "width": 1024,
+      "content": 1024
+    },
+    {
+      "name": "comparisons/index.html light 1440px",
+      "passed": true,
+      "width": 1440,
+      "content": 1440
+    },
+    {
+      "name": "prototype.html Workspace light 320px",
+      "passed": true,
+      "width": 320,
+      "content": 320
+    },
+    {
+      "name": "prototype.html Documents light 320px",
+      "passed": true,
+      "width": 320,
+      "content": 320
+    },
+    {
+      "name": "prototype.html Evaluation light 320px",
+      "passed": true,
+      "width": 320,
+      "content": 320
+    },
+    {
+      "name": "prototype.html Settings light 320px",
+      "passed": true,
+      "width": 320,
+      "content": 320
+    },
+    {
+      "name": "prototype.html Workspace light 390px",
+      "passed": true,
+      "width": 390,
+      "content": 390
+    },
+    {
+      "name": "prototype.html Documents light 390px",
+      "passed": true,
+      "width": 390,
+      "content": 390
+    },
+    {
+      "name": "prototype.html Evaluation light 390px",
+      "passed": true,
+      "width": 390,
+      "content": 390
+    },
+    {
+      "name": "prototype.html Settings light 390px",
+      "passed": true,
+      "width": 390,
+      "content": 390
+    },
+    {
+      "name": "prototype.html Workspace light 768px",
+      "passed": true,
+      "width": 768,
+      "content": 768
+    },
+    {
+      "name": "prototype.html Documents light 768px",
+      "passed": true,
+      "width": 768,
+      "content": 768
+    },
+    {
+      "name": "prototype.html Evaluation light 768px",
+      "passed": true,
+      "width": 768,
+      "content": 768
+    },
+    {
+      "name": "prototype.html Settings light 768px",
+      "passed": true,
+      "width": 768,
+      "content": 768
+    },
+    {
+      "name": "prototype.html Workspace light 1024px",
+      "passed": true,
+      "width": 1024,
+      "content": 1024
+    },
+    {
+      "name": "prototype.html Documents light 1024px",
+      "passed": true,
+      "width": 1024,
+      "content": 1024
+    },
+    {
+      "name": "prototype.html Evaluation light 1024px",
+      "passed": true,
+      "width": 1024,
+      "content": 1024
+    },
+    {
+      "name": "prototype.html Settings light 1024px",
+      "passed": true,
+      "width": 1024,
+      "content": 1024
+    },
+    {
+      "name": "prototype.html Workspace light 1440px",
+      "passed": true,
+      "width": 1440,
+      "content": 1440
+    },
+    {
+      "name": "prototype.html Documents light 1440px",
+      "passed": true,
+      "width": 1440,
+      "content": 1440
+    },
+    {
+      "name": "prototype.html Evaluation light 1440px",
+      "passed": true,
+      "width": 1440,
+      "content": 1440
+    },
+    {
+      "name": "prototype.html Settings light 1440px",
+      "passed": true,
+      "width": 1440,
+      "content": 1440
+    },
+    {
+      "name": "index.html dark 320px",
+      "passed": true,
+      "width": 320,
+      "content": 320
+    },
+    {
+      "name": "index.html dark 390px",
+      "passed": true,
+      "width": 390,
+      "content": 390
+    },
+    {
+      "name": "index.html dark 768px",
+      "passed": true,
+      "width": 768,
+      "content": 768
+    },
+    {
+      "name": "index.html dark 1024px",
+      "passed": true,
+      "width": 1024,
+      "content": 1024
+    },
+    {
+      "name": "index.html dark 1440px",
+      "passed": true,
+      "width": 1440,
+      "content": 1440
+    },
+    {
+      "name": "comparisons/index.html dark 320px",
+      "passed": true,
+      "width": 320,
+      "content": 320
+    },
+    {
+      "name": "comparisons/index.html dark 390px",
+      "passed": true,
+      "width": 390,
+      "content": 390
+    },
+    {
+      "name": "comparisons/index.html dark 768px",
+      "passed": true,
+      "width": 768,
+      "content": 768
+    },
+    {
+      "name": "comparisons/index.html dark 1024px",
+      "passed": true,
+      "width": 1024,
+      "content": 1024
+    },
+    {
+      "name": "comparisons/index.html dark 1440px",
+      "passed": true,
+      "width": 1440,
+      "content": 1440
+    },
+    {
+      "name": "prototype.html Workspace dark 320px",
+      "passed": true,
+      "width": 320,
+      "content": 320
+    },
+    {
+      "name": "prototype.html Documents dark 320px",
+      "passed": true,
+      "width": 320,
+      "content": 320
+    },
+    {
+      "name": "prototype.html Evaluation dark 320px",
+      "passed": true,
+      "width": 320,
+      "content": 320
+    },
+    {
+      "name": "prototype.html Settings dark 320px",
+      "passed": true,
+      "width": 320,
+      "content": 320
+    },
+    {
+      "name": "prototype.html Workspace dark 390px",
+      "passed": true,
+      "width": 390,
+      "content": 390
+    },
+    {
+      "name": "prototype.html Documents dark 390px",
+      "passed": true,
+      "width": 390,
+      "content": 390
+    },
+    {
+      "name": "prototype.html Evaluation dark 390px",
+      "passed": true,
+      "width": 390,
+      "content": 390
+    },
+    {
+      "name": "prototype.html Settings dark 390px",
+      "passed": true,
+      "width": 390,
+      "content": 390
+    },
+    {
+      "name": "prototype.html Workspace dark 768px",
+      "passed": true,
+      "width": 768,
+      "content": 768
+    },
+    {
+      "name": "prototype.html Documents dark 768px",
+      "passed": true,
+      "width": 768,
+      "content": 768
+    },
+    {
+      "name": "prototype.html Evaluation dark 768px",
+      "passed": true,
+      "width": 768,
+      "content": 768
+    },
+    {
+      "name": "prototype.html Settings dark 768px",
+      "passed": true,
+      "width": 768,
+      "content": 768
+    },
+    {
+      "name": "prototype.html Workspace dark 1024px",
+      "passed": true,
+      "width": 1024,
+      "content": 1024
+    },
+    {
+      "name": "prototype.html Documents dark 1024px",
+      "passed": true,
+      "width": 1024,
+      "content": 1024
+    },
+    {
+      "name": "prototype.html Evaluation dark 1024px",
+      "passed": true,
+      "width": 1024,
+      "content": 1024
+    },
+    {
+      "name": "prototype.html Settings dark 1024px",
+      "passed": true,
+      "width": 1024,
+      "content": 1024
+    },
+    {
+      "name": "prototype.html Workspace dark 1440px",
+      "passed": true,
+      "width": 1440,
+      "content": 1440
+    },
+    {
+      "name": "prototype.html Documents dark 1440px",
+      "passed": true,
+      "width": 1440,
+      "content": 1440
+    },
+    {
+      "name": "prototype.html Evaluation dark 1440px",
+      "passed": true,
+      "width": 1440,
+      "content": 1440
+    },
+    {
+      "name": "prototype.html Settings dark 1440px",
+      "passed": true,
+      "width": 1440,
+      "content": 1440
+    },
+    {
+      "name": "index.html 200% text",
+      "passed": true,
+      "width": 1440,
+      "content": 1440
+    },
+    {
+      "name": "index.html computed body really enlarges",
+      "passed": true
+    },
+    {
+      "name": "index.html text-spacing override",
+      "passed": true,
+      "width": 390,
+      "content": 390
+    },
+    {
+      "name": "prototype.html 200% text",
+      "passed": true,
+      "width": 1440,
+      "content": 1440
+    },
+    {
+      "name": "prototype.html computed body really enlarges",
+      "passed": true
+    },
+    {
+      "name": "prototype.html text-spacing override",
+      "passed": true,
+      "width": 390,
+      "content": 390
+    },
+    {
+      "name": "Compact notice does not overlay reading content",
+      "passed": true
+    }
+  ],
+  "failures": []
+}

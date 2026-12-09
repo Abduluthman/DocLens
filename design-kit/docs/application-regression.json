@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-06",
+  "application_tests": {
+    "passed": 115,
+    "command": ".venv/Scripts/python.exe -m pytest -q"
+  },
+  "frozen_inputs": {
+    "verified": 20,
+    "manifest": "evaluation/frozen/retrieval-v1.json"
+  },
+  "inference_requested": false,
+  "backend_source_changed": false
+}

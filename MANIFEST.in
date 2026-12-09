@@ -1,0 +1,2 @@
+recursive-include src/doclens/web/templates *.html
+recursive-include src/doclens/web/static *.css *.js *.mjs *.svg *.woff2 *.txt *.json

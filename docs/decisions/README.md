@@ -11,3 +11,7 @@ Use numbered Markdown records for decisions that affect project structure, depen
 - [0004: Local runtime and answer contract](0004-local-runtime-and-answer-contract.md)
 
 - [0005: Bounded local generation service](0005-bounded-local-generation-service.md)
+
+- [0006: Bounded local first release](0006-bounded-local-first-release.md)
+
+- [0007: Local model constraint review (proposed)](0007-local-model-constraint-review.md)

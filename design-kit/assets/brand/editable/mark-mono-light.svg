@@ -1,0 +1,3 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="DocLens">
+<path id="page-centerline" d="M22 47H19A3 3 0 0 1 16 44V18A3 3 0 0 1 19 15H29L37 23" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path id="optic" d="M47.780814 45.952387 A12 12 0 1 0 44.952387 48.780814 L48.585786 52.414214 A2.0 2.0 0 0 0 51.414214 49.585786 Z M46 39 A8 8 0 1 0 30 39 A8 8 0 1 0 46 39 Z" fill="#FFFFFF" fill-rule="evenodd"/>
+</svg>

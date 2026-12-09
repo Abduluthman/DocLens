@@ -1,0 +1,197 @@
+[
+  {
+    "file": "app-icon-192.png",
+    "dimensions": [
+      192,
+      192
+    ],
+    "expected": [
+      192,
+      192
+    ],
+    "passed": true,
+    "transparent_corner": true
+  },
+  {
+    "file": "app-icon-512.png",
+    "dimensions": [
+      512,
+      512
+    ],
+    "expected": [
+      512,
+      512
+    ],
+    "passed": true,
+    "transparent_corner": true
+  },
+  {
+    "file": "apple-touch-icon.png",
+    "dimensions": [
+      180,
+      180
+    ],
+    "expected": [
+      180,
+      180
+    ],
+    "passed": true,
+    "transparent_corner": true
+  },
+  {
+    "file": "favicon-16.png",
+    "dimensions": [
+      16,
+      16
+    ],
+    "expected": [
+      16,
+      16
+    ],
+    "passed": true,
+    "transparent_corner": true
+  },
+  {
+    "file": "favicon-32.png",
+    "dimensions": [
+      32,
+      32
+    ],
+    "expected": [
+      32,
+      32
+    ],
+    "passed": true,
+    "transparent_corner": true
+  },
+  {
+    "file": "mark-1024.png",
+    "dimensions": [
+      1024,
+      1024
+    ],
+    "expected": [
+      1024,
+      1024
+    ],
+    "passed": true,
+    "transparent_corner": true
+  },
+  {
+    "file": "mark-128.png",
+    "dimensions": [
+      128,
+      128
+    ],
+    "expected": [
+      128,
+      128
+    ],
+    "passed": true,
+    "transparent_corner": true
+  },
+  {
+    "file": "mark-16.png",
+    "dimensions": [
+      16,
+      16
+    ],
+    "expected": [
+      16,
+      16
+    ],
+    "passed": true,
+    "transparent_corner": true
+  },
+  {
+    "file": "mark-24.png",
+    "dimensions": [
+      24,
+      24
+    ],
+    "expected": [
+      24,
+      24
+    ],
+    "passed": true,
+    "transparent_corner": true
+  },
+  {
+    "file": "mark-256.png",
+    "dimensions": [
+      256,
+      256
+    ],
+    "expected": [
+      256,
+      256
+    ],
+    "passed": true,
+    "transparent_corner": true
+  },
+  {
+    "file": "mark-32.png",
+    "dimensions": [
+      32,
+      32
+    ],
+    "expected": [
+      32,
+      32
+    ],
+    "passed": true,
+    "transparent_corner": true
+  },
+  {
+    "file": "mark-48.png",
+    "dimensions": [
+      48,
+      48
+    ],
+    "expected": [
+      48,
+      48
+    ],
+    "passed": true,
+    "transparent_corner": true
+  },
+  {
+    "file": "mark-512.png",
+    "dimensions": [
+      512,
+      512
+    ],
+    "expected": [
+      512,
+      512
+    ],
+    "passed": true,
+    "transparent_corner": true
+  },
+  {
+    "file": "mark-64.png",
+    "dimensions": [
+      64,
+      64
+    ],
+    "expected": [
+      64,
+      64
+    ],
+    "passed": true,
+    "transparent_corner": true
+  },
+  {
+    "file": "social-card.png",
+    "dimensions": [
+      1200,
+      630
+    ],
+    "expected": [
+      1200,
+      630
+    ],
+    "passed": true,
+    "transparent_corner": false
+  }
+]

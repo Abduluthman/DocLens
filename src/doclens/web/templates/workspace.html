@@ -1,0 +1,62 @@
+{% extends 'base.html' %}
+{% block title %}Workspace · DocLens{% endblock %}
+{% block scripts %}<script type="module" src="{{ url_for('static', filename='workspace.js') }}"></script>{% endblock %}
+{% block content %}
+<div class="workspace-heading">
+  <p class="eyebrow">Your documentation, in focus</p>
+  <h2>What would you<br>like to understand?</h2>
+  <p class="muted">Ask about the pinned Flask collection. Follow the answer back to its sources.</p>
+</div>
+<div class="notice release-note"><p>{% if config.DOCLENS_ANSWER_MODE != "generative" %}Experimental extractive mode returns exact source text. Selection relevance remains unverified.{% else %}Live generation acceptance is pending. Submitting a question calls the configured local answer service.{% endif %}</p></div>
+<noscript><div class="notice warning"><p>Enable JavaScript to ask questions. You can still <a href="{{ url_for('pages.collection') }}">read the collection scope</a>.</p></div></noscript>
+<div class="workspace-grid">
+  <div>
+    <form class="card question-card" id="question-form" data-endpoint="{{ url_for('api.ask') }}">
+      <label for="question">Ask about Flask</label>
+      <textarea id="question" maxlength="1000" required disabled placeholder="How do application factories help testing?" aria-describedby="question-help validation"></textarea>
+      <div class="row between composer-footer">
+        <span class="meta" id="question-help">Up to 1,000 characters. Each request contains only your current question.</span>
+        <button class="primary" id="ask" disabled>Ask DocLens</button>
+        <button type="button" id="stop" hidden>Stop waiting</button>
+      </div>
+      <p id="validation" class="field-error" role="status"></p>
+      <p id="stop-help" class="meta" hidden>Stopping here stops waiting in this page. The server may continue processing the question.</p>
+    </form>
+    <p id="announcement" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></p>
+    <div id="request-status" class="notice" hidden></div>
+    <article id="response" class="card answer-card" hidden>
+      <p class="meta" id="response-question"></p>
+      <div class="tabs" role="tablist" aria-label="Response">
+        <button type="button" role="tab" id="tab-answer" aria-controls="panel-answer" aria-selected="true" tabindex="0">Answer</button>
+        <button type="button" role="tab" id="tab-evidence" aria-controls="panel-evidence" aria-selected="false" tabindex="-1">Evidence</button>
+      </div>
+      <div id="panel-answer" role="tabpanel" tabindex="0" aria-labelledby="tab-answer">
+        <div class="row between"><span class="badge" id="answer-label">Source-linked answer</span><button type="button" id="copy">Copy answer</button></div>
+        <p id="answer-text" class="answer-body preserved-text"></p>
+        <div id="citations" class="row" role="group" aria-label="Cited sources"></div>
+        <hr class="rule"><p class="meta">Source links let you inspect the evidence. They do not establish that every claim is supported.</p>
+      </div>
+      <div id="panel-evidence" role="tabpanel" tabindex="0" aria-labelledby="tab-evidence" hidden>
+        <h3>Retrieved passages</h3><p class="meta">Cited passages were referenced by this answer. Other passages were retrieved as context.</p>
+        <div id="evidence-list" class="stack"></div>
+      </div>
+    </article>
+    <div id="empty-state" class="empty-state">
+      <img src="{{ url_for('static', filename='design/assets/brand/mark-primary.svg') }}" alt="">
+      <h3>Start with a question.</h3>
+      <p class="muted">Be specific about the Flask behaviour you want to understand.</p>
+      <a href="{{ url_for('pages.collection') }}">See the collection scope</a>
+    </div>
+    <p id="feedback" class="meta" role="status" aria-live="polite"></p>
+  </div>
+  <aside id="source" class="source-panel" tabindex="-1" aria-labelledby="source-title" hidden>
+    <div class="row between"><span class="eyebrow" id="source-id">Source</span><span class="badge" id="source-kind"></span></div>
+    <h3 id="source-title"></h3><p class="meta" id="source-release"></p>
+    <blockquote id="source-text" class="preserved-text"></blockquote>
+    <p class="mono meta" id="source-location"></p>
+    <a id="source-link" class="button" target="_blank" rel="noopener noreferrer">Open original source<span class="sr-only"> (opens in a new tab)</span></a>
+    <p id="source-link-unavailable" class="meta" hidden>The original link is unavailable. The returned passage remains readable here.</p>
+    <details><summary>Passage identity</summary><p class="mono meta" id="source-passage"></p><p class="mono meta" id="source-url"></p></details>
+  </aside>
+</div>
+{% endblock %}

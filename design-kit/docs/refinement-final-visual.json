@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-06",
+  "results": [
+    {
+      "name": "Workspace heading remains one readable word",
+      "passed": true
+    },
+    {
+      "name": "Forced-colour system roles replace custom surfaces",
+      "passed": true
+    },
+    {
+      "name": "Compact notice is adjacent to its demo actions",
+      "passed": true
+    },
+    {
+      "name": "light select colours",
+      "observed": {
+        "foreground": "rgb(25, 38, 59)",
+        "background": "rgb(255, 255, 255)",
+        "border": "rgb(125, 139, 160)"
+      }
+    },
+    {
+      "name": "dark select colours",
+      "observed": {
+        "foreground": "rgb(239, 243, 251)",
+        "background": "rgb(24, 36, 56)",
+        "border": "rgb(125, 142, 168)"
+      }
+    }
+  ]
+}

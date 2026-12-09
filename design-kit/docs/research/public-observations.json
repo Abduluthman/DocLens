@@ -1,0 +1,38 @@
+[
+  {
+    "name": "anythingllm",
+    "url": "https://anythingllm.com/",
+    "scope": "Public page only, not authenticated product audit",
+    "body_font": "jakarta, \"jakarta Fallback\", ui-sans-serif, system-ui, sans-serif",
+    "heading_fonts": [
+      "clashDisplay, \"clashDisplay Fallback\", ui-sans-serif, system-ui, sans-serif"
+    ],
+    "body_color": "rgb(0, 0, 0)",
+    "background": "oklch(0.984 0.003 247.858)",
+    "limitation": null
+  },
+  {
+    "name": "obsidian",
+    "url": "https://obsidian.md/",
+    "scope": "Public page only, not authenticated product audit",
+    "body_font": "ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Roboto, Inter, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+    "heading_fonts": [
+      "ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Roboto, Inter, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\""
+    ],
+    "body_color": "rgb(238, 238, 238)",
+    "background": "rgba(0, 0, 0, 0)",
+    "limitation": null
+  },
+  {
+    "name": "khoj",
+    "url": "https://docs.khoj.dev/",
+    "scope": "Public page only, not authenticated product audit",
+    "body_font": "\"Source Sans 3\", sans-serif",
+    "heading_fonts": [
+      "\"Source Sans 3\", sans-serif"
+    ],
+    "body_color": "rgb(28, 30, 33)",
+    "background": "rgba(0, 0, 0, 0)",
+    "limitation": null
+  }
+]
